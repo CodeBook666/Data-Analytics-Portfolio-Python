@@ -24,3 +24,14 @@ This repository contains 5 complete data analytics projects demonstrating practi
 - SQL for data querying
 - Tableau / Power BI for visualization
 - Git & GitHub for version control
+
+<img width="1071" height="319" alt="image" src="https://github.com/user-attachments/assets/4dcfe3ef-ce04-4c44-a4a1-e051e02c9b3d" />
+
+<img width="1030" height="489" alt="image" src="https://github.com/user-attachments/assets/07da11d7-fd39-4451-a9bd-fa17bc6d62ee" />
+
+<img width="800" height="686" alt="image" src="https://github.com/user-attachments/assets/58d231d8-e95c-45e4-ad4e-172795fde1f4" />
+
+<img width="796" height="685" alt="image" src="https://github.com/user-attachments/assets/ffffc9de-339d-45cc-bea6-7bc4d1cc765a" />
+
+
+
