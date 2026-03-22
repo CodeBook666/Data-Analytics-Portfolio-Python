@@ -1,0 +1,1501 @@
+InvoiceID,Branch,City,CustomerType,Gender,ProductLine,UnitPrice,Quantity,Tax5%,Total,Date,Payment,Rating
+INV-10000,C,Galle,Member,Female,Home and lifestyle,80.67,8,32.27,677.63,2024-03-15,Ewallet,7.6
+INV-10001,A,Colombo,Member,Female,Sports and travel,62.11,8,24.84,521.72,2024-06-06,Credit card,7.9
+INV-10002,B,Kandy,Normal,Female,Food and beverages,22.27,5,5.57,116.92,2024-03-29,Cash,7.7
+INV-10003,C,Galle,Normal,Female,Health and beauty,63.13,3,9.47,198.86,2024-05-10,Cash,6.3
+INV-10004,C,Galle,Normal,Male,Sports and travel,69.63,9,31.33,658.0,2024-01-14,Credit card,4.4
+INV-10005,B,Kandy,Normal,Male,Sports and travel,33.94,5,8.48,178.18,2024-06-20,Cash,5.4
+INV-10006,C,Galle,Normal,Female,Electronic accessories,21.47,1,1.07,22.54,2024-05-13,Credit card,5.6
+INV-10007,B,Kandy,Normal,Female,Fashion accessories,58.93,2,5.89,123.75,2024-01-14,Ewallet,8.7
+INV-10008,C,Galle,Normal,Female,Food and beverages,13.41,7,4.69,98.56,2024-03-22,Ewallet,7.1
+INV-10009,A,Colombo,Normal,Male,Health and beauty,60.74,9,27.33,573.99,2024-06-05,Ewallet,5.7
+INV-10010,A,Colombo,Member,Female,Home and lifestyle,12.08,7,4.23,88.79,2024-03-21,Ewallet,6.5
+INV-10011,C,Galle,Normal,Male,Sports and travel,78.27,5,19.57,410.92,2024-05-14,Cash,9.6
+INV-10012,B,Kandy,Normal,Male,Home and lifestyle,14.06,7,4.92,103.34,2024-06-20,Credit card,5.9
+INV-10013,C,Galle,Normal,Male,Health and beauty,58.32,3,8.75,183.71,2024-01-05,Credit card,4.7
+INV-10014,C,Galle,Member,Male,Electronic accessories,78.24,7,27.38,575.06,2024-02-11,Cash,4.2
+INV-10015,C,Galle,Member,Female,Sports and travel,7.99,7,2.8,58.73,2024-05-30,Ewallet,6.9
+INV-10016,A,Colombo,Member,Male,Home and lifestyle,56.28,4,11.26,236.38,2024-03-26,Credit card,9.7
+INV-10017,B,Kandy,Normal,Female,Sports and travel,81.77,9,36.8,772.73,2024-02-13,Credit card,4.6
+INV-10018,B,Kandy,Member,Female,Health and beauty,56.24,7,19.68,413.36,2024-05-08,Cash,9.4
+INV-10019,C,Galle,Member,Male,Fashion accessories,45.58,4,9.12,191.44,2024-06-03,Cash,6.1
+INV-10020,B,Kandy,Normal,Male,Home and lifestyle,26.1,3,3.92,82.22,2024-04-27,Cash,5.6
+INV-10021,A,Colombo,Member,Female,Home and lifestyle,11.16,4,2.23,46.87,2024-04-22,Cash,5.5
+INV-10022,A,Colombo,Normal,Female,Food and beverages,99.79,1,4.99,104.78,2024-05-08,Ewallet,9.9
+INV-10023,B,Kandy,Normal,Male,Home and lifestyle,18.77,6,5.63,118.25,2024-05-02,Cash,5.5
+INV-10024,C,Galle,Normal,Female,Home and lifestyle,81.3,5,20.33,426.83,2024-05-23,Cash,7.8
+INV-10025,A,Colombo,Member,Female,Sports and travel,35.47,6,10.64,223.46,2024-06-12,Ewallet,8.2
+INV-10026,B,Kandy,Member,Female,Health and beauty,53.65,3,8.05,169.0,2024-06-09,Ewallet,6.1
+INV-10027,B,Kandy,Member,Male,Fashion accessories,84.58,9,38.06,799.28,2024-02-11,Ewallet,4.7
+INV-10028,C,Galle,Member,Female,Health and beauty,67.7,9,30.47,639.77,2024-02-17,Credit card,7.1
+INV-10029,A,Colombo,Member,Male,Home and lifestyle,90.54,7,31.69,665.47,2024-05-27,Credit card,6.0
+INV-10030,A,Colombo,Normal,Female,Sports and travel,65.99,1,3.3,69.29,2024-04-21,Credit card,5.0
+INV-10031,A,Colombo,Normal,Female,Fashion accessories,68.03,2,6.8,142.86,2024-06-11,Cash,5.0
+INV-10032,A,Colombo,Member,Female,Sports and travel,21.71,4,4.34,91.18,2024-05-07,Ewallet,5.4
+INV-10033,C,Galle,Member,Male,Fashion accessories,67.47,1,3.37,70.84,2024-04-28,Credit card,7.3
+INV-10034,B,Kandy,Normal,Female,Home and lifestyle,61.04,6,18.31,384.55,2024-01-27,Credit card,6.4
+INV-10035,A,Colombo,Member,Female,Home and lifestyle,52.75,1,2.64,55.39,2024-01-04,Ewallet,5.2
+INV-10036,A,Colombo,Normal,Male,Food and beverages,9.14,5,2.29,47.99,2024-01-24,Cash,9.3
+INV-10037,A,Colombo,Normal,Male,Food and beverages,57.51,3,8.63,181.16,2024-06-08,Ewallet,9.9
+INV-10038,A,Colombo,Member,Female,Electronic accessories,35.11,2,3.51,73.73,2024-03-07,Credit card,7.3
+INV-10039,B,Kandy,Member,Male,Electronic accessories,63.43,6,19.03,399.61,2024-05-09,Credit card,6.2
+INV-10040,A,Colombo,Normal,Male,Food and beverages,85.62,9,38.53,809.11,2024-06-18,Ewallet,8.2
+INV-10041,B,Kandy,Normal,Female,Health and beauty,81.96,9,36.88,774.52,2024-02-05,Cash,7.7
+INV-10042,A,Colombo,Normal,Female,Electronic accessories,11.74,3,1.76,36.98,2024-02-01,Ewallet,6.0
+INV-10043,C,Galle,Normal,Male,Fashion accessories,8.41,9,3.78,79.47,2024-02-27,Credit card,4.9
+INV-10044,B,Kandy,Member,Female,Food and beverages,28.77,6,8.63,181.25,2024-01-08,Cash,5.8
+INV-10045,A,Colombo,Normal,Female,Home and lifestyle,48.44,6,14.53,305.17,2024-02-24,Cash,4.3
+INV-10046,B,Kandy,Member,Male,Sports and travel,54.05,3,8.11,170.26,2024-02-27,Ewallet,8.8
+INV-10047,B,Kandy,Member,Male,Sports and travel,7.41,5,1.85,38.9,2024-05-08,Credit card,4.5
+INV-10048,B,Kandy,Normal,Female,Health and beauty,19.86,2,1.99,41.71,2024-04-26,Cash,5.4
+INV-10049,A,Colombo,Member,Male,Sports and travel,75.1,5,18.78,394.28,2024-06-02,Ewallet,7.7
+INV-10050,A,Colombo,Normal,Female,Fashion accessories,16.42,5,4.11,86.21,2024-05-23,Credit card,4.6
+INV-10051,B,Kandy,Normal,Female,Food and beverages,51.7,7,18.1,380.0,2024-01-23,Credit card,6.1
+INV-10052,B,Kandy,Member,Female,Electronic accessories,95.17,4,19.03,399.71,2024-05-26,Credit card,4.3
+INV-10053,A,Colombo,Normal,Male,Electronic accessories,56.24,4,11.25,236.21,2024-05-07,Ewallet,7.7
+INV-10054,B,Kandy,Member,Male,Food and beverages,59.47,1,2.97,62.44,2024-01-12,Ewallet,6.7
+INV-10055,A,Colombo,Normal,Male,Health and beauty,96.31,2,9.63,202.25,2024-03-30,Cash,4.2
+INV-10056,B,Kandy,Member,Female,Electronic accessories,69.75,2,6.98,146.48,2024-04-23,Cash,5.6
+INV-10057,C,Galle,Member,Male,Sports and travel,88.36,4,17.67,371.11,2024-05-17,Cash,6.5
+INV-10058,A,Colombo,Normal,Female,Electronic accessories,59.01,3,8.85,185.88,2024-04-05,Ewallet,9.9
+INV-10059,B,Kandy,Member,Male,Home and lifestyle,58.38,1,2.92,61.3,2024-04-14,Credit card,8.1
+INV-10060,A,Colombo,Normal,Male,Home and lifestyle,55.76,4,11.15,234.19,2024-01-19,Cash,9.0
+INV-10061,A,Colombo,Normal,Male,Sports and travel,91.01,9,40.95,860.04,2024-03-23,Credit card,5.9
+INV-10062,C,Galle,Member,Female,Home and lifestyle,12.91,5,3.23,67.78,2024-02-22,Ewallet,5.8
+INV-10063,A,Colombo,Member,Female,Electronic accessories,15.78,5,3.94,82.84,2024-05-12,Ewallet,7.0
+INV-10064,C,Galle,Member,Female,Electronic accessories,56.86,2,5.69,119.41,2024-05-24,Cash,9.8
+INV-10065,B,Kandy,Normal,Male,Electronic accessories,12.99,8,5.2,109.12,2024-01-05,Cash,4.4
+INV-10066,A,Colombo,Member,Female,Sports and travel,27.16,8,10.86,228.14,2024-05-24,Ewallet,6.2
+INV-10067,C,Galle,Normal,Male,Home and lifestyle,98.67,4,19.73,414.41,2024-04-17,Credit card,6.1
+INV-10068,C,Galle,Member,Male,Food and beverages,45.3,3,6.79,142.69,2024-05-05,Credit card,4.7
+INV-10069,A,Colombo,Member,Female,Fashion accessories,83.17,7,29.11,611.3,2024-04-22,Cash,8.5
+INV-10070,A,Colombo,Member,Female,Food and beverages,26.24,6,7.87,165.31,2024-03-01,Ewallet,8.8
+INV-10071,A,Colombo,Member,Female,Home and lifestyle,9.12,5,2.28,47.88,2024-05-26,Cash,10.0
+INV-10072,B,Kandy,Member,Male,Food and beverages,20.79,1,1.04,21.83,2024-02-23,Credit card,8.2
+INV-10073,C,Galle,Normal,Female,Fashion accessories,90.61,9,40.77,856.26,2024-05-31,Cash,9.5
+INV-10074,B,Kandy,Normal,Female,Sports and travel,22.87,8,9.15,192.11,2024-04-10,Cash,6.1
+INV-10075,C,Galle,Member,Female,Food and beverages,71.33,1,3.57,74.9,2024-06-05,Cash,5.7
+INV-10076,B,Kandy,Normal,Male,Health and beauty,12.24,6,3.67,77.11,2024-01-10,Credit card,9.7
+INV-10077,B,Kandy,Member,Female,Health and beauty,57.4,5,14.35,301.35,2024-05-25,Ewallet,4.2
+INV-10078,A,Colombo,Member,Male,Food and beverages,40.79,9,18.36,385.47,2024-06-09,Credit card,9.8
+INV-10079,A,Colombo,Member,Female,Sports and travel,44.41,1,2.22,46.63,2024-04-04,Cash,4.1
+INV-10080,B,Kandy,Member,Female,Electronic accessories,91.75,7,32.11,674.36,2024-03-23,Cash,8.6
+INV-10081,A,Colombo,Member,Female,Fashion accessories,47.8,1,2.39,50.19,2024-04-22,Credit card,9.7
+INV-10082,C,Galle,Member,Male,Electronic accessories,15.79,2,1.58,33.16,2024-01-12,Cash,6.9
+INV-10083,B,Kandy,Member,Male,Food and beverages,96.96,9,43.63,916.27,2024-03-25,Credit card,7.5
+INV-10084,B,Kandy,Normal,Female,Fashion accessories,81.48,7,28.52,598.88,2024-02-19,Credit card,4.8
+INV-10085,B,Kandy,Normal,Male,Fashion accessories,42.26,3,6.34,133.12,2024-03-19,Credit card,9.4
+INV-10086,C,Galle,Normal,Female,Health and beauty,54.74,1,2.74,57.48,2024-03-14,Cash,9.7
+INV-10087,A,Colombo,Normal,Male,Home and lifestyle,98.1,5,24.53,515.03,2024-04-24,Ewallet,6.1
+INV-10088,A,Colombo,Normal,Female,Sports and travel,48.71,6,14.61,306.87,2024-01-25,Ewallet,8.2
+INV-10089,C,Galle,Member,Male,Food and beverages,53.95,2,5.4,113.3,2024-01-05,Credit card,7.6
+INV-10090,B,Kandy,Member,Male,Sports and travel,21.82,5,5.46,114.56,2024-03-30,Credit card,7.3
+INV-10091,B,Kandy,Member,Male,Fashion accessories,17.23,9,7.75,162.82,2024-02-25,Credit card,4.6
+INV-10092,C,Galle,Member,Female,Health and beauty,92.48,1,4.62,97.1,2024-04-08,Cash,5.7
+INV-10093,C,Galle,Normal,Female,Fashion accessories,55.98,8,22.39,470.23,2024-05-09,Cash,6.9
+INV-10094,B,Kandy,Member,Male,Fashion accessories,8.48,8,3.39,71.23,2024-04-16,Ewallet,4.8
+INV-10095,A,Colombo,Member,Female,Health and beauty,87.39,6,26.22,550.56,2024-04-28,Cash,7.2
+INV-10096,B,Kandy,Normal,Female,Sports and travel,58.58,1,2.93,61.51,2024-01-25,Cash,5.3
+INV-10097,A,Colombo,Member,Male,Electronic accessories,61.39,4,12.28,257.84,2024-04-20,Ewallet,6.1
+INV-10098,B,Kandy,Normal,Male,Electronic accessories,60.75,8,24.3,510.3,2024-06-17,Cash,7.5
+INV-10099,B,Kandy,Member,Male,Fashion accessories,90.47,2,9.05,189.99,2024-04-30,Cash,5.5
+INV-10100,A,Colombo,Normal,Female,Fashion accessories,14.67,6,4.4,92.42,2024-03-15,Credit card,6.2
+INV-10101,B,Kandy,Member,Male,Home and lifestyle,81.56,8,32.62,685.1,2024-01-31,Cash,9.4
+INV-10102,C,Galle,Normal,Male,Fashion accessories,90.18,4,18.04,378.76,2024-04-27,Cash,9.8
+INV-10103,B,Kandy,Normal,Male,Home and lifestyle,21.23,3,3.18,66.87,2024-05-15,Credit card,8.9
+INV-10104,C,Galle,Normal,Female,Home and lifestyle,84.67,5,21.17,444.52,2024-01-20,Cash,5.1
+INV-10105,C,Galle,Member,Male,Sports and travel,72.19,6,21.66,454.8,2024-03-17,Ewallet,7.5
+INV-10106,C,Galle,Member,Male,Electronic accessories,9.92,2,0.99,20.83,2024-06-20,Credit card,6.7
+INV-10107,A,Colombo,Member,Male,Health and beauty,70.03,4,14.01,294.13,2024-01-09,Ewallet,5.5
+INV-10108,C,Galle,Member,Male,Food and beverages,49.8,7,17.43,366.03,2024-03-02,Credit card,8.8
+INV-10109,B,Kandy,Member,Male,Health and beauty,93.63,9,42.13,884.8,2024-02-09,Credit card,5.2
+INV-10110,A,Colombo,Normal,Female,Home and lifestyle,18.28,9,8.23,172.75,2024-06-13,Cash,8.5
+INV-10111,C,Galle,Normal,Male,Electronic accessories,68.19,4,13.64,286.4,2024-02-09,Ewallet,5.9
+INV-10112,B,Kandy,Member,Male,Health and beauty,90.47,6,27.14,569.96,2024-06-01,Cash,7.2
+INV-10113,A,Colombo,Normal,Female,Home and lifestyle,42.19,2,4.22,88.6,2024-02-08,Ewallet,7.3
+INV-10114,B,Kandy,Normal,Female,Sports and travel,94.28,7,33.0,692.96,2024-01-15,Ewallet,8.4
+INV-10115,A,Colombo,Member,Female,Health and beauty,52.07,7,18.22,382.71,2024-04-06,Cash,7.4
+INV-10116,A,Colombo,Normal,Female,Electronic accessories,78.96,1,3.95,82.91,2024-01-05,Ewallet,4.2
+INV-10117,B,Kandy,Member,Female,Food and beverages,37.5,6,11.25,236.25,2024-06-28,Ewallet,7.2
+INV-10118,A,Colombo,Normal,Male,Home and lifestyle,56.29,4,11.26,236.42,2024-06-12,Credit card,8.3
+INV-10119,C,Galle,Normal,Female,Fashion accessories,61.91,4,12.38,260.02,2024-05-13,Ewallet,5.1
+INV-10120,C,Galle,Member,Male,Sports and travel,32.35,8,12.94,271.74,2024-06-19,Cash,7.0
+INV-10121,A,Colombo,Normal,Male,Fashion accessories,72.19,1,3.61,75.8,2024-02-20,Cash,7.5
+INV-10122,B,Kandy,Member,Female,Food and beverages,93.76,6,28.13,590.69,2024-05-28,Credit card,9.5
+INV-10123,B,Kandy,Member,Female,Home and lifestyle,22.7,7,7.95,166.85,2024-06-16,Ewallet,9.5
+INV-10124,A,Colombo,Normal,Male,Food and beverages,41.03,5,10.26,215.41,2024-06-02,Cash,6.0
+INV-10125,C,Galle,Normal,Female,Electronic accessories,42.83,9,19.27,404.74,2024-06-10,Ewallet,9.2
+INV-10126,A,Colombo,Member,Male,Sports and travel,60.77,3,9.12,191.43,2024-03-28,Cash,5.5
+INV-10127,A,Colombo,Normal,Male,Health and beauty,79.15,6,23.75,498.65,2024-03-21,Cash,5.3
+INV-10128,A,Colombo,Member,Female,Health and beauty,57.94,6,17.38,365.02,2024-03-11,Cash,4.5
+INV-10129,A,Colombo,Member,Female,Fashion accessories,42.75,3,6.41,134.66,2024-01-29,Cash,5.3
+INV-10130,A,Colombo,Member,Female,Home and lifestyle,40.88,8,16.35,343.39,2024-06-23,Credit card,7.5
+INV-10131,B,Kandy,Normal,Male,Sports and travel,55.77,1,2.79,58.56,2024-05-08,Cash,6.4
+INV-10132,C,Galle,Normal,Male,Sports and travel,94.88,3,14.23,298.87,2024-02-01,Credit card,7.9
+INV-10133,C,Galle,Member,Female,Home and lifestyle,67.6,1,3.38,70.98,2024-03-12,Credit card,7.3
+INV-10134,A,Colombo,Normal,Male,Electronic accessories,80.99,3,12.15,255.12,2024-02-04,Credit card,9.3
+INV-10135,B,Kandy,Normal,Male,Fashion accessories,83.87,4,16.77,352.25,2024-02-24,Credit card,9.7
+INV-10136,C,Galle,Member,Female,Food and beverages,65.16,1,3.26,68.42,2024-05-26,Cash,5.2
+INV-10137,B,Kandy,Normal,Male,Electronic accessories,89.8,5,22.45,471.45,2024-04-28,Cash,6.1
+INV-10138,A,Colombo,Normal,Male,Sports and travel,43.89,9,19.75,414.76,2024-03-26,Cash,6.6
+INV-10139,B,Kandy,Member,Female,Home and lifestyle,58.75,7,20.56,431.81,2024-01-14,Cash,8.8
+INV-10140,B,Kandy,Normal,Male,Fashion accessories,65.18,7,22.81,479.07,2024-01-04,Credit card,5.3
+INV-10141,B,Kandy,Member,Female,Electronic accessories,90.55,2,9.05,190.15,2024-05-07,Cash,5.6
+INV-10142,B,Kandy,Member,Male,Fashion accessories,59.77,6,17.93,376.55,2024-05-01,Ewallet,4.4
+INV-10143,A,Colombo,Member,Female,Home and lifestyle,6.04,5,1.51,31.71,2024-06-16,Credit card,5.6
+INV-10144,A,Colombo,Member,Female,Food and beverages,68.18,7,23.86,501.12,2024-05-01,Credit card,7.4
+INV-10145,B,Kandy,Normal,Male,Electronic accessories,20.8,1,1.04,21.84,2024-01-29,Cash,4.5
+INV-10146,C,Galle,Member,Female,Home and lifestyle,32.43,4,6.49,136.21,2024-02-23,Credit card,8.3
+INV-10147,C,Galle,Normal,Male,Electronic accessories,68.05,6,20.41,428.71,2024-02-05,Ewallet,4.8
+INV-10148,C,Galle,Member,Male,Electronic accessories,61.53,1,3.08,64.61,2024-06-02,Credit card,7.0
+INV-10149,A,Colombo,Member,Male,Home and lifestyle,37.72,8,15.09,316.85,2024-04-13,Credit card,8.4
+INV-10150,A,Colombo,Normal,Female,Home and lifestyle,28.41,3,4.26,89.49,2024-04-11,Credit card,4.5
+INV-10151,C,Galle,Normal,Male,Health and beauty,34.89,1,1.74,36.63,2024-02-16,Credit card,4.8
+INV-10152,C,Galle,Member,Female,Fashion accessories,74.56,5,18.64,391.44,2024-01-25,Credit card,8.6
+INV-10153,A,Colombo,Member,Female,Electronic accessories,66.43,9,29.89,627.76,2024-01-16,Ewallet,9.7
+INV-10154,A,Colombo,Member,Female,Food and beverages,22.15,5,5.54,116.29,2024-01-07,Cash,6.8
+INV-10155,C,Galle,Member,Female,Fashion accessories,92.82,2,9.28,194.92,2024-04-25,Ewallet,6.5
+INV-10156,C,Galle,Member,Female,Home and lifestyle,35.31,7,12.36,259.53,2024-04-17,Cash,4.2
+INV-10157,B,Kandy,Member,Female,Health and beauty,89.07,8,35.63,748.19,2024-01-04,Cash,6.6
+INV-10158,B,Kandy,Member,Female,Sports and travel,35.28,2,3.53,74.09,2024-05-05,Credit card,7.1
+INV-10159,C,Galle,Member,Male,Food and beverages,48.88,2,4.89,102.65,2024-01-18,Ewallet,4.1
+INV-10160,C,Galle,Member,Male,Fashion accessories,99.8,4,19.96,419.16,2024-01-16,Ewallet,4.3
+INV-10161,A,Colombo,Normal,Male,Health and beauty,77.99,9,35.1,737.01,2024-06-25,Ewallet,6.0
+INV-10162,A,Colombo,Normal,Male,Health and beauty,38.69,2,3.87,81.25,2024-06-24,Cash,5.8
+INV-10163,A,Colombo,Member,Female,Sports and travel,98.83,9,44.47,933.94,2024-05-19,Ewallet,4.7
+INV-10164,B,Kandy,Normal,Male,Fashion accessories,80.81,5,20.2,424.25,2024-03-28,Ewallet,4.5
+INV-10165,B,Kandy,Normal,Male,Sports and travel,63.27,9,28.47,597.9,2024-04-02,Ewallet,8.5
+INV-10166,B,Kandy,Member,Male,Electronic accessories,62.73,2,6.27,131.73,2024-01-03,Credit card,6.3
+INV-10167,A,Colombo,Member,Female,Electronic accessories,10.5,7,3.68,77.18,2024-03-01,Ewallet,9.3
+INV-10168,B,Kandy,Normal,Male,Home and lifestyle,53.95,2,5.4,113.3,2024-01-13,Cash,8.2
+INV-10169,C,Galle,Normal,Male,Health and beauty,8.31,4,1.66,34.9,2024-03-07,Ewallet,7.5
+INV-10170,A,Colombo,Normal,Male,Health and beauty,89.43,9,40.24,845.11,2024-01-05,Ewallet,9.1
+INV-10171,C,Galle,Member,Female,Electronic accessories,31.73,6,9.52,199.9,2024-05-25,Credit card,5.6
+INV-10172,A,Colombo,Normal,Female,Food and beverages,25.92,5,6.48,136.08,2024-03-02,Cash,9.9
+INV-10173,C,Galle,Normal,Male,Food and beverages,83.34,8,33.34,700.06,2024-02-02,Credit card,8.0
+INV-10174,C,Galle,Normal,Male,Food and beverages,87.48,1,4.37,91.85,2024-04-16,Cash,4.9
+INV-10175,A,Colombo,Normal,Female,Food and beverages,93.36,4,18.67,392.11,2024-02-14,Credit card,7.7
+INV-10176,A,Colombo,Normal,Male,Food and beverages,7.78,7,2.72,57.18,2024-06-06,Ewallet,4.0
+INV-10177,C,Galle,Member,Female,Electronic accessories,5.11,2,0.51,10.73,2024-01-13,Credit card,9.0
+INV-10178,C,Galle,Normal,Female,Food and beverages,98.21,1,4.91,103.12,2024-06-11,Credit card,4.7
+INV-10179,C,Galle,Member,Female,Sports and travel,77.3,9,34.78,730.48,2024-03-19,Credit card,9.8
+INV-10180,A,Colombo,Normal,Female,Sports and travel,14.74,4,2.95,61.91,2024-01-17,Credit card,5.0
+INV-10181,A,Colombo,Normal,Male,Electronic accessories,60.31,1,3.02,63.33,2024-02-19,Credit card,4.3
+INV-10182,C,Galle,Normal,Male,Sports and travel,97.04,4,19.41,407.57,2024-01-07,Cash,7.9
+INV-10183,C,Galle,Member,Female,Electronic accessories,83.04,3,12.46,261.58,2024-06-22,Credit card,5.5
+INV-10184,A,Colombo,Member,Male,Food and beverages,94.71,3,14.21,298.34,2024-06-05,Ewallet,6.7
+INV-10185,B,Kandy,Member,Male,Health and beauty,78.42,4,15.68,329.36,2024-05-05,Cash,7.9
+INV-10186,A,Colombo,Normal,Male,Health and beauty,91.4,5,22.85,479.85,2024-05-10,Ewallet,7.8
+INV-10187,A,Colombo,Member,Male,Health and beauty,35.47,6,10.64,223.46,2024-01-25,Credit card,5.4
+INV-10188,C,Galle,Member,Male,Food and beverages,49.8,8,19.92,418.32,2024-02-22,Ewallet,5.0
+INV-10189,C,Galle,Member,Female,Sports and travel,85.25,4,17.05,358.05,2024-01-24,Credit card,4.1
+INV-10190,C,Galle,Member,Male,Fashion accessories,22.62,9,10.18,213.76,2024-03-24,Cash,4.0
+INV-10191,B,Kandy,Member,Female,Home and lifestyle,26.43,6,7.93,166.51,2024-03-04,Cash,7.5
+INV-10192,A,Colombo,Normal,Female,Fashion accessories,6.1,2,0.61,12.81,2024-02-01,Ewallet,8.1
+INV-10193,A,Colombo,Member,Female,Home and lifestyle,76.92,6,23.08,484.6,2024-03-28,Cash,9.4
+INV-10194,A,Colombo,Normal,Male,Electronic accessories,14.77,6,4.43,93.05,2024-06-16,Credit card,7.7
+INV-10195,A,Colombo,Normal,Male,Food and beverages,54.18,1,2.71,56.89,2024-04-25,Credit card,9.3
+INV-10196,B,Kandy,Normal,Female,Electronic accessories,35.6,6,10.68,224.28,2024-05-22,Credit card,7.4
+INV-10197,B,Kandy,Member,Male,Home and lifestyle,20.91,1,1.05,21.96,2024-05-13,Cash,9.7
+INV-10198,B,Kandy,Normal,Female,Electronic accessories,63.58,9,28.61,600.83,2024-04-01,Credit card,8.3
+INV-10199,B,Kandy,Normal,Female,Fashion accessories,63.16,7,22.11,464.23,2024-02-27,Credit card,8.0
+INV-10200,B,Kandy,Normal,Male,Electronic accessories,50.69,9,22.81,479.02,2024-01-12,Ewallet,5.0
+INV-10201,A,Colombo,Member,Female,Sports and travel,50.53,3,7.58,159.17,2024-06-21,Cash,5.3
+INV-10202,C,Galle,Normal,Female,Home and lifestyle,46.2,3,6.93,145.53,2024-05-29,Cash,5.0
+INV-10203,A,Colombo,Member,Female,Health and beauty,51.86,3,7.78,163.36,2024-05-14,Cash,8.1
+INV-10204,B,Kandy,Normal,Female,Sports and travel,96.27,8,38.51,808.67,2024-05-05,Credit card,6.6
+INV-10205,A,Colombo,Member,Female,Sports and travel,53.83,9,24.22,508.69,2024-03-06,Ewallet,6.6
+INV-10206,B,Kandy,Member,Female,Fashion accessories,80.33,7,28.12,590.43,2024-05-04,Ewallet,5.7
+INV-10207,A,Colombo,Member,Female,Sports and travel,49.25,5,12.31,258.56,2024-03-27,Credit card,8.4
+INV-10208,B,Kandy,Normal,Male,Health and beauty,97.28,7,34.05,715.01,2024-03-02,Credit card,6.5
+INV-10209,A,Colombo,Normal,Female,Fashion accessories,47.3,8,18.92,397.32,2024-05-24,Ewallet,7.5
+INV-10210,A,Colombo,Member,Male,Health and beauty,97.09,2,9.71,203.89,2024-06-16,Cash,9.1
+INV-10211,C,Galle,Normal,Female,Food and beverages,48.11,3,7.22,151.55,2024-01-10,Credit card,6.7
+INV-10212,A,Colombo,Normal,Male,Health and beauty,45.93,4,9.19,192.91,2024-03-04,Credit card,7.5
+INV-10213,A,Colombo,Member,Male,Sports and travel,62.53,5,15.63,328.28,2024-02-25,Ewallet,7.2
+INV-10214,C,Galle,Normal,Male,Food and beverages,58.02,4,11.6,243.68,2024-01-20,Credit card,5.6
+INV-10215,A,Colombo,Member,Male,Food and beverages,65.8,3,9.87,207.27,2024-06-09,Cash,6.7
+INV-10216,C,Galle,Normal,Male,Home and lifestyle,8.95,4,1.79,37.59,2024-05-05,Credit card,9.9
+INV-10217,A,Colombo,Normal,Male,Home and lifestyle,65.72,9,29.57,621.05,2024-06-26,Ewallet,7.5
+INV-10218,B,Kandy,Normal,Female,Electronic accessories,18.27,4,3.65,76.73,2024-03-25,Cash,8.2
+INV-10219,C,Galle,Normal,Male,Electronic accessories,68.9,6,20.67,434.07,2024-02-24,Ewallet,9.2
+INV-10220,B,Kandy,Normal,Female,Health and beauty,40.56,2,4.06,85.18,2024-03-16,Ewallet,5.5
+INV-10221,A,Colombo,Member,Female,Fashion accessories,70.51,1,3.53,74.04,2024-02-22,Cash,7.6
+INV-10222,A,Colombo,Normal,Male,Health and beauty,15.13,2,1.51,31.77,2024-06-09,Cash,10.0
+INV-10223,A,Colombo,Member,Male,Home and lifestyle,87.72,9,39.47,828.95,2024-03-08,Credit card,4.5
+INV-10224,A,Colombo,Normal,Female,Electronic accessories,77.69,4,15.54,326.3,2024-05-20,Cash,8.0
+INV-10225,C,Galle,Normal,Male,Health and beauty,46.38,1,2.32,48.7,2024-05-22,Cash,4.7
+INV-10226,B,Kandy,Member,Male,Health and beauty,42.64,5,10.66,223.86,2024-02-18,Cash,6.3
+INV-10227,C,Galle,Normal,Female,Electronic accessories,26.59,3,3.99,83.76,2024-06-22,Cash,5.0
+INV-10228,C,Galle,Normal,Female,Food and beverages,56.52,8,22.61,474.77,2024-06-02,Cash,7.1
+INV-10229,A,Colombo,Normal,Male,Home and lifestyle,42.89,5,10.72,225.17,2024-06-24,Ewallet,5.5
+INV-10230,B,Kandy,Member,Female,Food and beverages,75.95,5,18.99,398.74,2024-05-03,Ewallet,5.2
+INV-10231,A,Colombo,Member,Male,Fashion accessories,67.2,3,10.08,211.68,2024-01-19,Credit card,4.4
+INV-10232,B,Kandy,Member,Male,Sports and travel,51.16,5,12.79,268.59,2024-02-04,Credit card,5.7
+INV-10233,B,Kandy,Normal,Male,Fashion accessories,73.03,1,3.65,76.68,2024-01-07,Ewallet,9.9
+INV-10234,B,Kandy,Member,Female,Food and beverages,80.98,7,28.34,595.2,2024-02-11,Credit card,5.8
+INV-10235,C,Galle,Member,Male,Food and beverages,82.5,8,33.0,693.0,2024-04-28,Credit card,7.2
+INV-10236,B,Kandy,Member,Female,Electronic accessories,53.94,9,24.27,509.73,2024-04-30,Cash,8.8
+INV-10237,B,Kandy,Member,Female,Electronic accessories,90.5,1,4.53,95.03,2024-05-31,Ewallet,5.4
+INV-10238,C,Galle,Normal,Male,Electronic accessories,68.42,2,6.84,143.68,2024-03-09,Ewallet,8.6
+INV-10239,A,Colombo,Member,Male,Fashion accessories,75.0,2,7.5,157.5,2024-06-24,Cash,6.8
+INV-10240,C,Galle,Normal,Male,Fashion accessories,26.87,7,9.4,197.49,2024-03-17,Cash,7.3
+INV-10241,A,Colombo,Member,Male,Electronic accessories,52.19,2,5.22,109.6,2024-03-07,Credit card,5.6
+INV-10242,B,Kandy,Member,Female,Sports and travel,47.35,9,21.31,447.46,2024-02-15,Ewallet,8.2
+INV-10243,B,Kandy,Normal,Female,Food and beverages,37.04,7,12.96,272.24,2024-04-06,Ewallet,8.6
+INV-10244,A,Colombo,Normal,Male,Health and beauty,35.72,6,10.72,225.04,2024-02-29,Credit card,6.1
+INV-10245,A,Colombo,Normal,Female,Home and lifestyle,11.64,5,2.91,61.11,2024-02-13,Cash,5.6
+INV-10246,B,Kandy,Normal,Female,Fashion accessories,36.64,6,10.99,230.83,2024-02-04,Credit card,4.3
+INV-10247,C,Galle,Normal,Female,Food and beverages,49.19,8,19.68,413.2,2024-03-17,Cash,7.5
+INV-10248,C,Galle,Normal,Female,Health and beauty,76.71,7,26.85,563.82,2024-02-24,Cash,7.2
+INV-10249,C,Galle,Normal,Female,Food and beverages,93.08,7,32.58,684.14,2024-04-13,Cash,6.4
+INV-10250,A,Colombo,Normal,Female,Health and beauty,68.8,4,13.76,288.96,2024-01-16,Credit card,7.7
+INV-10251,B,Kandy,Normal,Male,Electronic accessories,11.0,4,2.2,46.2,2024-04-14,Cash,5.8
+INV-10252,B,Kandy,Member,Female,Fashion accessories,94.01,9,42.3,888.39,2024-05-30,Credit card,7.1
+INV-10253,B,Kandy,Member,Female,Sports and travel,53.99,3,8.1,170.07,2024-04-10,Credit card,8.7
+INV-10254,C,Galle,Member,Female,Electronic accessories,42.73,6,12.82,269.2,2024-06-06,Credit card,8.9
+INV-10255,B,Kandy,Member,Male,Food and beverages,18.42,7,6.45,135.39,2024-06-11,Credit card,5.8
+INV-10256,C,Galle,Normal,Female,Electronic accessories,71.02,2,7.1,149.14,2024-01-25,Credit card,9.7
+INV-10257,A,Colombo,Normal,Male,Fashion accessories,50.54,1,2.53,53.07,2024-03-20,Credit card,9.5
+INV-10258,B,Kandy,Normal,Male,Food and beverages,21.61,3,3.24,68.07,2024-04-26,Credit card,9.7
+INV-10259,A,Colombo,Member,Female,Sports and travel,7.45,9,3.35,70.4,2024-02-01,Cash,5.4
+INV-10260,C,Galle,Member,Female,Food and beverages,53.08,2,5.31,111.47,2024-02-12,Credit card,5.7
+INV-10261,B,Kandy,Member,Male,Electronic accessories,66.77,3,10.02,210.33,2024-01-10,Cash,6.3
+INV-10262,B,Kandy,Normal,Male,Health and beauty,51.04,2,5.1,107.18,2024-03-23,Cash,4.3
+INV-10263,C,Galle,Normal,Female,Health and beauty,12.09,3,1.81,38.08,2024-01-04,Ewallet,5.1
+INV-10264,A,Colombo,Normal,Female,Fashion accessories,27.1,4,5.42,113.82,2024-06-26,Ewallet,5.0
+INV-10265,A,Colombo,Normal,Female,Fashion accessories,89.23,3,13.38,281.07,2024-03-26,Cash,6.2
+INV-10266,B,Kandy,Member,Male,Electronic accessories,28.62,5,7.16,150.26,2024-02-27,Ewallet,4.1
+INV-10267,A,Colombo,Member,Male,Food and beverages,25.44,5,6.36,133.56,2024-03-22,Cash,9.0
+INV-10268,A,Colombo,Normal,Male,Food and beverages,9.05,1,0.45,9.5,2024-02-21,Ewallet,4.7
+INV-10269,A,Colombo,Normal,Female,Electronic accessories,51.38,4,10.28,215.8,2024-06-28,Cash,9.2
+INV-10270,B,Kandy,Member,Female,Health and beauty,42.28,1,2.11,44.39,2024-06-17,Cash,9.7
+INV-10271,B,Kandy,Normal,Female,Sports and travel,46.57,1,2.33,48.9,2024-01-21,Ewallet,9.0
+INV-10272,C,Galle,Member,Male,Sports and travel,67.64,6,20.29,426.13,2024-03-27,Cash,7.8
+INV-10273,C,Galle,Normal,Male,Health and beauty,15.04,1,0.75,15.79,2024-03-27,Ewallet,6.7
+INV-10274,A,Colombo,Member,Male,Sports and travel,11.85,8,4.74,99.54,2024-01-21,Credit card,4.6
+INV-10275,C,Galle,Member,Male,Sports and travel,33.17,4,6.63,139.31,2024-02-20,Ewallet,8.6
+INV-10276,B,Kandy,Normal,Female,Fashion accessories,14.35,6,4.3,90.4,2024-04-20,Cash,8.6
+INV-10277,C,Galle,Normal,Male,Electronic accessories,79.34,8,31.74,666.46,2024-02-18,Credit card,7.7
+INV-10278,B,Kandy,Normal,Male,Electronic accessories,11.58,9,5.21,109.43,2024-01-10,Cash,7.2
+INV-10279,C,Galle,Normal,Male,Sports and travel,98.1,6,29.43,618.03,2024-01-11,Credit card,6.9
+INV-10280,C,Galle,Member,Female,Home and lifestyle,15.53,2,1.55,32.61,2024-03-18,Credit card,5.3
+INV-10281,A,Colombo,Member,Female,Home and lifestyle,20.55,4,4.11,86.31,2024-06-22,Cash,5.4
+INV-10282,A,Colombo,Normal,Male,Electronic accessories,32.16,7,11.26,236.38,2024-05-28,Cash,9.3
+INV-10283,B,Kandy,Normal,Male,Sports and travel,48.75,8,19.5,409.5,2024-03-26,Credit card,8.5
+INV-10284,C,Galle,Member,Male,Sports and travel,30.59,2,3.06,64.24,2024-01-27,Credit card,4.6
+INV-10285,C,Galle,Member,Female,Home and lifestyle,51.4,7,17.99,377.79,2024-06-13,Cash,9.0
+INV-10286,A,Colombo,Member,Female,Sports and travel,53.29,6,15.99,335.73,2024-04-20,Cash,7.4
+INV-10287,A,Colombo,Member,Male,Health and beauty,20.21,8,8.08,169.76,2024-05-11,Ewallet,5.5
+INV-10288,B,Kandy,Normal,Female,Home and lifestyle,67.47,9,30.36,637.59,2024-06-03,Credit card,7.3
+INV-10289,A,Colombo,Normal,Female,Electronic accessories,40.65,9,18.29,384.14,2024-02-27,Credit card,7.3
+INV-10290,A,Colombo,Member,Female,Home and lifestyle,6.05,9,2.72,57.17,2024-05-23,Ewallet,9.7
+INV-10291,C,Galle,Normal,Female,Food and beverages,34.03,8,13.61,285.85,2024-05-11,Credit card,7.0
+INV-10292,B,Kandy,Normal,Female,Food and beverages,61.34,5,15.34,322.04,2024-02-07,Credit card,8.0
+INV-10293,A,Colombo,Normal,Male,Fashion accessories,41.83,1,2.09,43.92,2024-01-03,Cash,7.5
+INV-10294,B,Kandy,Normal,Female,Fashion accessories,58.34,4,11.67,245.03,2024-03-22,Ewallet,4.3
+INV-10295,C,Galle,Normal,Male,Fashion accessories,7.18,3,1.08,22.62,2024-05-31,Cash,7.0
+INV-10296,B,Kandy,Normal,Male,Food and beverages,98.29,5,24.57,516.02,2024-04-03,Ewallet,8.7
+INV-10297,A,Colombo,Member,Male,Sports and travel,46.23,2,4.62,97.08,2024-02-16,Ewallet,6.2
+INV-10298,A,Colombo,Normal,Female,Home and lifestyle,93.65,1,4.68,98.33,2024-05-22,Credit card,6.5
+INV-10299,C,Galle,Normal,Male,Health and beauty,84.78,7,29.67,623.13,2024-03-01,Credit card,7.4
+INV-10300,B,Kandy,Normal,Male,Fashion accessories,20.7,1,1.03,21.73,2024-03-21,Ewallet,7.5
+INV-10301,A,Colombo,Normal,Female,Home and lifestyle,79.35,3,11.9,249.95,2024-03-09,Cash,5.6
+INV-10302,A,Colombo,Member,Female,Fashion accessories,50.69,5,12.67,266.12,2024-03-30,Credit card,6.7
+INV-10303,C,Galle,Member,Female,Fashion accessories,90.87,3,13.63,286.24,2024-02-10,Credit card,6.6
+INV-10304,B,Kandy,Normal,Male,Sports and travel,62.97,9,28.34,595.07,2024-06-06,Credit card,8.5
+INV-10305,B,Kandy,Normal,Female,Electronic accessories,8.45,7,2.96,62.11,2024-03-20,Credit card,5.5
+INV-10306,C,Galle,Member,Female,Home and lifestyle,47.73,6,14.32,300.7,2024-03-24,Credit card,4.4
+INV-10307,B,Kandy,Member,Male,Fashion accessories,58.39,5,14.6,306.55,2024-05-06,Ewallet,7.2
+INV-10308,B,Kandy,Normal,Male,Food and beverages,74.58,4,14.92,313.24,2024-06-18,Credit card,4.8
+INV-10309,B,Kandy,Member,Male,Electronic accessories,74.43,5,18.61,390.76,2024-06-13,Cash,5.5
+INV-10310,C,Galle,Member,Male,Health and beauty,34.33,5,8.58,180.23,2024-06-09,Credit card,7.7
+INV-10311,A,Colombo,Member,Male,Health and beauty,26.41,9,11.88,249.57,2024-05-31,Cash,9.1
+INV-10312,A,Colombo,Member,Male,Electronic accessories,86.71,9,39.02,819.41,2024-04-07,Cash,8.8
+INV-10313,B,Kandy,Member,Female,Electronic accessories,20.75,2,2.08,43.58,2024-04-07,Ewallet,8.0
+INV-10314,A,Colombo,Normal,Female,Home and lifestyle,76.18,8,30.47,639.91,2024-05-17,Ewallet,8.7
+INV-10315,C,Galle,Normal,Male,Sports and travel,79.7,7,27.89,585.79,2024-04-19,Credit card,9.2
+INV-10316,C,Galle,Normal,Female,Fashion accessories,24.46,5,6.12,128.42,2024-06-03,Cash,8.0
+INV-10317,A,Colombo,Member,Female,Fashion accessories,58.22,1,2.91,61.13,2024-05-10,Cash,4.2
+INV-10318,B,Kandy,Member,Male,Home and lifestyle,52.29,6,15.69,329.43,2024-06-26,Ewallet,6.2
+INV-10319,C,Galle,Normal,Female,Sports and travel,46.9,8,18.76,393.96,2024-02-10,Cash,5.1
+INV-10320,A,Colombo,Normal,Female,Electronic accessories,34.67,9,15.6,327.63,2024-02-11,Credit card,6.4
+INV-10321,B,Kandy,Member,Female,Home and lifestyle,35.09,3,5.26,110.53,2024-02-09,Credit card,6.2
+INV-10322,A,Colombo,Member,Female,Sports and travel,61.82,7,21.64,454.38,2024-06-24,Ewallet,5.1
+INV-10323,A,Colombo,Member,Female,Health and beauty,46.83,6,14.05,295.03,2024-01-12,Ewallet,9.8
+INV-10324,B,Kandy,Member,Male,Food and beverages,35.37,1,1.77,37.14,2024-06-06,Cash,6.5
+INV-10325,B,Kandy,Member,Male,Home and lifestyle,20.77,6,6.23,130.85,2024-03-09,Cash,9.9
+INV-10326,C,Galle,Normal,Female,Fashion accessories,55.1,9,24.8,520.7,2024-05-12,Ewallet,8.9
+INV-10327,A,Colombo,Normal,Female,Home and lifestyle,37.0,9,16.65,349.65,2024-02-29,Cash,8.9
+INV-10328,C,Galle,Normal,Female,Home and lifestyle,90.62,9,40.78,856.36,2024-03-16,Credit card,6.1
+INV-10329,B,Kandy,Member,Male,Home and lifestyle,28.21,8,11.28,236.96,2024-06-28,Credit card,4.5
+INV-10330,A,Colombo,Member,Male,Fashion accessories,75.27,2,7.53,158.07,2024-01-17,Cash,8.5
+INV-10331,C,Galle,Member,Female,Electronic accessories,85.16,3,12.77,268.25,2024-03-06,Ewallet,4.2
+INV-10332,C,Galle,Member,Female,Home and lifestyle,21.61,9,9.72,204.21,2024-01-04,Credit card,7.9
+INV-10333,A,Colombo,Member,Male,Fashion accessories,25.48,5,6.37,133.77,2024-05-21,Cash,4.2
+INV-10334,C,Galle,Normal,Male,Home and lifestyle,81.7,2,8.17,171.57,2024-05-30,Ewallet,7.9
+INV-10335,C,Galle,Member,Female,Fashion accessories,42.03,6,12.61,264.79,2024-02-04,Ewallet,5.4
+INV-10336,B,Kandy,Normal,Female,Fashion accessories,81.22,4,16.24,341.12,2024-06-02,Credit card,4.1
+INV-10337,C,Galle,Member,Male,Electronic accessories,17.11,9,7.7,161.69,2024-01-19,Cash,5.8
+INV-10338,A,Colombo,Member,Male,Sports and travel,96.47,9,43.41,911.64,2024-01-19,Ewallet,5.8
+INV-10339,B,Kandy,Normal,Male,Fashion accessories,25.75,5,6.44,135.19,2024-01-09,Cash,7.2
+INV-10340,A,Colombo,Member,Female,Fashion accessories,83.33,5,20.83,437.48,2024-02-10,Ewallet,5.8
+INV-10341,B,Kandy,Member,Male,Food and beverages,68.44,6,20.53,431.17,2024-03-02,Cash,9.4
+INV-10342,B,Kandy,Member,Male,Sports and travel,45.77,2,4.58,96.12,2024-04-10,Ewallet,7.4
+INV-10343,A,Colombo,Normal,Male,Health and beauty,75.07,9,33.78,709.41,2024-03-05,Cash,9.5
+INV-10344,C,Galle,Member,Male,Health and beauty,45.89,6,13.77,289.11,2024-05-26,Credit card,6.6
+INV-10345,A,Colombo,Normal,Male,Food and beverages,21.21,5,5.3,111.35,2024-06-27,Ewallet,7.8
+INV-10346,C,Galle,Member,Male,Fashion accessories,17.51,4,3.5,73.54,2024-06-10,Ewallet,6.3
+INV-10347,C,Galle,Normal,Female,Health and beauty,98.46,8,39.38,827.06,2024-05-24,Cash,7.8
+INV-10348,B,Kandy,Normal,Male,Health and beauty,9.34,8,3.74,78.46,2024-04-02,Cash,5.4
+INV-10349,A,Colombo,Normal,Female,Health and beauty,64.14,3,9.62,202.04,2024-05-20,Cash,6.7
+INV-10350,B,Kandy,Member,Female,Sports and travel,86.14,1,4.31,90.45,2024-04-06,Credit card,5.3
+INV-10351,C,Galle,Normal,Male,Fashion accessories,81.25,1,4.06,85.31,2024-05-05,Cash,5.3
+INV-10352,A,Colombo,Normal,Male,Home and lifestyle,82.58,1,4.13,86.71,2024-02-28,Ewallet,7.7
+INV-10353,C,Galle,Member,Female,Food and beverages,88.05,3,13.21,277.36,2024-01-01,Ewallet,6.7
+INV-10354,A,Colombo,Member,Female,Electronic accessories,72.83,1,3.64,76.47,2024-01-08,Cash,8.9
+INV-10355,C,Galle,Normal,Female,Electronic accessories,5.2,7,1.82,38.22,2024-03-08,Credit card,4.2
+INV-10356,A,Colombo,Member,Female,Sports and travel,48.34,2,4.83,101.51,2024-04-22,Cash,4.6
+INV-10357,B,Kandy,Member,Male,Health and beauty,35.5,9,15.98,335.48,2024-02-20,Ewallet,9.7
+INV-10358,A,Colombo,Member,Male,Sports and travel,5.96,2,0.6,12.52,2024-01-03,Credit card,4.8
+INV-10359,C,Galle,Normal,Female,Electronic accessories,75.39,6,22.62,474.96,2024-03-21,Cash,9.0
+INV-10360,B,Kandy,Member,Female,Food and beverages,55.59,1,2.78,58.37,2024-03-02,Cash,4.5
+INV-10361,C,Galle,Normal,Female,Food and beverages,37.6,7,13.16,276.36,2024-04-16,Credit card,8.9
+INV-10362,C,Galle,Normal,Female,Sports and travel,12.37,9,5.57,116.9,2024-04-17,Credit card,5.8
+INV-10363,C,Galle,Normal,Male,Electronic accessories,47.76,9,21.49,451.33,2024-02-26,Credit card,6.6
+INV-10364,A,Colombo,Member,Male,Sports and travel,54.95,2,5.5,115.4,2024-06-13,Cash,5.0
+INV-10365,A,Colombo,Normal,Female,Sports and travel,94.93,3,14.24,299.03,2024-06-11,Ewallet,4.2
+INV-10366,C,Galle,Normal,Male,Electronic accessories,11.81,1,0.59,12.4,2024-06-24,Credit card,4.6
+INV-10367,A,Colombo,Member,Female,Home and lifestyle,15.0,1,0.75,15.75,2024-03-07,Ewallet,4.8
+INV-10368,A,Colombo,Member,Female,Home and lifestyle,41.5,6,12.45,261.45,2024-02-19,Credit card,9.6
+INV-10369,C,Galle,Member,Female,Food and beverages,18.97,5,4.74,99.59,2024-02-06,Credit card,5.7
+INV-10370,A,Colombo,Normal,Male,Health and beauty,50.03,6,15.01,315.19,2024-01-29,Cash,7.6
+INV-10371,C,Galle,Normal,Female,Fashion accessories,96.31,4,19.26,404.5,2024-03-08,Cash,4.2
+INV-10372,A,Colombo,Member,Male,Home and lifestyle,50.4,2,5.04,105.84,2024-05-10,Credit card,5.0
+INV-10373,B,Kandy,Member,Female,Sports and travel,29.64,3,4.45,93.37,2024-01-21,Ewallet,5.1
+INV-10374,C,Galle,Normal,Male,Home and lifestyle,56.76,1,2.84,59.6,2024-05-20,Ewallet,7.5
+INV-10375,B,Kandy,Member,Female,Electronic accessories,51.45,3,7.72,162.07,2024-04-13,Credit card,8.7
+INV-10376,A,Colombo,Member,Female,Sports and travel,80.29,3,12.04,252.91,2024-01-05,Cash,5.2
+INV-10377,A,Colombo,Member,Male,Electronic accessories,56.59,3,8.49,178.26,2024-01-11,Credit card,4.8
+INV-10378,A,Colombo,Member,Male,Sports and travel,48.55,6,14.56,305.86,2024-01-05,Cash,4.8
+INV-10379,A,Colombo,Member,Female,Sports and travel,88.32,6,26.5,556.42,2024-02-21,Credit card,4.9
+INV-10380,C,Galle,Member,Female,Home and lifestyle,33.73,4,6.75,141.67,2024-06-27,Cash,5.7
+INV-10381,B,Kandy,Member,Female,Food and beverages,48.32,3,7.25,152.21,2024-06-11,Ewallet,7.6
+INV-10382,A,Colombo,Member,Female,Home and lifestyle,10.65,1,0.53,11.18,2024-03-03,Credit card,7.8
+INV-10383,C,Galle,Normal,Female,Food and beverages,47.59,7,16.66,349.79,2024-06-19,Ewallet,4.1
+INV-10384,B,Kandy,Normal,Male,Home and lifestyle,55.09,5,13.77,289.22,2024-01-30,Cash,6.2
+INV-10385,B,Kandy,Normal,Male,Fashion accessories,5.84,3,0.88,18.4,2024-05-14,Ewallet,5.2
+INV-10386,A,Colombo,Member,Male,Food and beverages,37.47,5,9.37,196.72,2024-05-07,Cash,8.4
+INV-10387,C,Galle,Normal,Male,Health and beauty,89.02,3,13.35,280.41,2024-02-03,Credit card,7.7
+INV-10388,B,Kandy,Normal,Male,Fashion accessories,43.72,6,13.12,275.44,2024-06-21,Credit card,5.8
+INV-10389,A,Colombo,Normal,Male,Electronic accessories,95.74,6,28.72,603.16,2024-05-03,Credit card,5.8
+INV-10390,B,Kandy,Normal,Female,Home and lifestyle,11.93,8,4.77,100.21,2024-05-15,Ewallet,5.8
+INV-10391,B,Kandy,Member,Male,Food and beverages,19.47,7,6.81,143.1,2024-02-08,Cash,9.4
+INV-10392,A,Colombo,Member,Male,Home and lifestyle,65.85,5,16.46,345.71,2024-02-26,Cash,4.2
+INV-10393,B,Kandy,Normal,Female,Electronic accessories,22.85,7,8.0,167.95,2024-02-23,Credit card,7.0
+INV-10394,B,Kandy,Member,Female,Fashion accessories,49.0,4,9.8,205.8,2024-01-04,Cash,5.8
+INV-10395,C,Galle,Member,Female,Electronic accessories,78.66,2,7.87,165.19,2024-03-22,Credit card,6.4
+INV-10396,C,Galle,Member,Male,Electronic accessories,10.16,1,0.51,10.67,2024-04-02,Credit card,5.9
+INV-10397,B,Kandy,Normal,Female,Health and beauty,31.24,6,9.37,196.81,2024-05-13,Cash,9.4
+INV-10398,A,Colombo,Member,Male,Home and lifestyle,12.86,9,5.79,121.53,2024-06-10,Credit card,6.2
+INV-10399,C,Galle,Normal,Female,Sports and travel,94.58,3,14.19,297.93,2024-06-27,Cash,9.5
+INV-10400,A,Colombo,Member,Female,Electronic accessories,70.27,1,3.51,73.78,2024-06-23,Ewallet,9.6
+INV-10401,A,Colombo,Normal,Male,Health and beauty,72.74,5,18.18,381.88,2024-06-23,Cash,9.8
+INV-10402,B,Kandy,Normal,Male,Electronic accessories,30.55,4,6.11,128.31,2024-05-24,Cash,8.7
+INV-10403,B,Kandy,Normal,Female,Fashion accessories,95.9,9,43.16,906.26,2024-04-14,Ewallet,6.9
+INV-10404,A,Colombo,Member,Female,Health and beauty,22.67,5,5.67,119.02,2024-03-13,Credit card,8.9
+INV-10405,C,Galle,Member,Male,Food and beverages,74.4,6,22.32,468.72,2024-06-10,Cash,5.3
+INV-10406,C,Galle,Normal,Female,Food and beverages,16.94,3,2.54,53.36,2024-01-28,Credit card,5.9
+INV-10407,B,Kandy,Member,Male,Health and beauty,60.02,5,15.01,315.11,2024-02-18,Credit card,5.7
+INV-10408,B,Kandy,Member,Male,Fashion accessories,54.01,5,13.5,283.55,2024-01-24,Credit card,8.1
+INV-10409,B,Kandy,Member,Female,Health and beauty,72.39,3,10.86,228.03,2024-01-12,Credit card,7.0
+INV-10410,A,Colombo,Normal,Female,Health and beauty,49.09,4,9.82,206.18,2024-03-24,Ewallet,4.2
+INV-10411,C,Galle,Member,Male,Fashion accessories,25.88,6,7.76,163.04,2024-06-10,Cash,4.1
+INV-10412,B,Kandy,Member,Female,Sports and travel,46.37,5,11.59,243.44,2024-02-26,Credit card,6.1
+INV-10413,C,Galle,Member,Male,Home and lifestyle,67.99,7,23.8,499.73,2024-01-08,Cash,9.3
+INV-10414,C,Galle,Member,Female,Home and lifestyle,79.14,8,31.66,664.78,2024-06-05,Cash,5.2
+INV-10415,A,Colombo,Normal,Female,Health and beauty,28.43,7,9.95,208.96,2024-04-28,Cash,8.0
+INV-10416,B,Kandy,Member,Female,Sports and travel,66.24,6,19.87,417.31,2024-04-15,Cash,6.2
+INV-10417,B,Kandy,Member,Female,Sports and travel,85.48,3,12.82,269.26,2024-04-04,Ewallet,4.9
+INV-10418,C,Galle,Normal,Female,Health and beauty,81.94,4,16.39,344.15,2024-02-16,Ewallet,6.0
+INV-10419,A,Colombo,Normal,Female,Health and beauty,70.55,1,3.53,74.08,2024-02-23,Cash,9.6
+INV-10420,B,Kandy,Member,Female,Food and beverages,33.68,2,3.37,70.73,2024-02-15,Cash,5.5
+INV-10421,B,Kandy,Normal,Female,Fashion accessories,31.1,6,9.33,195.93,2024-05-20,Ewallet,8.6
+INV-10422,B,Kandy,Normal,Male,Home and lifestyle,58.28,6,17.48,367.16,2024-04-17,Cash,6.7
+INV-10423,A,Colombo,Normal,Female,Fashion accessories,98.21,2,9.82,206.24,2024-06-17,Ewallet,9.1
+INV-10424,C,Galle,Member,Male,Electronic accessories,98.21,9,44.19,928.08,2024-01-19,Ewallet,5.3
+INV-10425,C,Galle,Normal,Female,Home and lifestyle,25.33,2,2.53,53.19,2024-01-29,Ewallet,9.9
+INV-10426,A,Colombo,Normal,Male,Food and beverages,94.65,5,23.66,496.91,2024-04-15,Credit card,9.7
+INV-10427,C,Galle,Normal,Female,Electronic accessories,27.04,7,9.46,198.74,2024-03-26,Cash,8.7
+INV-10428,B,Kandy,Member,Female,Sports and travel,62.29,5,15.57,327.02,2024-06-18,Ewallet,4.1
+INV-10429,C,Galle,Normal,Female,Home and lifestyle,9.38,8,3.75,78.79,2024-01-22,Cash,9.1
+INV-10430,C,Galle,Member,Female,Sports and travel,7.77,3,1.17,24.48,2024-01-09,Credit card,9.4
+INV-10431,C,Galle,Member,Male,Health and beauty,92.36,3,13.85,290.93,2024-03-07,Cash,7.0
+INV-10432,B,Kandy,Normal,Female,Health and beauty,92.25,1,4.61,96.86,2024-01-18,Cash,6.7
+INV-10433,A,Colombo,Normal,Male,Electronic accessories,58.59,2,5.86,123.04,2024-06-02,Cash,7.9
+INV-10434,C,Galle,Normal,Male,Health and beauty,53.07,9,23.88,501.51,2024-01-22,Credit card,4.2
+INV-10435,A,Colombo,Member,Female,Home and lifestyle,26.36,4,5.27,110.71,2024-05-28,Ewallet,7.5
+INV-10436,B,Kandy,Member,Female,Food and beverages,84.77,7,29.67,623.06,2024-05-28,Credit card,9.4
+INV-10437,C,Galle,Member,Female,Health and beauty,50.25,2,5.03,105.53,2024-04-21,Ewallet,5.2
+INV-10438,C,Galle,Normal,Male,Home and lifestyle,8.12,9,3.65,76.73,2024-06-13,Cash,6.2
+INV-10439,C,Galle,Normal,Female,Food and beverages,14.03,8,5.61,117.85,2024-01-24,Credit card,4.3
+INV-10440,C,Galle,Normal,Female,Food and beverages,53.99,1,2.7,56.69,2024-03-09,Ewallet,7.2
+INV-10441,B,Kandy,Member,Female,Fashion accessories,56.94,9,25.62,538.08,2024-03-10,Cash,4.0
+INV-10442,A,Colombo,Member,Male,Sports and travel,97.44,7,34.1,716.18,2024-01-03,Ewallet,5.2
+INV-10443,B,Kandy,Normal,Male,Health and beauty,74.29,6,22.29,468.03,2024-05-20,Ewallet,8.4
+INV-10444,B,Kandy,Member,Male,Fashion accessories,33.78,5,8.45,177.35,2024-05-05,Ewallet,8.3
+INV-10445,C,Galle,Normal,Male,Fashion accessories,81.64,7,28.57,600.05,2024-05-28,Cash,5.3
+INV-10446,C,Galle,Member,Male,Home and lifestyle,44.37,2,4.44,93.18,2024-01-10,Credit card,8.7
+INV-10447,A,Colombo,Member,Male,Food and beverages,39.36,4,7.87,165.31,2024-04-11,Cash,7.8
+INV-10448,A,Colombo,Member,Male,Electronic accessories,72.31,3,10.85,227.78,2024-04-13,Ewallet,6.2
+INV-10449,C,Galle,Normal,Male,Food and beverages,48.86,1,2.44,51.3,2024-05-05,Cash,4.7
+INV-10450,A,Colombo,Member,Female,Fashion accessories,7.93,9,3.57,74.94,2024-03-24,Cash,5.2
+INV-10451,C,Galle,Member,Male,Health and beauty,16.29,1,0.81,17.1,2024-03-21,Ewallet,8.4
+INV-10452,B,Kandy,Member,Male,Sports and travel,20.49,4,4.1,86.06,2024-06-11,Credit card,6.3
+INV-10453,B,Kandy,Normal,Female,Home and lifestyle,63.51,2,6.35,133.37,2024-06-05,Ewallet,6.6
+INV-10454,B,Kandy,Member,Male,Food and beverages,56.91,1,2.85,59.76,2024-01-27,Credit card,7.2
+INV-10455,A,Colombo,Normal,Male,Home and lifestyle,96.34,3,14.45,303.47,2024-03-29,Ewallet,9.7
+INV-10456,C,Galle,Member,Female,Fashion accessories,35.07,6,10.52,220.94,2024-04-28,Ewallet,8.0
+INV-10457,B,Kandy,Normal,Female,Sports and travel,84.12,3,12.62,264.98,2024-04-22,Credit card,7.8
+INV-10458,A,Colombo,Member,Male,Sports and travel,34.14,1,1.71,35.85,2024-03-18,Cash,9.6
+INV-10459,B,Kandy,Normal,Male,Home and lifestyle,28.48,1,1.42,29.9,2024-05-02,Credit card,5.7
+INV-10460,B,Kandy,Normal,Female,Fashion accessories,40.52,4,8.1,170.18,2024-05-26,Credit card,9.9
+INV-10461,A,Colombo,Normal,Male,Health and beauty,14.63,8,5.85,122.89,2024-05-15,Credit card,5.7
+INV-10462,B,Kandy,Normal,Male,Sports and travel,54.28,1,2.71,56.99,2024-03-02,Cash,4.6
+INV-10463,A,Colombo,Member,Male,Sports and travel,23.03,4,4.61,96.73,2024-03-11,Ewallet,6.5
+INV-10464,C,Galle,Normal,Female,Electronic accessories,24.51,9,11.03,231.62,2024-06-14,Credit card,8.4
+INV-10465,B,Kandy,Member,Female,Sports and travel,62.35,7,21.82,458.27,2024-02-10,Credit card,5.0
+INV-10466,C,Galle,Normal,Female,Home and lifestyle,64.25,2,6.43,134.93,2024-05-13,Ewallet,5.6
+INV-10467,C,Galle,Normal,Male,Home and lifestyle,69.22,1,3.46,72.68,2024-04-09,Ewallet,8.0
+INV-10468,B,Kandy,Member,Female,Food and beverages,87.28,1,4.36,91.64,2024-03-19,Ewallet,4.7
+INV-10469,B,Kandy,Normal,Female,Electronic accessories,94.21,5,23.55,494.6,2024-06-06,Cash,5.2
+INV-10470,A,Colombo,Member,Male,Health and beauty,43.77,1,2.19,45.96,2024-06-12,Ewallet,6.3
+INV-10471,A,Colombo,Normal,Female,Fashion accessories,25.95,9,11.68,245.23,2024-06-24,Credit card,9.0
+INV-10472,A,Colombo,Normal,Male,Food and beverages,52.31,6,15.69,329.55,2024-05-06,Cash,6.0
+INV-10473,C,Galle,Member,Female,Sports and travel,29.58,9,13.31,279.53,2024-01-17,Ewallet,6.6
+INV-10474,A,Colombo,Normal,Male,Health and beauty,68.71,2,6.87,144.29,2024-05-30,Ewallet,8.3
+INV-10475,C,Galle,Member,Male,Electronic accessories,7.8,1,0.39,8.19,2024-02-09,Ewallet,5.3
+INV-10476,A,Colombo,Normal,Female,Electronic accessories,45.35,1,2.27,47.62,2024-03-22,Credit card,8.0
+INV-10477,C,Galle,Normal,Female,Health and beauty,83.18,8,33.27,698.71,2024-04-29,Ewallet,5.2
+INV-10478,B,Kandy,Normal,Male,Health and beauty,32.69,1,1.63,34.32,2024-02-08,Cash,9.5
+INV-10479,A,Colombo,Member,Male,Electronic accessories,90.06,9,40.53,851.07,2024-02-27,Ewallet,4.2
+INV-10480,C,Galle,Normal,Male,Food and beverages,72.02,8,28.81,604.97,2024-03-19,Credit card,6.7
+INV-10481,B,Kandy,Normal,Female,Food and beverages,52.51,9,23.63,496.22,2024-04-16,Credit card,5.2
+INV-10482,C,Galle,Normal,Male,Health and beauty,31.7,3,4.75,99.85,2024-04-11,Credit card,6.5
+INV-10483,A,Colombo,Normal,Male,Electronic accessories,20.24,5,5.06,106.26,2024-04-18,Ewallet,8.7
+INV-10484,C,Galle,Normal,Female,Home and lifestyle,15.49,5,3.87,81.32,2024-02-25,Credit card,4.0
+INV-10485,C,Galle,Member,Male,Fashion accessories,29.21,4,5.84,122.68,2024-02-01,Ewallet,9.2
+INV-10486,A,Colombo,Member,Female,Health and beauty,36.04,1,1.8,37.84,2024-04-22,Cash,7.0
+INV-10487,A,Colombo,Member,Female,Health and beauty,42.31,3,6.35,133.28,2024-04-27,Cash,9.0
+INV-10488,B,Kandy,Normal,Male,Fashion accessories,89.02,7,31.16,654.3,2024-01-29,Ewallet,6.8
+INV-10489,A,Colombo,Member,Male,Health and beauty,44.05,4,8.81,185.01,2024-04-13,Cash,5.4
+INV-10490,B,Kandy,Normal,Male,Fashion accessories,55.53,2,5.55,116.61,2024-05-05,Ewallet,5.8
+INV-10491,B,Kandy,Member,Female,Sports and travel,88.76,3,13.31,279.59,2024-01-11,Credit card,5.3
+INV-10492,C,Galle,Normal,Male,Fashion accessories,10.48,6,3.14,66.02,2024-06-04,Ewallet,5.6
+INV-10493,A,Colombo,Member,Male,Electronic accessories,44.4,1,2.22,46.62,2024-06-16,Ewallet,6.6
+INV-10494,B,Kandy,Member,Female,Health and beauty,21.31,2,2.13,44.75,2024-06-10,Cash,6.0
+INV-10495,C,Galle,Member,Male,Electronic accessories,15.96,1,0.8,16.76,2024-01-17,Ewallet,7.0
+INV-10496,A,Colombo,Normal,Male,Food and beverages,42.23,1,2.11,44.34,2024-03-02,Cash,8.1
+INV-10497,C,Galle,Member,Male,Electronic accessories,11.56,3,1.73,36.41,2024-05-03,Cash,7.4
+INV-10498,B,Kandy,Member,Male,Fashion accessories,73.73,8,29.49,619.33,2024-03-20,Cash,8.5
+INV-10499,C,Galle,Normal,Male,Home and lifestyle,17.1,6,5.13,107.73,2024-05-26,Credit card,8.7
+INV-10500,A,Colombo,Normal,Female,Health and beauty,88.84,3,13.33,279.85,2024-05-25,Ewallet,4.1
+INV-10501,B,Kandy,Member,Male,Sports and travel,11.36,6,3.41,71.57,2024-03-19,Cash,6.9
+INV-10502,A,Colombo,Normal,Male,Sports and travel,12.04,2,1.2,25.28,2024-05-02,Credit card,7.1
+INV-10503,A,Colombo,Normal,Female,Home and lifestyle,47.41,3,7.11,149.34,2024-03-02,Ewallet,6.1
+INV-10504,C,Galle,Member,Male,Sports and travel,67.39,2,6.74,141.52,2024-06-07,Credit card,8.0
+INV-10505,A,Colombo,Member,Female,Electronic accessories,14.85,9,6.68,140.33,2024-04-10,Cash,7.5
+INV-10506,B,Kandy,Member,Male,Sports and travel,81.29,4,16.26,341.42,2024-01-29,Ewallet,4.8
+INV-10507,C,Galle,Member,Female,Home and lifestyle,67.94,6,20.38,428.02,2024-01-21,Credit card,8.5
+INV-10508,B,Kandy,Normal,Female,Food and beverages,59.99,6,18.0,377.94,2024-01-13,Ewallet,8.5
+INV-10509,B,Kandy,Normal,Male,Home and lifestyle,41.69,8,16.68,350.2,2024-05-09,Credit card,5.9
+INV-10510,B,Kandy,Normal,Female,Home and lifestyle,91.24,1,4.56,95.8,2024-03-30,Ewallet,7.5
+INV-10511,B,Kandy,Normal,Male,Home and lifestyle,96.06,1,4.8,100.86,2024-06-14,Ewallet,5.6
+INV-10512,B,Kandy,Member,Male,Sports and travel,26.38,5,6.6,138.5,2024-05-14,Credit card,8.2
+INV-10513,B,Kandy,Member,Female,Sports and travel,67.89,4,13.58,285.14,2024-04-10,Cash,6.8
+INV-10514,A,Colombo,Member,Female,Home and lifestyle,49.08,6,14.72,309.2,2024-03-19,Cash,4.2
+INV-10515,B,Kandy,Normal,Male,Food and beverages,68.35,6,20.5,430.6,2024-04-13,Cash,6.6
+INV-10516,B,Kandy,Normal,Male,Fashion accessories,13.96,8,5.58,117.26,2024-06-24,Ewallet,5.5
+INV-10517,C,Galle,Member,Male,Food and beverages,93.69,3,14.05,295.12,2024-01-13,Cash,10.0
+INV-10518,C,Galle,Member,Female,Sports and travel,7.13,5,1.78,37.43,2024-02-17,Cash,8.7
+INV-10519,C,Galle,Normal,Female,Home and lifestyle,6.5,8,2.6,54.6,2024-04-08,Ewallet,7.7
+INV-10520,A,Colombo,Member,Male,Home and lifestyle,87.12,3,13.07,274.43,2024-06-19,Credit card,7.5
+INV-10521,B,Kandy,Member,Male,Home and lifestyle,18.15,9,8.17,171.52,2024-04-19,Credit card,5.4
+INV-10522,C,Galle,Normal,Female,Sports and travel,63.76,5,15.94,334.74,2024-04-22,Credit card,10.0
+INV-10523,B,Kandy,Normal,Female,Home and lifestyle,61.35,2,6.14,128.84,2024-01-21,Cash,6.2
+INV-10524,C,Galle,Normal,Female,Home and lifestyle,70.63,9,31.78,667.45,2024-03-05,Ewallet,7.9
+INV-10525,A,Colombo,Member,Male,Food and beverages,22.04,6,6.61,138.85,2024-06-22,Credit card,6.7
+INV-10526,B,Kandy,Member,Male,Sports and travel,6.82,1,0.34,7.16,2024-02-09,Credit card,7.7
+INV-10527,B,Kandy,Member,Male,Electronic accessories,91.47,8,36.59,768.35,2024-02-06,Cash,9.7
+INV-10528,B,Kandy,Normal,Female,Home and lifestyle,66.04,6,19.81,416.05,2024-05-29,Cash,7.5
+INV-10529,B,Kandy,Normal,Female,Fashion accessories,13.03,4,2.61,54.73,2024-01-07,Cash,9.3
+INV-10530,C,Galle,Normal,Male,Health and beauty,89.18,5,22.3,468.2,2024-06-11,Ewallet,8.8
+INV-10531,A,Colombo,Member,Male,Food and beverages,90.25,7,31.59,663.34,2024-04-19,Ewallet,7.7
+INV-10532,A,Colombo,Normal,Female,Food and beverages,97.66,1,4.88,102.54,2024-05-26,Credit card,8.0
+INV-10533,C,Galle,Normal,Male,Sports and travel,79.99,7,28.0,587.93,2024-02-19,Credit card,5.3
+INV-10534,B,Kandy,Member,Female,Health and beauty,12.11,5,3.03,63.58,2024-02-09,Ewallet,7.2
+INV-10535,C,Galle,Normal,Female,Electronic accessories,35.99,8,14.4,302.32,2024-02-08,Cash,5.3
+INV-10536,A,Colombo,Normal,Female,Electronic accessories,33.74,4,6.75,141.71,2024-06-14,Ewallet,5.3
+INV-10537,C,Galle,Member,Male,Sports and travel,30.78,6,9.23,193.91,2024-02-15,Credit card,6.9
+INV-10538,A,Colombo,Normal,Male,Sports and travel,50.46,8,20.18,423.86,2024-04-21,Credit card,5.8
+INV-10539,C,Galle,Normal,Male,Electronic accessories,12.82,7,4.49,94.23,2024-01-09,Credit card,9.9
+INV-10540,A,Colombo,Normal,Male,Electronic accessories,37.97,2,3.8,79.74,2024-01-15,Ewallet,8.0
+INV-10541,C,Galle,Normal,Female,Electronic accessories,17.0,1,0.85,17.85,2024-03-22,Cash,8.6
+INV-10542,A,Colombo,Member,Male,Home and lifestyle,51.79,6,15.54,326.28,2024-02-17,Credit card,9.0
+INV-10543,C,Galle,Normal,Male,Food and beverages,71.36,9,32.11,674.35,2024-03-21,Cash,7.1
+INV-10544,A,Colombo,Normal,Male,Fashion accessories,53.46,9,24.06,505.2,2024-05-11,Ewallet,7.1
+INV-10545,A,Colombo,Normal,Female,Food and beverages,75.45,6,22.64,475.34,2024-06-04,Ewallet,4.8
+INV-10546,A,Colombo,Normal,Female,Fashion accessories,43.62,6,13.09,274.81,2024-01-06,Credit card,7.6
+INV-10547,C,Galle,Member,Male,Food and beverages,94.2,1,4.71,98.91,2024-02-21,Cash,8.4
+INV-10548,C,Galle,Member,Male,Fashion accessories,25.95,5,6.49,136.24,2024-05-11,Cash,9.2
+INV-10549,A,Colombo,Normal,Male,Health and beauty,87.71,2,8.77,184.19,2024-06-12,Cash,4.3
+INV-10550,A,Colombo,Normal,Female,Home and lifestyle,38.37,1,1.92,40.29,2024-04-18,Ewallet,5.8
+INV-10551,B,Kandy,Normal,Male,Food and beverages,62.94,7,22.03,462.61,2024-01-16,Ewallet,4.0
+INV-10552,B,Kandy,Member,Female,Electronic accessories,77.24,1,3.86,81.1,2024-04-03,Credit card,8.2
+INV-10553,A,Colombo,Member,Female,Home and lifestyle,69.07,5,17.27,362.62,2024-04-25,Ewallet,4.3
+INV-10554,A,Colombo,Normal,Female,Health and beauty,49.49,5,12.37,259.82,2024-02-26,Cash,4.3
+INV-10555,B,Kandy,Normal,Male,Sports and travel,99.66,3,14.95,313.93,2024-05-15,Ewallet,8.5
+INV-10556,B,Kandy,Member,Male,Home and lifestyle,71.08,8,28.43,597.07,2024-04-04,Cash,5.2
+INV-10557,A,Colombo,Member,Female,Fashion accessories,27.51,5,6.88,144.43,2024-03-26,Credit card,7.4
+INV-10558,B,Kandy,Member,Male,Home and lifestyle,6.82,3,1.02,21.48,2024-04-24,Ewallet,7.1
+INV-10559,A,Colombo,Member,Male,Sports and travel,36.56,2,3.66,76.78,2024-01-17,Credit card,8.0
+INV-10560,C,Galle,Member,Male,Sports and travel,23.27,2,2.33,48.87,2024-03-08,Credit card,7.7
+INV-10561,B,Kandy,Normal,Female,Health and beauty,91.73,4,18.35,385.27,2024-04-14,Ewallet,9.8
+INV-10562,B,Kandy,Normal,Male,Sports and travel,80.48,3,12.07,253.51,2024-05-08,Credit card,4.9
+INV-10563,B,Kandy,Normal,Female,Electronic accessories,99.21,1,4.96,104.17,2024-05-11,Credit card,9.6
+INV-10564,C,Galle,Normal,Male,Fashion accessories,13.77,8,5.51,115.67,2024-01-25,Ewallet,7.6
+INV-10565,B,Kandy,Normal,Male,Electronic accessories,22.99,8,9.2,193.12,2024-05-27,Credit card,6.8
+INV-10566,C,Galle,Member,Female,Health and beauty,90.91,5,22.73,477.28,2024-01-15,Ewallet,4.7
+INV-10567,A,Colombo,Normal,Female,Sports and travel,68.03,2,6.8,142.86,2024-05-11,Ewallet,9.1
+INV-10568,C,Galle,Normal,Male,Electronic accessories,15.17,6,4.55,95.57,2024-05-28,Cash,5.1
+INV-10569,A,Colombo,Member,Female,Fashion accessories,83.14,5,20.79,436.49,2024-05-22,Credit card,8.4
+INV-10570,B,Kandy,Member,Female,Food and beverages,18.02,9,8.11,170.29,2024-03-10,Cash,5.0
+INV-10571,C,Galle,Normal,Male,Sports and travel,37.68,7,13.19,276.95,2024-04-13,Ewallet,8.0
+INV-10572,C,Galle,Normal,Male,Home and lifestyle,44.03,9,19.81,416.08,2024-03-01,Cash,9.7
+INV-10573,B,Kandy,Member,Male,Fashion accessories,59.8,7,20.93,439.53,2024-04-02,Cash,6.2
+INV-10574,A,Colombo,Normal,Male,Fashion accessories,90.09,2,9.01,189.19,2024-01-11,Ewallet,8.4
+INV-10575,B,Kandy,Member,Male,Fashion accessories,80.0,8,32.0,672.0,2024-05-01,Credit card,5.8
+INV-10576,A,Colombo,Normal,Male,Sports and travel,8.02,5,2.0,42.1,2024-03-29,Cash,5.4
+INV-10577,C,Galle,Member,Male,Electronic accessories,25.73,5,6.43,135.08,2024-06-18,Cash,7.7
+INV-10578,C,Galle,Normal,Female,Fashion accessories,82.97,6,24.89,522.71,2024-06-23,Cash,9.4
+INV-10579,A,Colombo,Normal,Female,Food and beverages,57.94,1,2.9,60.84,2024-01-06,Ewallet,9.0
+INV-10580,B,Kandy,Normal,Male,Home and lifestyle,22.35,8,8.94,187.74,2024-01-13,Cash,8.9
+INV-10581,C,Galle,Member,Female,Electronic accessories,33.81,3,5.07,106.5,2024-02-18,Ewallet,4.1
+INV-10582,A,Colombo,Normal,Female,Home and lifestyle,62.16,5,15.54,326.34,2024-05-25,Cash,5.9
+INV-10583,A,Colombo,Member,Male,Home and lifestyle,72.9,7,25.52,535.82,2024-03-03,Ewallet,6.5
+INV-10584,C,Galle,Normal,Female,Home and lifestyle,67.87,1,3.39,71.26,2024-06-08,Credit card,7.9
+INV-10585,A,Colombo,Member,Male,Sports and travel,46.63,7,16.32,342.73,2024-05-20,Credit card,5.5
+INV-10586,B,Kandy,Member,Female,Sports and travel,56.09,5,14.02,294.47,2024-02-09,Ewallet,4.4
+INV-10587,B,Kandy,Normal,Female,Home and lifestyle,19.85,2,1.99,41.69,2024-06-07,Cash,7.3
+INV-10588,C,Galle,Normal,Male,Electronic accessories,25.94,8,10.38,217.9,2024-05-04,Cash,4.3
+INV-10589,C,Galle,Member,Male,Food and beverages,13.68,6,4.1,86.18,2024-06-15,Credit card,7.2
+INV-10590,C,Galle,Normal,Female,Electronic accessories,89.89,7,31.46,660.69,2024-04-17,Cash,9.0
+INV-10591,C,Galle,Normal,Female,Health and beauty,52.55,2,5.25,110.35,2024-01-06,Ewallet,5.5
+INV-10592,C,Galle,Member,Female,Health and beauty,30.84,1,1.54,32.38,2024-02-10,Ewallet,8.2
+INV-10593,A,Colombo,Normal,Male,Sports and travel,86.43,8,34.57,726.01,2024-05-29,Ewallet,8.8
+INV-10594,C,Galle,Normal,Male,Fashion accessories,48.17,3,7.23,151.74,2024-01-18,Cash,10.0
+INV-10595,C,Galle,Member,Male,Food and beverages,94.16,7,32.96,692.08,2024-02-16,Ewallet,4.4
+INV-10596,B,Kandy,Normal,Male,Health and beauty,78.75,2,7.88,165.38,2024-03-14,Credit card,5.0
+INV-10597,B,Kandy,Member,Female,Home and lifestyle,12.99,7,4.55,95.48,2024-04-25,Credit card,8.8
+INV-10598,B,Kandy,Member,Male,Health and beauty,27.21,5,6.8,142.85,2024-05-05,Credit card,9.0
+INV-10599,A,Colombo,Normal,Male,Home and lifestyle,44.86,6,13.46,282.62,2024-01-18,Ewallet,5.3
+INV-10600,A,Colombo,Member,Male,Electronic accessories,74.46,6,22.34,469.1,2024-03-16,Cash,8.7
+INV-10601,C,Galle,Member,Male,Fashion accessories,5.59,8,2.24,46.96,2024-03-03,Cash,9.4
+INV-10602,B,Kandy,Member,Female,Food and beverages,20.52,1,1.03,21.55,2024-03-30,Credit card,5.4
+INV-10603,A,Colombo,Normal,Female,Electronic accessories,64.51,5,16.13,338.68,2024-03-11,Cash,4.5
+INV-10604,A,Colombo,Member,Female,Sports and travel,47.0,3,7.05,148.05,2024-01-19,Cash,6.9
+INV-10605,B,Kandy,Normal,Male,Sports and travel,24.82,5,6.21,130.31,2024-01-25,Credit card,8.6
+INV-10606,C,Galle,Normal,Male,Fashion accessories,39.3,6,11.79,247.59,2024-04-09,Credit card,4.8
+INV-10607,A,Colombo,Normal,Female,Food and beverages,37.07,2,3.71,77.85,2024-04-09,Credit card,5.2
+INV-10608,C,Galle,Normal,Female,Sports and travel,33.24,7,11.63,244.31,2024-03-19,Cash,4.7
+INV-10609,A,Colombo,Normal,Male,Fashion accessories,56.83,2,5.68,119.34,2024-03-15,Cash,6.4
+INV-10610,B,Kandy,Member,Female,Sports and travel,68.77,2,6.88,144.42,2024-05-26,Credit card,4.2
+INV-10611,B,Kandy,Member,Male,Home and lifestyle,38.42,3,5.76,121.02,2024-04-04,Cash,7.5
+INV-10612,B,Kandy,Normal,Male,Fashion accessories,46.26,2,4.63,97.15,2024-06-15,Cash,7.7
+INV-10613,C,Galle,Member,Female,Electronic accessories,70.46,1,3.52,73.98,2024-04-20,Credit card,4.8
+INV-10614,C,Galle,Member,Female,Electronic accessories,49.74,1,2.49,52.23,2024-04-15,Ewallet,7.9
+INV-10615,B,Kandy,Member,Male,Sports and travel,32.34,2,3.23,67.91,2024-01-27,Cash,8.0
+INV-10616,B,Kandy,Normal,Female,Fashion accessories,62.3,2,6.23,130.83,2024-01-28,Cash,7.5
+INV-10617,A,Colombo,Normal,Male,Fashion accessories,49.09,8,19.64,412.36,2024-02-11,Ewallet,5.9
+INV-10618,A,Colombo,Normal,Male,Home and lifestyle,66.79,6,20.04,420.78,2024-02-10,Credit card,4.7
+INV-10619,B,Kandy,Normal,Male,Electronic accessories,61.44,8,24.58,516.1,2024-04-05,Cash,4.8
+INV-10620,B,Kandy,Member,Male,Sports and travel,84.99,7,29.75,624.68,2024-06-12,Credit card,7.8
+INV-10621,C,Galle,Member,Male,Sports and travel,65.17,9,29.33,615.86,2024-04-10,Cash,9.8
+INV-10622,C,Galle,Normal,Female,Electronic accessories,52.53,5,13.13,275.78,2024-03-16,Credit card,7.6
+INV-10623,B,Kandy,Member,Female,Food and beverages,72.9,4,14.58,306.18,2024-04-09,Cash,8.4
+INV-10624,A,Colombo,Member,Male,Food and beverages,84.57,4,16.91,355.19,2024-05-02,Ewallet,9.7
+INV-10625,A,Colombo,Member,Male,Fashion accessories,67.87,8,27.15,570.11,2024-05-19,Cash,4.8
+INV-10626,A,Colombo,Member,Female,Health and beauty,84.54,7,29.59,621.37,2024-06-17,Credit card,4.8
+INV-10627,C,Galle,Normal,Male,Home and lifestyle,52.4,5,13.1,275.1,2024-03-19,Ewallet,4.6
+INV-10628,A,Colombo,Member,Female,Fashion accessories,6.3,3,0.94,19.84,2024-02-01,Cash,6.1
+INV-10629,C,Galle,Normal,Male,Health and beauty,83.24,5,20.81,437.01,2024-04-04,Credit card,7.1
+INV-10630,B,Kandy,Member,Female,Sports and travel,62.68,9,28.21,592.33,2024-03-27,Ewallet,6.3
+INV-10631,C,Galle,Normal,Female,Home and lifestyle,98.8,8,39.52,829.92,2024-01-20,Credit card,6.4
+INV-10632,C,Galle,Member,Female,Food and beverages,82.19,5,20.55,431.5,2024-03-24,Credit card,5.8
+INV-10633,A,Colombo,Member,Male,Home and lifestyle,70.99,1,3.55,74.54,2024-04-17,Cash,7.8
+INV-10634,A,Colombo,Normal,Male,Food and beverages,81.39,3,12.21,256.38,2024-06-19,Cash,7.0
+INV-10635,A,Colombo,Member,Male,Food and beverages,7.44,6,2.23,46.87,2024-03-26,Ewallet,5.8
+INV-10636,C,Galle,Normal,Male,Electronic accessories,26.47,8,10.59,222.35,2024-05-30,Ewallet,9.8
+INV-10637,A,Colombo,Normal,Male,Home and lifestyle,56.43,4,11.29,237.01,2024-01-12,Ewallet,7.9
+INV-10638,C,Galle,Member,Female,Fashion accessories,11.34,6,3.4,71.44,2024-06-22,Credit card,7.1
+INV-10639,A,Colombo,Normal,Male,Sports and travel,63.3,1,3.17,66.47,2024-04-27,Ewallet,9.9
+INV-10640,C,Galle,Normal,Female,Fashion accessories,65.89,4,13.18,276.74,2024-05-19,Ewallet,5.1
+INV-10641,C,Galle,Member,Male,Health and beauty,91.58,5,22.89,480.79,2024-05-04,Credit card,5.9
+INV-10642,B,Kandy,Normal,Male,Fashion accessories,36.48,6,10.94,229.82,2024-05-01,Ewallet,7.8
+INV-10643,B,Kandy,Member,Male,Health and beauty,57.29,7,20.05,421.08,2024-01-26,Cash,5.9
+INV-10644,B,Kandy,Normal,Male,Fashion accessories,49.34,1,2.47,51.81,2024-04-01,Cash,7.0
+INV-10645,C,Galle,Member,Female,Health and beauty,47.92,4,9.58,201.26,2024-06-27,Credit card,6.4
+INV-10646,B,Kandy,Normal,Female,Fashion accessories,63.33,5,15.83,332.48,2024-03-04,Ewallet,6.7
+INV-10647,A,Colombo,Member,Male,Electronic accessories,94.35,6,28.3,594.4,2024-05-17,Cash,4.8
+INV-10648,C,Galle,Normal,Male,Health and beauty,54.9,2,5.49,115.29,2024-06-10,Cash,6.4
+INV-10649,C,Galle,Normal,Female,Health and beauty,71.33,4,14.27,299.59,2024-02-04,Cash,7.3
+INV-10650,C,Galle,Member,Female,Fashion accessories,33.07,4,6.61,138.89,2024-04-30,Credit card,4.5
+INV-10651,A,Colombo,Member,Female,Fashion accessories,18.63,4,3.73,78.25,2024-06-24,Ewallet,7.7
+INV-10652,A,Colombo,Normal,Female,Fashion accessories,83.7,6,25.11,527.31,2024-02-05,Credit card,6.9
+INV-10653,B,Kandy,Member,Female,Electronic accessories,31.32,7,10.96,230.2,2024-03-27,Credit card,8.1
+INV-10654,A,Colombo,Member,Male,Electronic accessories,42.44,8,16.98,356.5,2024-04-04,Credit card,8.8
+INV-10655,A,Colombo,Normal,Female,Fashion accessories,6.0,1,0.3,6.3,2024-06-03,Ewallet,4.9
+INV-10656,A,Colombo,Member,Female,Food and beverages,88.02,7,30.81,646.95,2024-01-15,Credit card,5.4
+INV-10657,C,Galle,Member,Male,Electronic accessories,41.19,6,12.36,259.5,2024-06-14,Cash,4.8
+INV-10658,B,Kandy,Normal,Male,Electronic accessories,47.04,4,9.41,197.57,2024-04-02,Credit card,5.2
+INV-10659,B,Kandy,Member,Male,Food and beverages,83.46,6,25.04,525.8,2024-02-24,Ewallet,6.8
+INV-10660,C,Galle,Member,Female,Food and beverages,56.41,3,8.46,177.69,2024-05-29,Cash,7.8
+INV-10661,C,Galle,Normal,Male,Electronic accessories,79.84,5,19.96,419.16,2024-01-15,Ewallet,7.1
+INV-10662,A,Colombo,Normal,Male,Home and lifestyle,6.17,3,0.93,19.44,2024-01-06,Ewallet,5.1
+INV-10663,B,Kandy,Normal,Male,Electronic accessories,53.61,3,8.04,168.87,2024-03-24,Ewallet,9.3
+INV-10664,C,Galle,Member,Male,Health and beauty,10.89,8,4.36,91.48,2024-02-29,Credit card,7.4
+INV-10665,A,Colombo,Normal,Female,Health and beauty,15.79,7,5.53,116.06,2024-01-22,Cash,4.6
+INV-10666,A,Colombo,Member,Female,Sports and travel,47.86,8,19.14,402.02,2024-03-29,Cash,5.8
+INV-10667,B,Kandy,Member,Male,Fashion accessories,76.89,9,34.6,726.61,2024-06-19,Cash,5.0
+INV-10668,B,Kandy,Member,Male,Sports and travel,93.16,2,9.32,195.64,2024-06-27,Ewallet,8.0
+INV-10669,C,Galle,Normal,Female,Health and beauty,44.3,4,8.86,186.06,2024-03-07,Credit card,7.5
+INV-10670,B,Kandy,Member,Male,Health and beauty,74.22,7,25.98,545.52,2024-05-27,Credit card,6.4
+INV-10671,B,Kandy,Member,Female,Sports and travel,80.76,2,8.08,169.6,2024-04-23,Ewallet,7.5
+INV-10672,A,Colombo,Member,Female,Fashion accessories,66.51,3,9.98,209.51,2024-01-14,Credit card,10.0
+INV-10673,A,Colombo,Member,Male,Fashion accessories,26.34,9,11.85,248.91,2024-05-30,Credit card,7.8
+INV-10674,C,Galle,Normal,Male,Health and beauty,36.75,7,12.86,270.11,2024-05-26,Ewallet,5.6
+INV-10675,A,Colombo,Normal,Male,Home and lifestyle,22.22,5,5.55,116.65,2024-06-16,Credit card,8.2
+INV-10676,A,Colombo,Normal,Female,Home and lifestyle,63.77,6,19.13,401.75,2024-06-21,Credit card,4.4
+INV-10677,C,Galle,Member,Male,Health and beauty,95.18,5,23.8,499.7,2024-03-05,Credit card,6.6
+INV-10678,C,Galle,Member,Female,Fashion accessories,33.77,7,11.82,248.21,2024-03-17,Ewallet,6.9
+INV-10679,B,Kandy,Member,Male,Home and lifestyle,59.68,1,2.98,62.66,2024-02-14,Credit card,7.9
+INV-10680,C,Galle,Normal,Female,Sports and travel,83.61,3,12.54,263.37,2024-03-31,Credit card,6.1
+INV-10681,C,Galle,Normal,Female,Food and beverages,71.02,9,31.96,671.14,2024-03-17,Cash,8.8
+INV-10682,C,Galle,Member,Female,Health and beauty,35.14,6,10.54,221.38,2024-01-25,Credit card,6.5
+INV-10683,B,Kandy,Normal,Male,Home and lifestyle,44.47,9,20.01,420.24,2024-05-21,Credit card,5.5
+INV-10684,C,Galle,Member,Female,Health and beauty,21.57,3,3.24,67.95,2024-04-25,Cash,4.4
+INV-10685,A,Colombo,Member,Male,Sports and travel,29.09,1,1.45,30.54,2024-05-05,Ewallet,5.2
+INV-10686,B,Kandy,Member,Male,Health and beauty,89.61,2,8.96,188.18,2024-01-16,Credit card,7.8
+INV-10687,C,Galle,Normal,Female,Electronic accessories,29.3,3,4.4,92.3,2024-02-03,Cash,5.0
+INV-10688,A,Colombo,Normal,Male,Home and lifestyle,61.43,5,15.36,322.51,2024-02-08,Ewallet,6.6
+INV-10689,B,Kandy,Normal,Female,Sports and travel,78.4,9,35.28,740.88,2024-05-04,Cash,5.3
+INV-10690,C,Galle,Member,Female,Sports and travel,6.32,8,2.53,53.09,2024-01-16,Ewallet,8.0
+INV-10691,C,Galle,Normal,Male,Electronic accessories,57.95,5,14.49,304.24,2024-04-20,Credit card,6.8
+INV-10692,A,Colombo,Normal,Male,Fashion accessories,93.52,9,42.08,883.76,2024-01-09,Credit card,9.3
+INV-10693,A,Colombo,Member,Female,Food and beverages,5.09,5,1.27,26.72,2024-01-12,Cash,4.8
+INV-10694,B,Kandy,Normal,Female,Sports and travel,91.61,9,41.22,865.71,2024-01-23,Ewallet,8.6
+INV-10695,C,Galle,Member,Male,Electronic accessories,12.95,3,1.94,40.79,2024-01-20,Ewallet,9.3
+INV-10696,A,Colombo,Member,Female,Electronic accessories,22.33,9,10.05,211.02,2024-04-28,Credit card,8.4
+INV-10697,C,Galle,Normal,Female,Food and beverages,34.66,2,3.47,72.79,2024-02-28,Ewallet,5.2
+INV-10698,B,Kandy,Member,Male,Sports and travel,23.87,8,9.55,200.51,2024-02-04,Ewallet,9.0
+INV-10699,B,Kandy,Normal,Male,Health and beauty,22.37,6,6.71,140.93,2024-05-23,Ewallet,7.8
+INV-10700,B,Kandy,Normal,Female,Home and lifestyle,15.36,8,6.14,129.02,2024-02-11,Cash,4.5
+INV-10701,C,Galle,Normal,Female,Health and beauty,92.99,7,32.55,683.48,2024-01-06,Credit card,9.1
+INV-10702,C,Galle,Normal,Female,Home and lifestyle,86.07,9,38.73,813.36,2024-01-26,Ewallet,4.3
+INV-10703,C,Galle,Member,Female,Home and lifestyle,34.07,3,5.11,107.32,2024-03-30,Cash,5.1
+INV-10704,B,Kandy,Normal,Female,Fashion accessories,67.92,8,27.17,570.53,2024-02-28,Ewallet,9.2
+INV-10705,A,Colombo,Normal,Male,Home and lifestyle,98.72,8,39.49,829.25,2024-05-10,Credit card,8.1
+INV-10706,A,Colombo,Normal,Male,Sports and travel,10.1,1,0.51,10.61,2024-03-27,Cash,6.9
+INV-10707,C,Galle,Member,Female,Food and beverages,84.46,5,21.11,443.41,2024-05-06,Cash,7.8
+INV-10708,C,Galle,Normal,Male,Sports and travel,80.34,3,12.05,253.07,2024-01-14,Ewallet,8.3
+INV-10709,A,Colombo,Normal,Male,Electronic accessories,92.61,1,4.63,97.24,2024-02-19,Credit card,5.8
+INV-10710,B,Kandy,Normal,Female,Home and lifestyle,35.98,6,10.79,226.67,2024-02-16,Cash,6.1
+INV-10711,A,Colombo,Normal,Female,Fashion accessories,17.57,8,7.03,147.59,2024-04-25,Cash,6.4
+INV-10712,A,Colombo,Normal,Female,Food and beverages,97.7,9,43.97,923.27,2024-06-07,Cash,5.0
+INV-10713,A,Colombo,Normal,Male,Food and beverages,18.15,8,7.26,152.46,2024-03-29,Credit card,6.4
+INV-10714,A,Colombo,Member,Female,Electronic accessories,49.46,5,12.37,259.67,2024-05-01,Cash,8.9
+INV-10715,C,Galle,Member,Male,Electronic accessories,48.51,7,16.98,356.55,2024-04-03,Credit card,8.5
+INV-10716,A,Colombo,Normal,Female,Home and lifestyle,99.59,5,24.9,522.85,2024-04-14,Cash,5.6
+INV-10717,A,Colombo,Member,Female,Fashion accessories,44.78,9,20.15,423.17,2024-03-04,Credit card,4.6
+INV-10718,B,Kandy,Member,Female,Health and beauty,83.11,6,24.93,523.59,2024-05-06,Cash,8.4
+INV-10719,A,Colombo,Member,Male,Home and lifestyle,16.32,4,3.26,68.54,2024-02-01,Cash,5.5
+INV-10720,B,Kandy,Normal,Female,Electronic accessories,15.51,4,3.1,65.14,2024-03-27,Credit card,9.5
+INV-10721,B,Kandy,Normal,Female,Food and beverages,31.08,1,1.55,32.63,2024-04-22,Cash,6.4
+INV-10722,C,Galle,Member,Female,Home and lifestyle,69.18,1,3.46,72.64,2024-01-30,Credit card,9.2
+INV-10723,B,Kandy,Normal,Female,Fashion accessories,48.77,3,7.32,153.63,2024-03-08,Credit card,8.8
+INV-10724,A,Colombo,Member,Male,Sports and travel,86.47,5,21.62,453.97,2024-02-11,Ewallet,7.2
+INV-10725,C,Galle,Normal,Female,Health and beauty,6.74,4,1.35,28.31,2024-04-22,Ewallet,9.0
+INV-10726,C,Galle,Member,Female,Fashion accessories,22.78,9,10.25,215.27,2024-01-22,Ewallet,5.7
+INV-10727,B,Kandy,Member,Male,Fashion accessories,51.83,9,23.32,489.79,2024-04-21,Credit card,7.2
+INV-10728,C,Galle,Member,Male,Fashion accessories,99.41,6,29.82,626.28,2024-01-22,Ewallet,5.9
+INV-10729,C,Galle,Member,Male,Sports and travel,16.77,2,1.68,35.22,2024-03-25,Cash,9.5
+INV-10730,B,Kandy,Member,Male,Sports and travel,12.4,3,1.86,39.06,2024-05-02,Cash,6.9
+INV-10731,B,Kandy,Normal,Male,Health and beauty,6.26,1,0.31,6.57,2024-04-30,Ewallet,9.0
+INV-10732,C,Galle,Member,Female,Fashion accessories,98.18,5,24.55,515.45,2024-03-18,Ewallet,5.7
+INV-10733,C,Galle,Member,Female,Fashion accessories,71.59,2,7.16,150.34,2024-05-29,Cash,5.9
+INV-10734,A,Colombo,Member,Female,Fashion accessories,19.8,5,4.95,103.95,2024-02-14,Cash,6.4
+INV-10735,C,Galle,Member,Female,Health and beauty,95.33,7,33.37,700.68,2024-02-05,Cash,5.6
+INV-10736,C,Galle,Normal,Male,Electronic accessories,42.26,9,19.02,399.36,2024-04-06,Ewallet,8.2
+INV-10737,B,Kandy,Member,Male,Electronic accessories,41.25,3,6.19,129.94,2024-04-06,Cash,7.8
+INV-10738,A,Colombo,Member,Female,Home and lifestyle,92.18,3,13.83,290.37,2024-05-14,Cash,9.0
+INV-10739,A,Colombo,Member,Female,Electronic accessories,58.38,4,11.68,245.2,2024-06-06,Cash,7.8
+INV-10740,B,Kandy,Member,Male,Electronic accessories,27.97,1,1.4,29.37,2024-02-20,Cash,5.2
+INV-10741,C,Galle,Member,Female,Electronic accessories,77.13,1,3.86,80.99,2024-05-09,Ewallet,5.2
+INV-10742,B,Kandy,Normal,Female,Electronic accessories,88.95,9,40.03,840.58,2024-03-14,Cash,8.1
+INV-10743,A,Colombo,Member,Female,Fashion accessories,39.24,5,9.81,206.01,2024-04-29,Cash,6.3
+INV-10744,A,Colombo,Member,Female,Fashion accessories,27.0,9,12.15,255.15,2024-05-16,Cash,4.0
+INV-10745,A,Colombo,Member,Male,Electronic accessories,20.36,8,8.14,171.02,2024-06-05,Credit card,8.3
+INV-10746,A,Colombo,Normal,Male,Health and beauty,88.28,4,17.66,370.78,2024-01-14,Cash,9.5
+INV-10747,A,Colombo,Normal,Female,Home and lifestyle,37.19,2,3.72,78.1,2024-04-17,Cash,7.0
+INV-10748,A,Colombo,Normal,Female,Electronic accessories,29.42,5,7.36,154.46,2024-06-02,Credit card,9.2
+INV-10749,B,Kandy,Member,Female,Health and beauty,96.35,2,9.63,202.33,2024-02-11,Ewallet,9.0
+INV-10750,A,Colombo,Member,Male,Health and beauty,33.43,1,1.67,35.1,2024-02-24,Credit card,5.9
+INV-10751,C,Galle,Member,Female,Fashion accessories,98.65,4,19.73,414.33,2024-04-09,Cash,9.6
+INV-10752,B,Kandy,Normal,Female,Electronic accessories,42.53,1,2.13,44.66,2024-06-05,Ewallet,4.1
+INV-10753,B,Kandy,Member,Female,Electronic accessories,65.3,7,22.86,479.96,2024-03-18,Ewallet,8.5
+INV-10754,A,Colombo,Normal,Female,Food and beverages,76.12,4,15.22,319.7,2024-06-02,Ewallet,5.3
+INV-10755,B,Kandy,Normal,Male,Food and beverages,45.57,1,2.28,47.85,2024-03-18,Credit card,9.4
+INV-10756,B,Kandy,Normal,Female,Electronic accessories,68.34,5,17.09,358.79,2024-03-27,Ewallet,5.2
+INV-10757,A,Colombo,Member,Female,Home and lifestyle,68.01,2,6.8,142.82,2024-01-12,Credit card,4.9
+INV-10758,B,Kandy,Normal,Female,Food and beverages,59.49,2,5.95,124.93,2024-04-09,Credit card,9.6
+INV-10759,B,Kandy,Member,Female,Home and lifestyle,36.15,6,10.84,227.74,2024-01-06,Ewallet,7.6
+INV-10760,A,Colombo,Member,Male,Home and lifestyle,13.37,7,4.68,98.27,2024-05-01,Cash,9.1
+INV-10761,C,Galle,Member,Female,Health and beauty,79.96,9,35.98,755.62,2024-06-02,Cash,7.8
+INV-10762,A,Colombo,Normal,Male,Home and lifestyle,84.47,6,25.34,532.16,2024-04-28,Credit card,9.1
+INV-10763,C,Galle,Normal,Female,Health and beauty,73.33,6,22.0,461.98,2024-01-10,Credit card,7.2
+INV-10764,A,Colombo,Member,Female,Electronic accessories,16.52,3,2.48,52.04,2024-05-20,Credit card,6.9
+INV-10765,B,Kandy,Member,Male,Electronic accessories,72.62,9,32.68,686.26,2024-01-12,Cash,9.8
+INV-10766,B,Kandy,Member,Male,Health and beauty,61.21,8,24.48,514.16,2024-05-06,Cash,6.0
+INV-10767,B,Kandy,Member,Female,Sports and travel,55.22,5,13.81,289.91,2024-04-15,Cash,8.4
+INV-10768,B,Kandy,Member,Female,Electronic accessories,86.32,2,8.63,181.27,2024-06-15,Ewallet,5.7
+INV-10769,C,Galle,Member,Female,Fashion accessories,32.35,6,9.71,203.81,2024-02-13,Credit card,9.0
+INV-10770,C,Galle,Normal,Female,Home and lifestyle,8.89,6,2.67,56.01,2024-01-10,Cash,7.3
+INV-10771,B,Kandy,Member,Female,Sports and travel,63.35,7,22.17,465.62,2024-02-26,Credit card,6.9
+INV-10772,C,Galle,Normal,Female,Electronic accessories,29.26,9,13.17,276.51,2024-01-25,Ewallet,8.6
+INV-10773,C,Galle,Member,Male,Health and beauty,8.46,4,1.69,35.53,2024-01-02,Credit card,6.5
+INV-10774,C,Galle,Member,Female,Food and beverages,45.06,2,4.51,94.63,2024-05-25,Credit card,7.7
+INV-10775,B,Kandy,Normal,Male,Home and lifestyle,34.98,5,8.74,183.64,2024-06-12,Cash,4.6
+INV-10776,C,Galle,Member,Female,Food and beverages,32.04,9,14.42,302.78,2024-04-03,Ewallet,5.7
+INV-10777,B,Kandy,Normal,Female,Electronic accessories,76.99,6,23.1,485.04,2024-02-22,Cash,5.0
+INV-10778,B,Kandy,Normal,Male,Home and lifestyle,91.72,5,22.93,481.53,2024-01-29,Ewallet,5.0
+INV-10779,B,Kandy,Normal,Female,Food and beverages,53.95,2,5.4,113.3,2024-01-02,Ewallet,4.1
+INV-10780,A,Colombo,Member,Female,Fashion accessories,42.44,8,16.98,356.5,2024-03-13,Ewallet,6.1
+INV-10781,A,Colombo,Member,Female,Electronic accessories,56.05,4,11.21,235.41,2024-05-22,Credit card,7.7
+INV-10782,C,Galle,Normal,Female,Food and beverages,68.63,3,10.29,216.18,2024-03-05,Ewallet,5.8
+INV-10783,B,Kandy,Normal,Male,Food and beverages,94.7,7,33.15,696.05,2024-06-16,Cash,6.0
+INV-10784,C,Galle,Member,Male,Electronic accessories,95.45,4,19.09,400.89,2024-06-01,Credit card,9.0
+INV-10785,A,Colombo,Normal,Male,Fashion accessories,33.67,1,1.68,35.35,2024-01-28,Ewallet,4.5
+INV-10786,A,Colombo,Normal,Male,Electronic accessories,97.81,2,9.78,205.4,2024-03-18,Ewallet,8.5
+INV-10787,B,Kandy,Normal,Male,Food and beverages,45.72,5,11.43,240.03,2024-02-20,Credit card,6.0
+INV-10788,C,Galle,Member,Male,Fashion accessories,80.81,6,24.24,509.1,2024-02-20,Credit card,5.9
+INV-10789,B,Kandy,Normal,Male,Sports and travel,98.38,2,9.84,206.6,2024-04-07,Cash,4.3
+INV-10790,C,Galle,Member,Female,Health and beauty,65.84,5,16.46,345.66,2024-04-14,Credit card,5.1
+INV-10791,A,Colombo,Normal,Female,Sports and travel,62.78,2,6.28,131.84,2024-04-25,Cash,8.5
+INV-10792,B,Kandy,Member,Female,Home and lifestyle,50.06,7,17.52,367.94,2024-03-31,Ewallet,8.0
+INV-10793,B,Kandy,Normal,Female,Fashion accessories,89.01,7,31.15,654.22,2024-05-11,Cash,4.1
+INV-10794,C,Galle,Member,Female,Fashion accessories,44.02,7,15.41,323.55,2024-06-07,Ewallet,5.5
+INV-10795,C,Galle,Normal,Female,Health and beauty,53.88,7,18.86,396.02,2024-04-20,Cash,9.5
+INV-10796,C,Galle,Member,Female,Electronic accessories,47.14,4,9.43,197.99,2024-05-03,Cash,8.5
+INV-10797,C,Galle,Member,Female,Fashion accessories,7.89,4,1.58,33.14,2024-03-24,Ewallet,9.3
+INV-10798,C,Galle,Member,Female,Food and beverages,97.33,5,24.33,510.98,2024-03-17,Ewallet,6.4
+INV-10799,B,Kandy,Normal,Male,Food and beverages,63.43,4,12.69,266.41,2024-02-13,Ewallet,5.8
+INV-10800,A,Colombo,Normal,Male,Electronic accessories,20.79,4,4.16,87.32,2024-02-11,Cash,6.3
+INV-10801,A,Colombo,Normal,Male,Food and beverages,9.99,6,3.0,62.94,2024-05-15,Cash,6.1
+INV-10802,A,Colombo,Member,Male,Health and beauty,31.77,5,7.94,166.79,2024-03-09,Credit card,8.6
+INV-10803,A,Colombo,Normal,Male,Home and lifestyle,22.94,4,4.59,96.35,2024-02-19,Cash,7.6
+INV-10804,A,Colombo,Member,Male,Sports and travel,77.38,1,3.87,81.25,2024-05-01,Credit card,7.4
+INV-10805,C,Galle,Member,Male,Sports and travel,89.31,1,4.47,93.78,2024-05-06,Credit card,8.7
+INV-10806,C,Galle,Normal,Male,Food and beverages,9.8,6,2.94,61.74,2024-01-18,Ewallet,5.7
+INV-10807,B,Kandy,Member,Male,Home and lifestyle,95.45,3,14.32,300.67,2024-06-18,Cash,6.4
+INV-10808,C,Galle,Member,Female,Food and beverages,12.84,3,1.93,40.45,2024-02-24,Cash,8.4
+INV-10809,B,Kandy,Normal,Male,Food and beverages,33.81,7,11.83,248.5,2024-03-27,Cash,8.3
+INV-10810,A,Colombo,Member,Female,Electronic accessories,64.4,3,9.66,202.86,2024-02-11,Ewallet,9.7
+INV-10811,A,Colombo,Normal,Male,Health and beauty,6.35,2,0.64,13.34,2024-03-09,Ewallet,6.7
+INV-10812,B,Kandy,Normal,Female,Food and beverages,32.31,7,11.31,237.48,2024-05-11,Credit card,7.2
+INV-10813,A,Colombo,Member,Female,Home and lifestyle,86.07,4,17.21,361.49,2024-05-31,Credit card,7.6
+INV-10814,A,Colombo,Normal,Male,Fashion accessories,53.94,9,24.27,509.73,2024-03-28,Ewallet,8.0
+INV-10815,C,Galle,Normal,Male,Sports and travel,6.3,1,0.32,6.62,2024-05-31,Cash,6.1
+INV-10816,C,Galle,Normal,Male,Food and beverages,59.77,3,8.97,188.28,2024-06-25,Cash,6.0
+INV-10817,A,Colombo,Normal,Female,Fashion accessories,27.42,7,9.6,201.54,2024-06-08,Ewallet,7.1
+INV-10818,B,Kandy,Normal,Female,Fashion accessories,67.16,1,3.36,70.52,2024-06-10,Ewallet,7.4
+INV-10819,B,Kandy,Normal,Female,Home and lifestyle,17.48,9,7.87,165.19,2024-02-04,Credit card,9.2
+INV-10820,A,Colombo,Normal,Male,Sports and travel,53.83,4,10.77,226.09,2024-05-29,Ewallet,9.0
+INV-10821,C,Galle,Member,Female,Health and beauty,16.36,6,4.91,103.07,2024-01-01,Ewallet,4.6
+INV-10822,A,Colombo,Normal,Female,Sports and travel,9.55,5,2.39,50.14,2024-05-19,Ewallet,8.3
+INV-10823,B,Kandy,Normal,Male,Home and lifestyle,79.04,1,3.95,82.99,2024-04-28,Credit card,5.4
+INV-10824,B,Kandy,Normal,Male,Fashion accessories,51.75,3,7.76,163.01,2024-03-10,Credit card,5.3
+INV-10825,A,Colombo,Normal,Female,Home and lifestyle,48.73,3,7.31,153.5,2024-03-07,Cash,9.6
+INV-10826,A,Colombo,Normal,Female,Electronic accessories,38.04,7,13.31,279.59,2024-03-28,Cash,5.5
+INV-10827,B,Kandy,Member,Male,Fashion accessories,77.23,9,34.75,729.82,2024-01-04,Ewallet,5.3
+INV-10828,C,Galle,Normal,Female,Home and lifestyle,81.01,9,36.45,765.54,2024-02-25,Cash,5.8
+INV-10829,A,Colombo,Normal,Male,Home and lifestyle,86.54,6,25.96,545.2,2024-03-21,Cash,8.1
+INV-10830,B,Kandy,Normal,Male,Home and lifestyle,5.93,4,1.19,24.91,2024-01-22,Ewallet,5.4
+INV-10831,C,Galle,Normal,Female,Food and beverages,82.1,3,12.31,258.61,2024-03-24,Ewallet,8.9
+INV-10832,C,Galle,Normal,Male,Electronic accessories,9.99,9,4.5,94.41,2024-04-06,Cash,8.0
+INV-10833,B,Kandy,Member,Female,Home and lifestyle,58.99,3,8.85,185.82,2024-05-05,Ewallet,6.8
+INV-10834,A,Colombo,Normal,Male,Home and lifestyle,59.08,4,11.82,248.14,2024-03-11,Cash,7.1
+INV-10835,B,Kandy,Normal,Female,Health and beauty,93.32,4,18.66,391.94,2024-05-19,Ewallet,5.9
+INV-10836,C,Galle,Member,Female,Fashion accessories,93.14,6,27.94,586.78,2024-06-14,Credit card,8.2
+INV-10837,B,Kandy,Member,Male,Sports and travel,64.7,1,3.24,67.94,2024-02-02,Credit card,9.0
+INV-10838,B,Kandy,Normal,Male,Food and beverages,55.23,7,19.33,405.94,2024-03-04,Credit card,8.9
+INV-10839,C,Galle,Normal,Female,Fashion accessories,17.67,2,1.77,37.11,2024-06-11,Credit card,5.3
+INV-10840,B,Kandy,Member,Male,Sports and travel,55.18,9,24.83,521.45,2024-02-14,Cash,5.6
+INV-10841,C,Galle,Member,Male,Fashion accessories,35.0,7,12.25,257.25,2024-02-22,Ewallet,4.8
+INV-10842,B,Kandy,Member,Female,Food and beverages,53.16,3,7.97,167.45,2024-06-27,Ewallet,8.4
+INV-10843,B,Kandy,Normal,Female,Home and lifestyle,30.04,4,6.01,126.17,2024-06-03,Cash,7.9
+INV-10844,A,Colombo,Member,Female,Home and lifestyle,43.75,6,13.12,275.62,2024-04-20,Credit card,9.9
+INV-10845,C,Galle,Normal,Male,Health and beauty,66.5,3,9.98,209.48,2024-01-25,Ewallet,7.2
+INV-10846,B,Kandy,Normal,Female,Food and beverages,60.89,3,9.13,191.8,2024-03-09,Cash,4.6
+INV-10847,B,Kandy,Normal,Female,Sports and travel,49.04,6,14.71,308.95,2024-06-12,Credit card,9.6
+INV-10848,A,Colombo,Member,Female,Food and beverages,11.28,6,3.38,71.06,2024-03-30,Credit card,9.5
+INV-10849,C,Galle,Member,Male,Health and beauty,30.47,8,12.19,255.95,2024-05-23,Cash,6.1
+INV-10850,C,Galle,Member,Male,Electronic accessories,87.62,8,35.05,736.01,2024-06-03,Credit card,9.9
+INV-10851,B,Kandy,Member,Female,Health and beauty,28.24,6,8.47,177.91,2024-04-26,Ewallet,9.0
+INV-10852,B,Kandy,Member,Female,Sports and travel,14.68,3,2.2,46.24,2024-01-08,Credit card,7.8
+INV-10853,B,Kandy,Member,Male,Fashion accessories,46.61,9,20.97,440.46,2024-06-02,Credit card,7.2
+INV-10854,A,Colombo,Normal,Male,Fashion accessories,74.11,4,14.82,311.26,2024-03-11,Ewallet,5.1
+INV-10855,A,Colombo,Normal,Male,Fashion accessories,84.83,6,25.45,534.43,2024-04-26,Cash,4.3
+INV-10856,A,Colombo,Member,Male,Health and beauty,38.21,8,15.28,320.96,2024-06-19,Ewallet,9.8
+INV-10857,A,Colombo,Member,Male,Electronic accessories,69.15,7,24.2,508.25,2024-02-15,Credit card,8.1
+INV-10858,A,Colombo,Normal,Female,Health and beauty,77.13,1,3.86,80.99,2024-05-04,Ewallet,4.5
+INV-10859,B,Kandy,Normal,Female,Electronic accessories,59.98,6,17.99,377.87,2024-03-27,Credit card,8.7
+INV-10860,B,Kandy,Normal,Male,Health and beauty,76.01,7,26.6,558.67,2024-05-08,Cash,9.7
+INV-10861,A,Colombo,Member,Female,Fashion accessories,60.08,3,9.01,189.25,2024-02-14,Credit card,8.3
+INV-10862,A,Colombo,Normal,Female,Home and lifestyle,25.11,3,3.77,79.1,2024-05-23,Ewallet,9.9
+INV-10863,A,Colombo,Member,Female,Home and lifestyle,38.32,1,1.92,40.24,2024-03-09,Ewallet,8.5
+INV-10864,A,Colombo,Member,Female,Electronic accessories,98.49,2,9.85,206.83,2024-02-28,Ewallet,9.9
+INV-10865,C,Galle,Member,Female,Electronic accessories,29.6,1,1.48,31.08,2024-05-06,Ewallet,9.4
+INV-10866,B,Kandy,Member,Female,Fashion accessories,69.98,1,3.5,73.48,2024-02-23,Cash,6.8
+INV-10867,C,Galle,Normal,Male,Fashion accessories,14.94,3,2.24,47.06,2024-04-16,Cash,8.8
+INV-10868,A,Colombo,Normal,Male,Electronic accessories,14.27,4,2.85,59.93,2024-06-26,Cash,4.5
+INV-10869,B,Kandy,Normal,Male,Food and beverages,56.04,5,14.01,294.21,2024-02-23,Credit card,5.3
+INV-10870,A,Colombo,Normal,Male,Food and beverages,45.94,3,6.89,144.71,2024-01-02,Credit card,9.0
+INV-10871,B,Kandy,Normal,Male,Home and lifestyle,98.1,3,14.71,309.01,2024-01-02,Ewallet,5.4
+INV-10872,A,Colombo,Normal,Female,Food and beverages,79.17,5,19.79,415.64,2024-05-14,Credit card,8.9
+INV-10873,C,Galle,Normal,Female,Electronic accessories,12.44,5,3.11,65.31,2024-06-19,Cash,8.6
+INV-10874,A,Colombo,Normal,Female,Electronic accessories,88.1,9,39.65,832.55,2024-01-09,Credit card,7.7
+INV-10875,A,Colombo,Member,Female,Electronic accessories,5.35,2,0.54,11.24,2024-06-05,Ewallet,8.3
+INV-10876,A,Colombo,Normal,Male,Home and lifestyle,33.46,2,3.35,70.27,2024-01-14,Ewallet,4.9
+INV-10877,C,Galle,Normal,Female,Sports and travel,87.51,6,26.25,551.31,2024-02-27,Cash,4.1
+INV-10878,A,Colombo,Member,Female,Sports and travel,25.09,4,5.02,105.38,2024-02-06,Credit card,6.5
+INV-10879,A,Colombo,Member,Female,Home and lifestyle,17.9,9,8.05,169.15,2024-01-30,Credit card,4.4
+INV-10880,A,Colombo,Member,Female,Electronic accessories,82.52,9,37.13,779.81,2024-03-02,Ewallet,5.6
+INV-10881,B,Kandy,Normal,Male,Health and beauty,53.88,3,8.08,169.72,2024-05-09,Cash,5.0
+INV-10882,B,Kandy,Member,Female,Food and beverages,10.38,2,1.04,21.8,2024-02-27,Credit card,5.5
+INV-10883,B,Kandy,Normal,Male,Fashion accessories,74.53,9,33.54,704.31,2024-04-27,Ewallet,8.5
+INV-10884,C,Galle,Member,Female,Home and lifestyle,99.64,9,44.84,941.6,2024-02-18,Credit card,8.9
+INV-10885,A,Colombo,Normal,Male,Sports and travel,72.92,7,25.52,535.96,2024-04-13,Credit card,9.5
+INV-10886,B,Kandy,Member,Female,Fashion accessories,31.33,2,3.13,65.79,2024-01-08,Credit card,6.1
+INV-10887,A,Colombo,Member,Male,Food and beverages,96.11,3,14.42,302.75,2024-03-15,Ewallet,9.1
+INV-10888,C,Galle,Member,Female,Home and lifestyle,5.82,8,2.33,48.89,2024-05-07,Credit card,7.8
+INV-10889,B,Kandy,Member,Male,Health and beauty,76.3,9,34.34,721.04,2024-04-20,Ewallet,4.9
+INV-10890,C,Galle,Normal,Male,Food and beverages,60.9,8,24.36,511.56,2024-06-25,Credit card,5.4
+INV-10891,A,Colombo,Member,Male,Electronic accessories,29.54,1,1.48,31.02,2024-04-26,Credit card,7.2
+INV-10892,B,Kandy,Normal,Male,Health and beauty,39.08,7,13.68,287.24,2024-06-14,Credit card,7.0
+INV-10893,A,Colombo,Normal,Female,Home and lifestyle,87.55,2,8.76,183.86,2024-06-17,Credit card,6.7
+INV-10894,A,Colombo,Normal,Female,Electronic accessories,49.07,6,14.72,309.14,2024-06-15,Ewallet,9.0
+INV-10895,B,Kandy,Normal,Female,Health and beauty,56.58,7,19.8,415.86,2024-05-20,Cash,6.7
+INV-10896,A,Colombo,Member,Female,Electronic accessories,22.25,7,7.79,163.54,2024-06-01,Cash,5.3
+INV-10897,B,Kandy,Member,Male,Electronic accessories,72.49,2,7.25,152.23,2024-04-29,Ewallet,4.8
+INV-10898,B,Kandy,Normal,Male,Health and beauty,39.08,1,1.95,41.03,2024-04-25,Cash,8.3
+INV-10899,C,Galle,Member,Female,Food and beverages,28.32,4,5.66,118.94,2024-01-12,Cash,8.7
+INV-10900,A,Colombo,Normal,Male,Electronic accessories,36.44,8,14.58,306.1,2024-06-22,Cash,6.3
+INV-10901,C,Galle,Normal,Male,Home and lifestyle,65.35,9,29.41,617.56,2024-01-02,Ewallet,4.1
+INV-10902,B,Kandy,Member,Male,Electronic accessories,69.62,3,10.44,219.3,2024-03-18,Cash,6.4
+INV-10903,A,Colombo,Member,Female,Food and beverages,16.55,6,4.97,104.27,2024-03-05,Cash,5.9
+INV-10904,C,Galle,Normal,Female,Sports and travel,94.98,6,28.49,598.37,2024-06-21,Cash,7.1
+INV-10905,C,Galle,Member,Female,Electronic accessories,70.47,4,14.09,295.97,2024-02-15,Credit card,5.3
+INV-10906,C,Galle,Member,Male,Home and lifestyle,85.76,9,38.59,810.43,2024-06-07,Cash,9.6
+INV-10907,C,Galle,Normal,Male,Home and lifestyle,66.29,5,16.57,348.02,2024-03-27,Cash,9.9
+INV-10908,B,Kandy,Member,Male,Electronic accessories,71.63,3,10.74,225.63,2024-05-12,Cash,4.3
+INV-10909,A,Colombo,Member,Female,Health and beauty,48.66,6,14.6,306.56,2024-06-08,Credit card,8.0
+INV-10910,B,Kandy,Member,Male,Food and beverages,35.73,3,5.36,112.55,2024-05-26,Cash,7.9
+INV-10911,A,Colombo,Member,Male,Health and beauty,96.42,5,24.11,506.21,2024-06-23,Credit card,7.5
+INV-10912,C,Galle,Normal,Female,Fashion accessories,64.12,4,12.82,269.3,2024-06-09,Credit card,7.0
+INV-10913,B,Kandy,Normal,Female,Fashion accessories,29.76,7,10.42,218.74,2024-04-21,Ewallet,9.8
+INV-10914,A,Colombo,Member,Female,Home and lifestyle,14.68,7,5.14,107.9,2024-01-15,Cash,4.6
+INV-10915,C,Galle,Normal,Male,Electronic accessories,31.05,9,13.97,293.42,2024-01-07,Credit card,8.6
+INV-10916,A,Colombo,Normal,Male,Food and beverages,17.08,3,2.56,53.8,2024-01-14,Ewallet,5.0
+INV-10917,A,Colombo,Member,Male,Health and beauty,12.5,5,3.12,65.62,2024-05-21,Cash,9.6
+INV-10918,B,Kandy,Normal,Male,Fashion accessories,85.58,7,29.95,629.01,2024-02-02,Ewallet,6.0
+INV-10919,B,Kandy,Member,Female,Home and lifestyle,60.85,6,18.26,383.36,2024-04-29,Cash,7.4
+INV-10920,B,Kandy,Normal,Male,Home and lifestyle,36.73,4,7.35,154.27,2024-03-31,Credit card,9.9
+INV-10921,A,Colombo,Normal,Male,Electronic accessories,48.76,1,2.44,51.2,2024-01-16,Credit card,4.2
+INV-10922,C,Galle,Normal,Male,Health and beauty,47.49,2,4.75,99.73,2024-05-13,Ewallet,6.0
+INV-10923,A,Colombo,Member,Female,Fashion accessories,24.57,5,6.14,128.99,2024-04-12,Cash,4.1
+INV-10924,C,Galle,Member,Male,Food and beverages,58.56,6,17.57,368.93,2024-01-26,Cash,9.5
+INV-10925,B,Kandy,Normal,Male,Home and lifestyle,69.92,7,24.47,513.91,2024-01-29,Credit card,6.1
+INV-10926,A,Colombo,Normal,Female,Food and beverages,54.32,4,10.86,228.14,2024-03-31,Cash,4.5
+INV-10927,C,Galle,Member,Female,Health and beauty,92.71,2,9.27,194.69,2024-03-04,Credit card,4.8
+INV-10928,B,Kandy,Member,Male,Home and lifestyle,55.17,5,13.79,289.64,2024-01-31,Cash,4.7
+INV-10929,C,Galle,Member,Male,Home and lifestyle,53.42,7,18.7,392.64,2024-04-10,Cash,4.7
+INV-10930,C,Galle,Normal,Female,Fashion accessories,88.61,2,8.86,186.08,2024-02-19,Credit card,7.7
+INV-10931,C,Galle,Normal,Female,Home and lifestyle,85.7,3,12.86,269.96,2024-05-15,Cash,6.8
+INV-10932,C,Galle,Normal,Female,Electronic accessories,79.4,7,27.79,583.59,2024-05-16,Ewallet,4.6
+INV-10933,C,Galle,Normal,Female,Sports and travel,60.08,3,9.01,189.25,2024-03-15,Ewallet,4.3
+INV-10934,A,Colombo,Member,Female,Sports and travel,75.62,3,11.34,238.2,2024-02-19,Ewallet,8.0
+INV-10935,A,Colombo,Member,Male,Food and beverages,89.43,8,35.77,751.21,2024-05-28,Credit card,6.4
+INV-10936,B,Kandy,Member,Male,Electronic accessories,10.02,3,1.5,31.56,2024-01-06,Credit card,5.7
+INV-10937,B,Kandy,Normal,Female,Food and beverages,58.35,4,11.67,245.07,2024-03-21,Ewallet,7.4
+INV-10938,B,Kandy,Normal,Male,Fashion accessories,97.16,1,4.86,102.02,2024-01-27,Credit card,4.1
+INV-10939,A,Colombo,Member,Male,Home and lifestyle,14.59,6,4.38,91.92,2024-01-24,Cash,8.7
+INV-10940,B,Kandy,Normal,Female,Food and beverages,85.01,9,38.25,803.34,2024-06-10,Ewallet,9.7
+INV-10941,B,Kandy,Normal,Male,Electronic accessories,29.95,4,5.99,125.79,2024-01-24,Credit card,9.7
+INV-10942,B,Kandy,Normal,Male,Health and beauty,16.72,8,6.69,140.45,2024-02-18,Credit card,5.5
+INV-10943,B,Kandy,Member,Male,Sports and travel,54.42,9,24.49,514.27,2024-06-15,Credit card,8.7
+INV-10944,C,Galle,Normal,Female,Electronic accessories,15.05,5,3.76,79.01,2024-04-17,Cash,4.7
+INV-10945,C,Galle,Member,Male,Electronic accessories,51.86,5,12.97,272.27,2024-05-27,Ewallet,7.3
+INV-10946,C,Galle,Member,Male,Fashion accessories,44.85,7,15.7,329.65,2024-02-03,Credit card,9.4
+INV-10947,C,Galle,Normal,Male,Electronic accessories,75.35,3,11.3,237.35,2024-01-25,Credit card,7.6
+INV-10948,A,Colombo,Member,Female,Electronic accessories,49.06,7,17.17,360.59,2024-03-08,Ewallet,5.7
+INV-10949,C,Galle,Normal,Male,Electronic accessories,63.86,5,15.97,335.27,2024-03-23,Credit card,8.0
+INV-10950,B,Kandy,Normal,Female,Sports and travel,19.88,9,8.95,187.87,2024-02-23,Credit card,6.8
+INV-10951,C,Galle,Normal,Male,Health and beauty,37.39,2,3.74,78.52,2024-04-10,Credit card,9.6
+INV-10952,A,Colombo,Normal,Male,Health and beauty,85.15,8,34.06,715.26,2024-02-02,Credit card,8.8
+INV-10953,A,Colombo,Normal,Male,Home and lifestyle,14.74,8,5.9,123.82,2024-02-23,Credit card,9.8
+INV-10954,A,Colombo,Normal,Female,Fashion accessories,32.91,7,11.52,241.89,2024-05-18,Ewallet,8.2
+INV-10955,C,Galle,Member,Male,Sports and travel,64.96,6,19.49,409.25,2024-02-09,Credit card,7.4
+INV-10956,C,Galle,Normal,Female,Fashion accessories,81.84,1,4.09,85.93,2024-01-09,Cash,9.3
+INV-10957,A,Colombo,Member,Female,Fashion accessories,73.74,5,18.43,387.13,2024-04-24,Cash,5.9
+INV-10958,A,Colombo,Normal,Female,Health and beauty,56.85,9,25.58,537.23,2024-04-22,Cash,6.6
+INV-10959,C,Galle,Member,Male,Fashion accessories,69.85,9,31.43,660.08,2024-04-27,Ewallet,5.4
+INV-10960,A,Colombo,Member,Female,Fashion accessories,28.1,7,9.84,206.54,2024-05-11,Cash,4.8
+INV-10961,B,Kandy,Member,Female,Home and lifestyle,68.16,3,10.22,214.7,2024-03-27,Ewallet,7.9
+INV-10962,B,Kandy,Member,Female,Home and lifestyle,44.34,8,17.74,372.46,2024-04-12,Ewallet,7.6
+INV-10963,C,Galle,Normal,Male,Food and beverages,59.08,8,23.63,496.27,2024-04-28,Cash,9.7
+INV-10964,A,Colombo,Member,Male,Health and beauty,56.45,2,5.65,118.55,2024-01-20,Credit card,7.5
+INV-10965,A,Colombo,Normal,Male,Health and beauty,37.14,8,14.86,311.98,2024-03-17,Ewallet,7.6
+INV-10966,A,Colombo,Member,Female,Food and beverages,60.24,5,15.06,316.26,2024-05-20,Ewallet,9.8
+INV-10967,A,Colombo,Normal,Male,Fashion accessories,66.33,7,23.22,487.53,2024-04-18,Ewallet,8.4
+INV-10968,A,Colombo,Member,Female,Home and lifestyle,84.15,6,25.25,530.15,2024-02-02,Credit card,4.5
+INV-10969,A,Colombo,Normal,Male,Health and beauty,99.11,8,39.64,832.52,2024-03-04,Ewallet,6.6
+INV-10970,B,Kandy,Normal,Male,Fashion accessories,24.33,4,4.87,102.19,2024-02-07,Cash,9.8
+INV-10971,A,Colombo,Member,Male,Electronic accessories,94.37,7,33.03,693.62,2024-06-24,Cash,6.4
+INV-10972,C,Galle,Member,Female,Home and lifestyle,77.38,6,23.21,487.49,2024-03-02,Cash,9.9
+INV-10973,B,Kandy,Normal,Female,Fashion accessories,41.79,9,18.81,394.92,2024-06-07,Ewallet,5.6
+INV-10974,B,Kandy,Member,Female,Food and beverages,88.76,5,22.19,465.99,2024-01-23,Cash,8.6
+INV-10975,B,Kandy,Normal,Female,Home and lifestyle,16.98,6,5.09,106.97,2024-01-20,Ewallet,5.6
+INV-10976,B,Kandy,Normal,Female,Health and beauty,61.55,2,6.16,129.26,2024-01-31,Ewallet,10.0
+INV-10977,B,Kandy,Member,Female,Fashion accessories,62.37,2,6.24,130.98,2024-01-23,Credit card,10.0
+INV-10978,C,Galle,Normal,Female,Health and beauty,10.94,3,1.64,34.46,2024-02-13,Credit card,5.4
+INV-10979,A,Colombo,Normal,Male,Sports and travel,95.08,3,14.26,299.5,2024-03-02,Ewallet,8.9
+INV-10980,A,Colombo,Member,Female,Fashion accessories,77.8,7,27.23,571.83,2024-05-02,Cash,5.3
+INV-10981,B,Kandy,Normal,Female,Fashion accessories,66.75,4,13.35,280.35,2024-02-09,Ewallet,7.1
+INV-10982,C,Galle,Member,Female,Electronic accessories,50.84,3,7.63,160.15,2024-06-28,Ewallet,6.4
+INV-10983,C,Galle,Normal,Male,Fashion accessories,20.55,1,1.03,21.58,2024-02-24,Cash,7.6
+INV-10984,A,Colombo,Member,Male,Electronic accessories,96.77,5,24.19,508.04,2024-04-02,Credit card,9.3
+INV-10985,C,Galle,Normal,Male,Sports and travel,12.61,8,5.04,105.92,2024-05-20,Ewallet,4.1
+INV-10986,C,Galle,Member,Female,Electronic accessories,69.9,7,24.47,513.77,2024-03-15,Ewallet,5.2
+INV-10987,A,Colombo,Member,Male,Electronic accessories,27.13,2,2.71,56.97,2024-04-12,Ewallet,5.3
+INV-10988,A,Colombo,Member,Male,Sports and travel,80.29,7,28.1,590.13,2024-05-03,Ewallet,4.4
+INV-10989,C,Galle,Normal,Male,Fashion accessories,39.71,5,9.93,208.48,2024-03-01,Credit card,7.3
+INV-10990,C,Galle,Member,Male,Electronic accessories,92.9,3,13.94,292.64,2024-01-19,Credit card,8.0
+INV-10991,B,Kandy,Normal,Male,Health and beauty,81.47,5,20.37,427.72,2024-06-01,Cash,6.0
+INV-10992,C,Galle,Normal,Male,Health and beauty,68.84,6,20.65,433.69,2024-03-17,Cash,4.9
+INV-10993,A,Colombo,Member,Male,Health and beauty,5.81,2,0.58,12.2,2024-04-19,Cash,4.2
+INV-10994,A,Colombo,Member,Female,Fashion accessories,88.73,1,4.44,93.17,2024-05-12,Credit card,5.9
+INV-10995,A,Colombo,Normal,Male,Sports and travel,58.21,5,14.55,305.6,2024-06-09,Credit card,6.0
+INV-10996,A,Colombo,Normal,Female,Home and lifestyle,12.4,8,4.96,104.16,2024-01-19,Cash,5.6
+INV-10997,B,Kandy,Member,Male,Food and beverages,75.26,2,7.53,158.05,2024-02-02,Cash,6.6
+INV-10998,B,Kandy,Normal,Male,Home and lifestyle,28.74,9,12.93,271.59,2024-03-03,Cash,6.7
+INV-10999,B,Kandy,Member,Male,Sports and travel,42.08,1,2.1,44.18,2024-04-30,Credit card,6.7
+INV-11000,B,Kandy,Normal,Male,Home and lifestyle,29.55,6,8.87,186.17,2024-02-06,Credit card,9.4
+INV-11001,A,Colombo,Member,Male,Electronic accessories,14.68,6,4.4,92.48,2024-02-20,Credit card,8.0
+INV-11002,A,Colombo,Normal,Female,Sports and travel,66.93,3,10.04,210.83,2024-06-14,Ewallet,7.2
+INV-11003,B,Kandy,Normal,Male,Health and beauty,75.61,7,26.46,555.73,2024-05-20,Credit card,6.5
+INV-11004,A,Colombo,Member,Male,Food and beverages,65.74,8,26.3,552.22,2024-01-10,Credit card,6.7
+INV-11005,B,Kandy,Member,Male,Food and beverages,26.54,6,7.96,167.2,2024-04-25,Credit card,9.4
+INV-11006,B,Kandy,Member,Female,Electronic accessories,70.14,2,7.01,147.29,2024-04-25,Cash,6.6
+INV-11007,B,Kandy,Member,Female,Fashion accessories,27.74,2,2.77,58.25,2024-02-11,Cash,7.1
+INV-11008,C,Galle,Normal,Male,Sports and travel,58.17,8,23.27,488.63,2024-03-01,Ewallet,6.7
+INV-11009,A,Colombo,Member,Female,Fashion accessories,76.89,6,23.07,484.41,2024-04-06,Credit card,6.4
+INV-11010,A,Colombo,Normal,Male,Fashion accessories,8.96,7,3.14,65.86,2024-01-26,Credit card,9.2
+INV-11011,B,Kandy,Member,Male,Food and beverages,67.27,1,3.36,70.63,2024-06-13,Cash,8.5
+INV-11012,B,Kandy,Member,Female,Fashion accessories,43.08,3,6.46,135.7,2024-06-23,Credit card,4.4
+INV-11013,B,Kandy,Member,Female,Electronic accessories,31.97,3,4.8,100.71,2024-05-09,Cash,6.2
+INV-11014,B,Kandy,Member,Female,Electronic accessories,7.36,7,2.58,54.1,2024-04-19,Cash,6.3
+INV-11015,A,Colombo,Normal,Female,Food and beverages,93.34,5,23.34,490.04,2024-05-16,Cash,5.5
+INV-11016,B,Kandy,Member,Female,Fashion accessories,25.74,7,9.01,189.19,2024-01-07,Cash,6.5
+INV-11017,A,Colombo,Member,Male,Health and beauty,89.25,7,31.24,655.99,2024-03-02,Cash,9.0
+INV-11018,A,Colombo,Member,Male,Electronic accessories,96.35,4,19.27,404.67,2024-05-31,Cash,4.0
+INV-11019,A,Colombo,Normal,Female,Health and beauty,94.66,2,9.47,198.79,2024-02-27,Ewallet,9.3
+INV-11020,A,Colombo,Normal,Male,Electronic accessories,59.17,9,26.63,559.16,2024-03-25,Cash,9.1
+INV-11021,C,Galle,Normal,Female,Health and beauty,99.32,9,44.69,938.57,2024-03-11,Ewallet,8.3
+INV-11022,A,Colombo,Member,Male,Sports and travel,21.68,6,6.5,136.58,2024-05-04,Cash,7.4
+INV-11023,A,Colombo,Normal,Male,Fashion accessories,20.18,6,6.05,127.13,2024-04-02,Credit card,4.4
+INV-11024,B,Kandy,Normal,Female,Food and beverages,54.41,5,13.6,285.65,2024-01-28,Credit card,9.3
+INV-11025,B,Kandy,Normal,Male,Food and beverages,62.32,3,9.35,196.31,2024-05-06,Credit card,5.7
+INV-11026,B,Kandy,Member,Male,Sports and travel,10.2,2,1.02,21.42,2024-03-01,Credit card,6.6
+INV-11027,C,Galle,Member,Female,Fashion accessories,94.18,1,4.71,98.89,2024-03-24,Cash,7.3
+INV-11028,A,Colombo,Member,Female,Food and beverages,35.11,1,1.76,36.87,2024-04-16,Cash,5.5
+INV-11029,A,Colombo,Normal,Male,Health and beauty,14.38,3,2.16,45.3,2024-01-10,Cash,7.2
+INV-11030,A,Colombo,Member,Male,Home and lifestyle,35.06,5,8.77,184.07,2024-01-20,Cash,4.6
+INV-11031,B,Kandy,Normal,Male,Home and lifestyle,17.43,4,3.49,73.21,2024-01-09,Credit card,7.2
+INV-11032,C,Galle,Normal,Female,Fashion accessories,81.01,2,8.1,170.12,2024-05-09,Credit card,9.9
+INV-11033,B,Kandy,Normal,Female,Food and beverages,54.17,1,2.71,56.88,2024-01-15,Cash,6.4
+INV-11034,B,Kandy,Normal,Male,Home and lifestyle,90.89,2,9.09,190.87,2024-04-26,Ewallet,6.3
+INV-11035,A,Colombo,Normal,Female,Health and beauty,61.18,2,6.12,128.48,2024-04-19,Ewallet,4.7
+INV-11036,C,Galle,Normal,Female,Sports and travel,44.55,4,8.91,187.11,2024-03-30,Ewallet,7.0
+INV-11037,C,Galle,Member,Male,Home and lifestyle,91.3,3,13.7,287.6,2024-06-06,Cash,4.1
+INV-11038,C,Galle,Member,Male,Electronic accessories,65.22,8,26.09,547.85,2024-06-18,Cash,9.5
+INV-11039,C,Galle,Normal,Male,Sports and travel,72.94,9,32.82,689.28,2024-03-17,Ewallet,5.1
+INV-11040,A,Colombo,Normal,Female,Home and lifestyle,12.88,5,3.22,67.62,2024-02-10,Credit card,6.0
+INV-11041,B,Kandy,Member,Male,Health and beauty,23.16,8,9.26,194.54,2024-03-14,Ewallet,8.2
+INV-11042,C,Galle,Member,Female,Home and lifestyle,86.17,6,25.85,542.87,2024-03-15,Cash,4.6
+INV-11043,A,Colombo,Normal,Female,Health and beauty,90.57,2,9.06,190.2,2024-02-23,Ewallet,9.0
+INV-11044,B,Kandy,Member,Male,Home and lifestyle,15.96,2,1.6,33.52,2024-05-15,Ewallet,6.5
+INV-11045,C,Galle,Member,Female,Home and lifestyle,29.94,6,8.98,188.62,2024-01-09,Credit card,5.4
+INV-11046,B,Kandy,Normal,Male,Food and beverages,44.53,5,11.13,233.78,2024-06-23,Credit card,4.3
+INV-11047,C,Galle,Normal,Female,Fashion accessories,76.73,4,15.35,322.27,2024-06-20,Ewallet,9.5
+INV-11048,A,Colombo,Member,Male,Sports and travel,85.8,4,17.16,360.36,2024-03-16,Cash,7.3
+INV-11049,A,Colombo,Member,Female,Electronic accessories,73.59,6,22.08,463.62,2024-01-19,Ewallet,7.9
+INV-11050,A,Colombo,Normal,Female,Food and beverages,50.14,5,12.54,263.24,2024-02-27,Cash,6.3
+INV-11051,A,Colombo,Member,Male,Fashion accessories,56.08,4,11.22,235.54,2024-05-20,Credit card,4.4
+INV-11052,C,Galle,Member,Female,Sports and travel,97.47,2,9.75,204.69,2024-01-03,Cash,5.5
+INV-11053,B,Kandy,Normal,Male,Health and beauty,56.37,5,14.09,295.94,2024-02-20,Credit card,5.8
+INV-11054,A,Colombo,Normal,Male,Fashion accessories,97.05,2,9.71,203.81,2024-04-03,Cash,5.8
+INV-11055,A,Colombo,Normal,Female,Fashion accessories,67.74,7,23.71,497.89,2024-06-22,Cash,4.7
+INV-11056,B,Kandy,Normal,Male,Home and lifestyle,32.79,9,14.76,309.87,2024-03-06,Credit card,6.1
+INV-11057,A,Colombo,Member,Male,Food and beverages,93.81,9,42.21,886.5,2024-03-29,Credit card,9.1
+INV-11058,A,Colombo,Normal,Female,Fashion accessories,94.96,1,4.75,99.71,2024-02-05,Credit card,5.4
+INV-11059,C,Galle,Member,Male,Health and beauty,68.37,3,10.26,215.37,2024-02-26,Ewallet,8.2
+INV-11060,C,Galle,Normal,Male,Home and lifestyle,83.97,7,29.39,617.18,2024-04-20,Cash,8.1
+INV-11061,C,Galle,Member,Female,Health and beauty,27.92,4,5.58,117.26,2024-06-15,Credit card,5.5
+INV-11062,B,Kandy,Member,Female,Home and lifestyle,72.37,5,18.09,379.94,2024-02-20,Cash,4.2
+INV-11063,B,Kandy,Member,Male,Food and beverages,75.3,2,7.53,158.13,2024-06-19,Credit card,9.8
+INV-11064,A,Colombo,Normal,Female,Sports and travel,5.28,3,0.79,16.63,2024-04-18,Ewallet,8.0
+INV-11065,B,Kandy,Member,Female,Food and beverages,30.17,5,7.54,158.39,2024-01-25,Ewallet,9.2
+INV-11066,A,Colombo,Normal,Male,Fashion accessories,19.31,9,8.69,182.48,2024-01-01,Cash,8.1
+INV-11067,A,Colombo,Member,Male,Health and beauty,47.52,5,11.88,249.48,2024-04-27,Credit card,7.2
+INV-11068,B,Kandy,Member,Female,Electronic accessories,89.34,2,8.93,187.61,2024-03-29,Ewallet,5.5
+INV-11069,B,Kandy,Member,Male,Electronic accessories,31.96,8,12.78,268.46,2024-05-09,Ewallet,6.7
+INV-11070,B,Kandy,Member,Female,Fashion accessories,22.38,1,1.12,23.5,2024-04-26,Credit card,4.1
+INV-11071,A,Colombo,Member,Male,Sports and travel,22.35,1,1.12,23.47,2024-01-13,Credit card,7.3
+INV-11072,C,Galle,Normal,Male,Electronic accessories,6.74,8,2.7,56.62,2024-02-10,Ewallet,7.1
+INV-11073,A,Colombo,Normal,Female,Food and beverages,92.71,1,4.64,97.35,2024-06-23,Credit card,4.8
+INV-11074,C,Galle,Normal,Female,Electronic accessories,89.53,8,35.81,752.05,2024-02-23,Ewallet,5.9
+INV-11075,C,Galle,Normal,Male,Sports and travel,51.17,9,23.03,483.56,2024-06-06,Cash,5.5
+INV-11076,C,Galle,Normal,Female,Sports and travel,14.98,5,3.75,78.65,2024-05-16,Ewallet,7.1
+INV-11077,B,Kandy,Member,Female,Sports and travel,71.6,7,25.06,526.26,2024-05-31,Ewallet,9.4
+INV-11078,B,Kandy,Member,Male,Fashion accessories,12.83,1,0.64,13.47,2024-04-16,Credit card,4.4
+INV-11079,C,Galle,Member,Male,Fashion accessories,91.6,8,36.64,769.44,2024-02-26,Cash,8.0
+INV-11080,A,Colombo,Member,Male,Health and beauty,98.49,9,44.32,930.73,2024-01-21,Ewallet,4.8
+INV-11081,B,Kandy,Normal,Female,Fashion accessories,93.69,3,14.05,295.12,2024-04-18,Cash,7.8
+INV-11082,A,Colombo,Member,Male,Fashion accessories,34.09,3,5.11,107.38,2024-03-19,Credit card,4.6
+INV-11083,C,Galle,Member,Female,Electronic accessories,54.24,6,16.27,341.71,2024-06-14,Credit card,5.9
+INV-11084,B,Kandy,Normal,Male,Food and beverages,64.78,7,22.67,476.13,2024-03-18,Credit card,6.6
+INV-11085,A,Colombo,Member,Female,Home and lifestyle,50.89,3,7.63,160.3,2024-01-24,Credit card,6.3
+INV-11086,A,Colombo,Normal,Female,Food and beverages,99.21,8,39.68,833.36,2024-01-17,Cash,6.7
+INV-11087,A,Colombo,Member,Male,Electronic accessories,34.91,4,6.98,146.62,2024-03-29,Cash,5.4
+INV-11088,B,Kandy,Normal,Female,Health and beauty,62.48,3,9.37,196.81,2024-04-12,Ewallet,4.7
+INV-11089,C,Galle,Normal,Female,Electronic accessories,29.99,5,7.5,157.45,2024-03-23,Ewallet,8.6
+INV-11090,B,Kandy,Member,Male,Fashion accessories,88.12,6,26.44,555.16,2024-01-05,Ewallet,4.7
+INV-11091,C,Galle,Normal,Female,Health and beauty,43.63,4,8.73,183.25,2024-01-23,Cash,8.8
+INV-11092,B,Kandy,Member,Male,Health and beauty,19.01,4,3.8,79.84,2024-03-11,Ewallet,4.6
+INV-11093,C,Galle,Member,Male,Electronic accessories,94.88,6,28.46,597.74,2024-01-04,Cash,5.5
+INV-11094,B,Kandy,Normal,Female,Health and beauty,37.6,1,1.88,39.48,2024-01-31,Cash,6.7
+INV-11095,C,Galle,Normal,Female,Sports and travel,71.11,9,32.0,671.99,2024-04-23,Ewallet,6.6
+INV-11096,A,Colombo,Normal,Male,Sports and travel,9.47,7,3.31,69.6,2024-06-05,Cash,9.2
+INV-11097,A,Colombo,Member,Female,Health and beauty,84.15,6,25.25,530.15,2024-06-12,Ewallet,7.8
+INV-11098,B,Kandy,Normal,Male,Fashion accessories,73.44,9,33.05,694.01,2024-02-25,Ewallet,5.5
+INV-11099,B,Kandy,Normal,Male,Electronic accessories,12.57,2,1.26,26.4,2024-03-09,Credit card,6.7
+INV-11100,B,Kandy,Member,Female,Food and beverages,19.01,2,1.9,39.92,2024-01-01,Cash,8.0
+INV-11101,C,Galle,Member,Female,Health and beauty,67.61,9,30.42,638.91,2024-04-10,Ewallet,4.3
+INV-11102,A,Colombo,Member,Male,Health and beauty,52.89,1,2.64,55.53,2024-01-12,Cash,9.6
+INV-11103,B,Kandy,Normal,Female,Home and lifestyle,15.08,9,6.79,142.51,2024-02-18,Ewallet,7.9
+INV-11104,C,Galle,Member,Female,Fashion accessories,39.59,2,3.96,83.14,2024-06-12,Cash,8.8
+INV-11105,A,Colombo,Member,Male,Electronic accessories,68.65,4,13.73,288.33,2024-06-26,Cash,5.5
+INV-11106,B,Kandy,Member,Female,Fashion accessories,46.98,1,2.35,49.33,2024-01-24,Cash,5.8
+INV-11107,B,Kandy,Normal,Male,Fashion accessories,62.65,2,6.27,131.57,2024-05-24,Credit card,6.7
+INV-11108,A,Colombo,Normal,Male,Electronic accessories,43.25,3,6.49,136.24,2024-01-31,Ewallet,5.2
+INV-11109,B,Kandy,Member,Male,Food and beverages,59.74,9,26.88,564.54,2024-02-15,Cash,5.1
+INV-11110,B,Kandy,Member,Male,Home and lifestyle,79.44,4,15.89,333.65,2024-04-21,Credit card,5.6
+INV-11111,B,Kandy,Normal,Male,Health and beauty,38.23,1,1.91,40.14,2024-05-29,Cash,7.1
+INV-11112,C,Galle,Member,Female,Food and beverages,78.85,5,19.71,413.96,2024-06-02,Cash,7.9
+INV-11113,C,Galle,Member,Female,Sports and travel,98.57,6,29.57,620.99,2024-06-20,Ewallet,8.2
+INV-11114,A,Colombo,Member,Male,Food and beverages,23.48,8,9.39,197.23,2024-05-23,Ewallet,6.2
+INV-11115,B,Kandy,Normal,Male,Health and beauty,54.32,8,21.73,456.29,2024-03-21,Ewallet,4.6
+INV-11116,C,Galle,Member,Male,Fashion accessories,39.46,3,5.92,124.3,2024-04-13,Credit card,8.1
+INV-11117,B,Kandy,Member,Male,Health and beauty,84.93,2,8.49,178.35,2024-03-20,Ewallet,8.1
+INV-11118,A,Colombo,Member,Female,Fashion accessories,38.12,7,13.34,280.18,2024-02-16,Credit card,7.9
+INV-11119,A,Colombo,Normal,Female,Home and lifestyle,10.85,3,1.63,34.18,2024-02-18,Cash,4.8
+INV-11120,B,Kandy,Normal,Male,Home and lifestyle,64.47,7,22.56,473.85,2024-02-28,Ewallet,6.8
+INV-11121,B,Kandy,Normal,Female,Food and beverages,36.61,9,16.47,345.96,2024-01-01,Cash,7.6
+INV-11122,C,Galle,Member,Male,Health and beauty,51.1,2,5.11,107.31,2024-02-13,Credit card,9.2
+INV-11123,C,Galle,Member,Female,Health and beauty,70.56,5,17.64,370.44,2024-04-17,Ewallet,4.9
+INV-11124,B,Kandy,Member,Male,Food and beverages,68.05,8,27.22,571.62,2024-02-28,Cash,8.2
+INV-11125,C,Galle,Member,Female,Food and beverages,54.44,3,8.17,171.49,2024-05-01,Credit card,5.4
+INV-11126,A,Colombo,Member,Male,Food and beverages,17.75,1,0.89,18.64,2024-05-30,Cash,6.0
+INV-11127,A,Colombo,Normal,Male,Fashion accessories,16.05,5,4.01,84.26,2024-03-28,Ewallet,9.4
+INV-11128,A,Colombo,Member,Female,Food and beverages,13.93,7,4.88,102.39,2024-05-26,Credit card,7.6
+INV-11129,A,Colombo,Normal,Female,Health and beauty,85.33,1,4.27,89.6,2024-03-17,Credit card,9.5
+INV-11130,A,Colombo,Member,Male,Food and beverages,84.27,3,12.64,265.45,2024-03-09,Credit card,7.7
+INV-11131,C,Galle,Member,Male,Sports and travel,87.73,9,39.48,829.05,2024-05-17,Credit card,7.5
+INV-11132,A,Colombo,Normal,Female,Health and beauty,87.8,3,13.17,276.57,2024-06-04,Ewallet,4.6
+INV-11133,C,Galle,Normal,Male,Home and lifestyle,73.06,1,3.65,76.71,2024-03-01,Ewallet,9.3
+INV-11134,C,Galle,Normal,Female,Food and beverages,42.74,7,14.96,314.14,2024-01-07,Cash,7.4
+INV-11135,A,Colombo,Normal,Female,Food and beverages,87.37,8,34.95,733.91,2024-06-09,Cash,6.4
+INV-11136,A,Colombo,Normal,Female,Electronic accessories,80.28,1,4.01,84.29,2024-06-09,Cash,6.5
+INV-11137,A,Colombo,Member,Female,Fashion accessories,51.92,8,20.77,436.13,2024-01-31,Credit card,4.7
+INV-11138,A,Colombo,Normal,Male,Electronic accessories,79.76,3,11.96,251.24,2024-06-27,Credit card,5.9
+INV-11139,B,Kandy,Normal,Male,Food and beverages,79.99,2,8.0,167.98,2024-05-09,Ewallet,7.5
+INV-11140,C,Galle,Member,Male,Food and beverages,41.5,9,18.68,392.18,2024-06-15,Credit card,5.3
+INV-11141,A,Colombo,Member,Female,Sports and travel,42.4,9,19.08,400.68,2024-03-10,Cash,9.2
+INV-11142,A,Colombo,Member,Female,Electronic accessories,29.0,4,5.8,121.8,2024-01-08,Cash,8.2
+INV-11143,C,Galle,Member,Female,Fashion accessories,29.25,9,13.16,276.41,2024-05-07,Credit card,5.1
+INV-11144,B,Kandy,Member,Male,Sports and travel,68.06,7,23.82,500.24,2024-01-11,Cash,8.3
+INV-11145,B,Kandy,Normal,Female,Fashion accessories,74.65,2,7.47,156.77,2024-02-02,Credit card,6.2
+INV-11146,B,Kandy,Member,Male,Fashion accessories,26.26,4,5.25,110.29,2024-01-09,Cash,8.4
+INV-11147,A,Colombo,Normal,Female,Food and beverages,72.04,9,32.42,680.78,2024-05-02,Cash,6.3
+INV-11148,A,Colombo,Member,Female,Electronic accessories,47.21,9,21.24,446.13,2024-06-25,Credit card,9.0
+INV-11149,A,Colombo,Member,Female,Food and beverages,99.07,8,39.63,832.19,2024-06-16,Ewallet,4.1
+INV-11150,B,Kandy,Member,Male,Fashion accessories,79.72,1,3.99,83.71,2024-06-17,Ewallet,9.5
+INV-11151,B,Kandy,Normal,Male,Sports and travel,34.75,9,15.64,328.39,2024-01-29,Cash,9.0
+INV-11152,A,Colombo,Normal,Male,Sports and travel,97.27,9,43.77,919.2,2024-06-17,Ewallet,5.1
+INV-11153,C,Galle,Normal,Male,Health and beauty,37.99,6,11.4,239.34,2024-06-26,Cash,7.9
+INV-11154,C,Galle,Normal,Male,Food and beverages,59.8,1,2.99,62.79,2024-05-21,Ewallet,7.2
+INV-11155,C,Galle,Member,Male,Fashion accessories,92.59,2,9.26,194.44,2024-05-17,Cash,7.7
+INV-11156,A,Colombo,Member,Male,Fashion accessories,36.61,2,3.66,76.88,2024-04-27,Cash,6.1
+INV-11157,A,Colombo,Member,Female,Home and lifestyle,70.12,8,28.05,589.01,2024-03-17,Ewallet,4.1
+INV-11158,A,Colombo,Member,Male,Health and beauty,76.56,4,15.31,321.55,2024-05-02,Credit card,4.7
+INV-11159,C,Galle,Normal,Male,Fashion accessories,73.99,5,18.5,388.45,2024-03-29,Ewallet,5.8
+INV-11160,A,Colombo,Member,Female,Food and beverages,70.82,5,17.7,371.8,2024-02-16,Credit card,6.1
+INV-11161,C,Galle,Member,Male,Food and beverages,98.7,4,19.74,414.54,2024-01-05,Cash,7.5
+INV-11162,A,Colombo,Normal,Male,Home and lifestyle,10.08,3,1.51,31.75,2024-04-02,Credit card,5.0
+INV-11163,C,Galle,Normal,Male,Food and beverages,30.87,1,1.54,32.41,2024-03-14,Cash,7.7
+INV-11164,C,Galle,Member,Male,Home and lifestyle,29.38,4,5.88,123.4,2024-04-24,Cash,7.5
+INV-11165,B,Kandy,Member,Male,Food and beverages,90.27,1,4.51,94.78,2024-03-18,Ewallet,5.7
+INV-11166,C,Galle,Member,Male,Fashion accessories,38.75,4,7.75,162.75,2024-05-11,Credit card,8.8
+INV-11167,C,Galle,Normal,Male,Sports and travel,6.51,9,2.93,61.52,2024-02-15,Credit card,4.2
+INV-11168,B,Kandy,Normal,Female,Electronic accessories,11.88,5,2.97,62.37,2024-04-18,Cash,4.9
+INV-11169,A,Colombo,Normal,Female,Food and beverages,10.2,3,1.53,32.13,2024-02-09,Credit card,5.1
+INV-11170,C,Galle,Normal,Female,Fashion accessories,45.33,7,15.87,333.18,2024-03-08,Ewallet,6.8
+INV-11171,A,Colombo,Normal,Male,Home and lifestyle,81.96,6,24.59,516.35,2024-01-28,Credit card,7.4
+INV-11172,A,Colombo,Normal,Male,Electronic accessories,17.68,8,7.07,148.51,2024-01-25,Cash,9.9
+INV-11173,B,Kandy,Member,Female,Health and beauty,92.53,4,18.51,388.63,2024-02-07,Cash,4.9
+INV-11174,B,Kandy,Normal,Female,Electronic accessories,76.1,6,22.83,479.43,2024-04-25,Ewallet,9.8
+INV-11175,A,Colombo,Normal,Female,Fashion accessories,42.2,9,18.99,398.79,2024-02-24,Ewallet,9.9
+INV-11176,A,Colombo,Member,Female,Health and beauty,66.56,7,23.3,489.22,2024-01-29,Cash,7.0
+INV-11177,B,Kandy,Normal,Male,Food and beverages,26.83,3,4.02,84.51,2024-05-20,Credit card,7.8
+INV-11178,B,Kandy,Normal,Male,Fashion accessories,65.08,4,13.02,273.34,2024-05-30,Ewallet,9.3
+INV-11179,B,Kandy,Member,Male,Sports and travel,92.8,5,23.2,487.2,2024-02-02,Credit card,7.5
+INV-11180,C,Galle,Normal,Female,Health and beauty,93.73,9,42.18,885.75,2024-04-17,Ewallet,4.0
+INV-11181,B,Kandy,Normal,Male,Sports and travel,30.59,8,12.24,256.96,2024-03-09,Cash,6.7
+INV-11182,C,Galle,Member,Female,Health and beauty,73.35,2,7.33,154.03,2024-04-24,Credit card,5.5
+INV-11183,A,Colombo,Normal,Male,Food and beverages,48.65,5,12.16,255.41,2024-04-16,Ewallet,7.5
+INV-11184,B,Kandy,Normal,Male,Home and lifestyle,41.21,7,14.42,302.89,2024-04-03,Ewallet,8.3
+INV-11185,C,Galle,Normal,Female,Sports and travel,36.91,9,16.61,348.8,2024-04-23,Ewallet,6.4
+INV-11186,B,Kandy,Normal,Female,Health and beauty,88.27,1,4.41,92.68,2024-05-05,Credit card,5.2
+INV-11187,A,Colombo,Normal,Male,Food and beverages,58.99,3,8.85,185.82,2024-05-07,Ewallet,4.8
+INV-11188,B,Kandy,Member,Female,Electronic accessories,51.93,7,18.18,381.69,2024-05-14,Ewallet,9.5
+INV-11189,C,Galle,Member,Male,Health and beauty,52.09,2,5.21,109.39,2024-04-16,Ewallet,7.4
+INV-11190,B,Kandy,Normal,Female,Sports and travel,32.54,8,13.02,273.34,2024-04-23,Credit card,7.8
+INV-11191,C,Galle,Member,Male,Health and beauty,33.29,2,3.33,69.91,2024-02-09,Ewallet,9.0
+INV-11192,A,Colombo,Normal,Female,Health and beauty,55.87,2,5.59,117.33,2024-05-13,Credit card,6.6
+INV-11193,B,Kandy,Member,Male,Food and beverages,48.44,1,2.42,50.86,2024-06-11,Ewallet,7.1
+INV-11194,C,Galle,Normal,Male,Health and beauty,94.77,5,23.69,497.54,2024-06-03,Ewallet,6.4
+INV-11195,C,Galle,Member,Male,Fashion accessories,46.95,6,14.09,295.79,2024-05-16,Ewallet,6.9
+INV-11196,A,Colombo,Member,Male,Food and beverages,89.07,1,4.45,93.52,2024-05-06,Cash,5.3
+INV-11197,C,Galle,Normal,Male,Home and lifestyle,34.41,9,15.48,325.17,2024-02-07,Ewallet,8.9
+INV-11198,C,Galle,Normal,Male,Food and beverages,46.06,7,16.12,338.54,2024-01-26,Ewallet,4.0
+INV-11199,A,Colombo,Member,Female,Fashion accessories,15.81,4,3.16,66.4,2024-05-27,Ewallet,4.6
+INV-11200,C,Galle,Member,Male,Health and beauty,34.84,3,5.23,109.75,2024-05-21,Cash,9.1
+INV-11201,C,Galle,Member,Male,Home and lifestyle,61.69,8,24.68,518.2,2024-05-06,Cash,4.2
+INV-11202,A,Colombo,Normal,Female,Health and beauty,99.83,8,39.93,838.57,2024-06-17,Cash,6.2
+INV-11203,A,Colombo,Normal,Female,Home and lifestyle,41.23,7,14.43,303.04,2024-05-14,Credit card,8.0
+INV-11204,C,Galle,Member,Female,Electronic accessories,70.86,6,21.26,446.42,2024-04-04,Ewallet,9.4
+INV-11205,B,Kandy,Normal,Female,Sports and travel,28.19,7,9.87,207.2,2024-05-07,Cash,7.5
+INV-11206,A,Colombo,Member,Female,Home and lifestyle,7.49,3,1.12,23.59,2024-06-06,Ewallet,9.4
+INV-11207,C,Galle,Member,Male,Food and beverages,8.41,7,2.94,61.81,2024-02-10,Credit card,4.9
+INV-11208,A,Colombo,Member,Male,Sports and travel,72.37,5,18.09,379.94,2024-03-04,Credit card,5.3
+INV-11209,A,Colombo,Normal,Male,Health and beauty,79.48,3,11.92,250.36,2024-06-06,Credit card,5.8
+INV-11210,A,Colombo,Normal,Female,Home and lifestyle,31.03,2,3.1,65.16,2024-03-20,Ewallet,7.4
+INV-11211,C,Galle,Normal,Female,Home and lifestyle,91.3,4,18.26,383.46,2024-01-17,Credit card,8.4
+INV-11212,A,Colombo,Member,Female,Home and lifestyle,43.44,4,8.69,182.45,2024-05-09,Cash,8.5
+INV-11213,B,Kandy,Normal,Female,Electronic accessories,47.58,4,9.52,199.84,2024-05-13,Ewallet,5.3
+INV-11214,B,Kandy,Member,Male,Sports and travel,48.35,5,12.09,253.84,2024-01-29,Cash,5.2
+INV-11215,C,Galle,Member,Female,Fashion accessories,43.58,5,10.89,228.79,2024-05-18,Credit card,4.1
+INV-11216,C,Galle,Normal,Male,Electronic accessories,28.33,9,12.75,267.72,2024-03-28,Ewallet,8.8
+INV-11217,B,Kandy,Normal,Female,Electronic accessories,37.91,7,13.27,278.64,2024-01-26,Ewallet,9.9
+INV-11218,C,Galle,Member,Male,Sports and travel,47.84,5,11.96,251.16,2024-05-02,Credit card,8.2
+INV-11219,A,Colombo,Normal,Male,Food and beverages,15.72,9,7.07,148.55,2024-04-01,Cash,9.8
+INV-11220,C,Galle,Normal,Female,Sports and travel,36.95,4,7.39,155.19,2024-06-28,Credit card,7.9
+INV-11221,C,Galle,Normal,Male,Health and beauty,21.13,5,5.28,110.93,2024-01-16,Cash,4.9
+INV-11222,B,Kandy,Normal,Male,Health and beauty,27.88,2,2.79,58.55,2024-04-07,Ewallet,8.3
+INV-11223,B,Kandy,Member,Female,Health and beauty,40.13,9,18.06,379.23,2024-04-23,Cash,5.9
+INV-11224,C,Galle,Normal,Female,Fashion accessories,95.31,6,28.59,600.45,2024-03-17,Credit card,4.3
+INV-11225,A,Colombo,Normal,Female,Food and beverages,97.73,8,39.09,820.93,2024-03-05,Ewallet,9.4
+INV-11226,B,Kandy,Normal,Female,Electronic accessories,98.88,9,44.5,934.42,2024-04-24,Cash,4.3
+INV-11227,B,Kandy,Normal,Female,Fashion accessories,23.76,5,5.94,124.74,2024-06-19,Credit card,8.1
+INV-11228,A,Colombo,Member,Male,Sports and travel,50.86,4,10.17,213.61,2024-05-26,Credit card,5.7
+INV-11229,A,Colombo,Member,Male,Health and beauty,80.42,7,28.15,591.09,2024-03-08,Cash,7.8
+INV-11230,C,Galle,Member,Female,Health and beauty,5.02,9,2.26,47.44,2024-01-02,Credit card,9.2
+INV-11231,A,Colombo,Member,Male,Sports and travel,50.15,4,10.03,210.63,2024-01-09,Cash,8.1
+INV-11232,B,Kandy,Normal,Male,Food and beverages,43.39,3,6.51,136.68,2024-05-01,Credit card,4.2
+INV-11233,C,Galle,Normal,Male,Sports and travel,34.02,9,15.31,321.49,2024-04-13,Ewallet,5.4
+INV-11234,C,Galle,Member,Female,Home and lifestyle,22.22,2,2.22,46.66,2024-01-19,Credit card,6.3
+INV-11235,A,Colombo,Normal,Male,Fashion accessories,44.96,9,20.23,424.87,2024-04-04,Ewallet,9.6
+INV-11236,B,Kandy,Normal,Female,Home and lifestyle,46.44,1,2.32,48.76,2024-02-24,Ewallet,8.9
+INV-11237,A,Colombo,Member,Male,Health and beauty,32.37,8,12.95,271.91,2024-06-23,Ewallet,5.2
+INV-11238,A,Colombo,Normal,Male,Health and beauty,5.17,5,1.29,27.14,2024-05-01,Credit card,6.0
+INV-11239,C,Galle,Normal,Female,Electronic accessories,87.97,1,4.4,92.37,2024-04-27,Cash,8.2
+INV-11240,A,Colombo,Member,Female,Food and beverages,70.45,6,21.14,443.84,2024-01-13,Credit card,4.0
+INV-11241,A,Colombo,Member,Male,Electronic accessories,78.25,1,3.91,82.16,2024-04-12,Credit card,4.8
+INV-11242,C,Galle,Normal,Male,Sports and travel,77.27,5,19.32,405.67,2024-01-26,Ewallet,9.4
+INV-11243,B,Kandy,Normal,Male,Fashion accessories,97.97,5,24.49,514.34,2024-02-03,Ewallet,8.4
+INV-11244,A,Colombo,Member,Female,Home and lifestyle,90.29,1,4.51,94.8,2024-03-19,Credit card,5.0
+INV-11245,C,Galle,Member,Male,Food and beverages,54.89,8,21.96,461.08,2024-04-05,Cash,6.7
+INV-11246,C,Galle,Member,Male,Electronic accessories,91.38,4,18.28,383.8,2024-04-23,Credit card,4.3
+INV-11247,A,Colombo,Member,Male,Home and lifestyle,48.06,5,12.02,252.32,2024-02-04,Ewallet,6.2
+INV-11248,B,Kandy,Normal,Female,Health and beauty,6.01,4,1.2,25.24,2024-06-16,Ewallet,5.5
+INV-11249,A,Colombo,Member,Male,Electronic accessories,36.13,5,9.03,189.68,2024-05-19,Ewallet,4.5
+INV-11250,C,Galle,Member,Female,Health and beauty,6.33,7,2.22,46.53,2024-03-11,Credit card,7.6
+INV-11251,B,Kandy,Member,Male,Sports and travel,15.26,7,5.34,112.16,2024-06-24,Credit card,4.8
+INV-11252,C,Galle,Member,Female,Food and beverages,8.2,1,0.41,8.61,2024-01-09,Ewallet,6.4
+INV-11253,C,Galle,Member,Female,Food and beverages,36.29,2,3.63,76.21,2024-02-11,Cash,8.8
+INV-11254,C,Galle,Normal,Female,Food and beverages,47.48,4,9.5,199.42,2024-02-06,Cash,8.2
+INV-11255,B,Kandy,Normal,Male,Food and beverages,63.68,8,25.47,534.91,2024-04-12,Credit card,8.2
+INV-11256,A,Colombo,Normal,Male,Sports and travel,53.8,6,16.14,338.94,2024-05-29,Credit card,5.3
+INV-11257,C,Galle,Normal,Male,Electronic accessories,37.09,3,5.56,116.83,2024-06-02,Cash,7.1
+INV-11258,B,Kandy,Member,Male,Electronic accessories,62.48,7,21.87,459.23,2024-03-03,Ewallet,6.3
+INV-11259,C,Galle,Normal,Male,Fashion accessories,22.54,8,9.02,189.34,2024-04-26,Ewallet,5.2
+INV-11260,A,Colombo,Member,Male,Fashion accessories,16.96,5,4.24,89.04,2024-03-09,Credit card,9.2
+INV-11261,A,Colombo,Normal,Female,Home and lifestyle,46.02,2,4.6,96.64,2024-01-17,Credit card,6.4
+INV-11262,A,Colombo,Member,Male,Fashion accessories,79.58,7,27.85,584.91,2024-04-17,Ewallet,4.1
+INV-11263,B,Kandy,Normal,Male,Sports and travel,66.43,4,13.29,279.01,2024-05-07,Credit card,9.1
+INV-11264,C,Galle,Member,Male,Health and beauty,31.78,5,7.95,166.85,2024-01-24,Cash,6.8
+INV-11265,B,Kandy,Normal,Male,Sports and travel,64.49,4,12.9,270.86,2024-03-21,Credit card,8.6
+INV-11266,C,Galle,Member,Female,Health and beauty,15.74,1,0.79,16.53,2024-04-08,Credit card,6.9
+INV-11267,B,Kandy,Normal,Male,Electronic accessories,32.91,8,13.16,276.44,2024-03-17,Cash,7.5
+INV-11268,C,Galle,Normal,Female,Sports and travel,11.33,1,0.57,11.9,2024-04-01,Cash,5.5
+INV-11269,A,Colombo,Normal,Male,Home and lifestyle,49.69,7,17.39,365.22,2024-04-24,Cash,8.6
+INV-11270,C,Galle,Normal,Female,Food and beverages,59.88,8,23.95,502.99,2024-06-18,Ewallet,6.7
+INV-11271,A,Colombo,Normal,Male,Food and beverages,85.4,7,29.89,627.69,2024-02-22,Credit card,9.0
+INV-11272,C,Galle,Normal,Male,Home and lifestyle,5.15,1,0.26,5.41,2024-02-29,Credit card,6.1
+INV-11273,C,Galle,Member,Female,Fashion accessories,78.66,9,35.4,743.34,2024-04-05,Credit card,4.9
+INV-11274,C,Galle,Member,Male,Food and beverages,44.81,4,8.96,188.2,2024-06-08,Cash,5.6
+INV-11275,A,Colombo,Normal,Female,Sports and travel,23.91,5,5.98,125.53,2024-05-10,Ewallet,4.4
+INV-11276,C,Galle,Normal,Male,Electronic accessories,68.58,5,17.14,360.04,2024-02-13,Credit card,4.3
+INV-11277,A,Colombo,Member,Female,Electronic accessories,58.68,8,23.47,492.91,2024-05-14,Ewallet,5.9
+INV-11278,A,Colombo,Normal,Female,Health and beauty,71.01,7,24.85,521.92,2024-02-27,Ewallet,9.5
+INV-11279,A,Colombo,Normal,Male,Fashion accessories,24.36,7,8.53,179.05,2024-01-14,Ewallet,8.1
+INV-11280,A,Colombo,Member,Female,Home and lifestyle,29.0,7,10.15,213.15,2024-05-13,Ewallet,5.9
+INV-11281,A,Colombo,Normal,Male,Food and beverages,7.14,4,1.43,29.99,2024-01-22,Cash,5.0
+INV-11282,B,Kandy,Normal,Male,Sports and travel,67.1,6,20.13,422.73,2024-01-13,Ewallet,6.9
+INV-11283,A,Colombo,Normal,Female,Sports and travel,13.69,5,3.42,71.87,2024-04-25,Cash,4.1
+INV-11284,A,Colombo,Normal,Female,Food and beverages,49.52,1,2.48,52.0,2024-06-09,Ewallet,9.9
+INV-11285,A,Colombo,Normal,Female,Electronic accessories,35.03,3,5.25,110.34,2024-05-02,Ewallet,5.9
+INV-11286,B,Kandy,Normal,Male,Health and beauty,5.04,5,1.26,26.46,2024-03-25,Ewallet,6.2
+INV-11287,B,Kandy,Member,Female,Food and beverages,47.95,7,16.78,352.43,2024-02-26,Cash,8.1
+INV-11288,B,Kandy,Normal,Female,Food and beverages,30.03,5,7.51,157.66,2024-02-06,Credit card,5.0
+INV-11289,C,Galle,Normal,Male,Food and beverages,56.05,8,22.42,470.82,2024-01-25,Ewallet,6.7
+INV-11290,C,Galle,Member,Male,Electronic accessories,6.71,1,0.34,7.05,2024-06-23,Cash,6.4
+INV-11291,B,Kandy,Member,Female,Sports and travel,89.32,4,17.86,375.14,2024-01-30,Ewallet,8.4
+INV-11292,C,Galle,Member,Female,Food and beverages,36.86,4,7.37,154.81,2024-06-20,Ewallet,8.8
+INV-11293,A,Colombo,Normal,Female,Sports and travel,13.65,1,0.68,14.33,2024-01-15,Credit card,6.5
+INV-11294,C,Galle,Member,Female,Health and beauty,32.38,7,11.33,237.99,2024-02-26,Ewallet,9.0
+INV-11295,C,Galle,Member,Male,Health and beauty,56.49,4,11.3,237.26,2024-03-20,Cash,9.4
+INV-11296,B,Kandy,Normal,Male,Fashion accessories,21.6,2,2.16,45.36,2024-02-12,Cash,5.7
+INV-11297,B,Kandy,Normal,Female,Home and lifestyle,67.64,9,30.44,639.2,2024-05-10,Cash,4.4
+INV-11298,C,Galle,Member,Male,Food and beverages,49.04,7,17.16,360.44,2024-01-15,Ewallet,9.2
+INV-11299,C,Galle,Normal,Male,Food and beverages,85.5,3,12.83,269.33,2024-02-14,Ewallet,8.4
+INV-11300,C,Galle,Member,Male,Electronic accessories,55.32,9,24.89,522.77,2024-06-07,Credit card,6.2
+INV-11301,C,Galle,Normal,Female,Home and lifestyle,83.21,8,33.28,698.96,2024-04-14,Cash,6.7
+INV-11302,B,Kandy,Member,Female,Electronic accessories,88.36,7,30.93,649.45,2024-05-26,Credit card,9.5
+INV-11303,B,Kandy,Normal,Male,Sports and travel,95.29,5,23.82,500.27,2024-01-03,Ewallet,4.6
+INV-11304,B,Kandy,Member,Female,Electronic accessories,6.94,2,0.69,14.57,2024-01-19,Credit card,8.8
+INV-11305,C,Galle,Member,Female,Home and lifestyle,27.81,1,1.39,29.2,2024-04-16,Ewallet,7.3
+INV-11306,C,Galle,Member,Female,Food and beverages,48.42,8,19.37,406.73,2024-04-07,Cash,6.6
+INV-11307,C,Galle,Member,Female,Sports and travel,60.92,5,15.23,319.83,2024-02-13,Credit card,5.2
+INV-11308,B,Kandy,Member,Female,Electronic accessories,40.29,4,8.06,169.22,2024-04-18,Credit card,7.2
+INV-11309,C,Galle,Normal,Male,Fashion accessories,97.51,3,14.63,307.16,2024-01-10,Ewallet,4.2
+INV-11310,B,Kandy,Normal,Male,Sports and travel,21.31,7,7.46,156.63,2024-01-26,Credit card,5.5
+INV-11311,C,Galle,Member,Female,Electronic accessories,52.28,2,5.23,109.79,2024-01-19,Cash,4.2
+INV-11312,C,Galle,Member,Male,Health and beauty,18.66,4,3.73,78.37,2024-02-19,Ewallet,10.0
+INV-11313,B,Kandy,Member,Female,Electronic accessories,13.26,5,3.31,69.61,2024-02-09,Cash,7.6
+INV-11314,B,Kandy,Member,Male,Sports and travel,6.15,6,1.85,38.75,2024-03-16,Ewallet,7.6
+INV-11315,A,Colombo,Member,Male,Fashion accessories,93.15,6,27.95,586.85,2024-04-17,Cash,5.9
+INV-11316,A,Colombo,Normal,Male,Electronic accessories,75.68,6,22.7,476.78,2024-04-17,Credit card,4.4
+INV-11317,B,Kandy,Normal,Male,Health and beauty,84.13,3,12.62,265.01,2024-02-13,Cash,9.3
+INV-11318,A,Colombo,Member,Female,Sports and travel,90.56,4,18.11,380.35,2024-01-30,Ewallet,5.9
+INV-11319,A,Colombo,Normal,Male,Food and beverages,68.24,8,27.3,573.22,2024-03-31,Credit card,6.1
+INV-11320,A,Colombo,Normal,Male,Food and beverages,98.3,2,9.83,206.43,2024-04-20,Ewallet,4.5
+INV-11321,C,Galle,Normal,Female,Health and beauty,31.8,2,3.18,66.78,2024-02-21,Ewallet,8.4
+INV-11322,A,Colombo,Member,Female,Fashion accessories,16.74,3,2.51,52.73,2024-03-18,Ewallet,7.7
+INV-11323,B,Kandy,Member,Male,Fashion accessories,86.19,4,17.24,362.0,2024-02-17,Ewallet,6.3
+INV-11324,C,Galle,Member,Female,Food and beverages,15.79,9,7.11,149.22,2024-01-01,Cash,5.5
+INV-11325,A,Colombo,Member,Male,Home and lifestyle,29.8,9,13.41,281.61,2024-02-23,Credit card,5.0
+INV-11326,C,Galle,Normal,Female,Sports and travel,71.96,5,17.99,377.79,2024-04-15,Credit card,5.4
+INV-11327,B,Kandy,Member,Male,Electronic accessories,20.54,3,3.08,64.7,2024-06-11,Ewallet,6.7
+INV-11328,A,Colombo,Normal,Female,Electronic accessories,15.79,5,3.95,82.9,2024-06-28,Credit card,9.8
+INV-11329,C,Galle,Normal,Female,Electronic accessories,50.94,3,7.64,160.46,2024-04-27,Credit card,7.0
+INV-11330,B,Kandy,Normal,Female,Food and beverages,25.79,9,11.61,243.72,2024-03-20,Ewallet,4.2
+INV-11331,C,Galle,Normal,Male,Sports and travel,8.47,1,0.42,8.89,2024-01-07,Ewallet,5.8
+INV-11332,C,Galle,Normal,Female,Fashion accessories,12.97,6,3.89,81.71,2024-02-07,Credit card,5.8
+INV-11333,C,Galle,Member,Female,Home and lifestyle,41.62,6,12.49,262.21,2024-03-16,Ewallet,9.1
+INV-11334,B,Kandy,Member,Male,Fashion accessories,53.6,7,18.76,393.96,2024-02-18,Cash,5.9
+INV-11335,A,Colombo,Normal,Female,Food and beverages,86.09,9,38.74,813.55,2024-01-19,Credit card,4.5
+INV-11336,B,Kandy,Member,Female,Food and beverages,99.26,5,24.82,521.12,2024-05-24,Cash,4.4
+INV-11337,B,Kandy,Member,Female,Fashion accessories,16.81,7,5.88,123.55,2024-04-03,Ewallet,6.5
+INV-11338,C,Galle,Normal,Female,Home and lifestyle,82.62,8,33.05,694.01,2024-01-14,Cash,8.7
+INV-11339,C,Galle,Member,Male,Sports and travel,24.08,7,8.43,176.99,2024-06-23,Credit card,7.8
+INV-11340,A,Colombo,Member,Male,Health and beauty,92.1,1,4.6,96.7,2024-03-19,Credit card,9.6
+INV-11341,B,Kandy,Normal,Female,Sports and travel,10.79,9,4.86,101.97,2024-06-10,Ewallet,5.9
+INV-11342,C,Galle,Member,Male,Fashion accessories,85.64,7,29.97,629.45,2024-06-09,Ewallet,7.6
+INV-11343,A,Colombo,Normal,Male,Sports and travel,94.62,9,42.58,894.16,2024-03-24,Credit card,4.9
+INV-11344,C,Galle,Normal,Female,Electronic accessories,55.49,8,22.2,466.12,2024-01-02,Ewallet,4.7
+INV-11345,B,Kandy,Member,Male,Food and beverages,81.48,8,32.59,684.43,2024-01-12,Cash,9.0
+INV-11346,A,Colombo,Member,Male,Health and beauty,59.23,9,26.65,559.72,2024-06-14,Ewallet,4.2
+INV-11347,A,Colombo,Normal,Female,Home and lifestyle,5.56,6,1.67,35.03,2024-05-19,Cash,9.1
+INV-11348,C,Galle,Normal,Female,Food and beverages,21.28,6,6.38,134.06,2024-01-08,Cash,7.7
+INV-11349,B,Kandy,Member,Female,Fashion accessories,76.8,4,15.36,322.56,2024-03-27,Cash,6.3
+INV-11350,C,Galle,Normal,Female,Sports and travel,25.44,5,6.36,133.56,2024-03-02,Cash,9.6
+INV-11351,C,Galle,Member,Female,Electronic accessories,5.51,7,1.93,40.5,2024-06-18,Credit card,8.6
+INV-11352,A,Colombo,Member,Male,Home and lifestyle,25.35,7,8.87,186.32,2024-04-16,Credit card,8.7
+INV-11353,A,Colombo,Member,Female,Fashion accessories,57.9,1,2.9,60.8,2024-05-29,Ewallet,7.6
+INV-11354,C,Galle,Member,Female,Health and beauty,16.06,1,0.8,16.86,2024-04-09,Credit card,6.4
+INV-11355,A,Colombo,Normal,Female,Home and lifestyle,66.16,9,29.77,625.21,2024-01-31,Ewallet,7.9
+INV-11356,B,Kandy,Member,Male,Food and beverages,84.39,2,8.44,177.22,2024-06-27,Cash,7.1
+INV-11357,C,Galle,Member,Female,Food and beverages,64.37,5,16.09,337.94,2024-06-28,Credit card,5.0
+INV-11358,A,Colombo,Normal,Female,Health and beauty,8.92,1,0.45,9.37,2024-01-20,Cash,6.6
+INV-11359,C,Galle,Normal,Male,Health and beauty,16.24,1,0.81,17.05,2024-03-23,Cash,5.7
+INV-11360,A,Colombo,Member,Female,Fashion accessories,29.08,6,8.72,183.2,2024-05-30,Credit card,4.6
+INV-11361,C,Galle,Member,Female,Home and lifestyle,80.51,7,28.18,591.75,2024-02-26,Credit card,7.2
+INV-11362,B,Kandy,Normal,Female,Fashion accessories,39.97,7,13.99,293.78,2024-01-19,Cash,6.1
+INV-11363,A,Colombo,Member,Female,Food and beverages,48.16,2,4.82,101.14,2024-05-19,Credit card,4.6
+INV-11364,A,Colombo,Normal,Female,Sports and travel,18.8,8,7.52,157.92,2024-01-09,Ewallet,6.6
+INV-11365,B,Kandy,Normal,Female,Home and lifestyle,42.74,4,8.55,179.51,2024-02-23,Credit card,10.0
+INV-11366,C,Galle,Normal,Male,Fashion accessories,32.8,5,8.2,172.2,2024-02-15,Ewallet,9.2
+INV-11367,C,Galle,Member,Female,Fashion accessories,92.64,5,23.16,486.36,2024-05-20,Ewallet,8.9
+INV-11368,C,Galle,Member,Male,Home and lifestyle,17.52,2,1.75,36.79,2024-03-26,Ewallet,5.6
+INV-11369,C,Galle,Member,Male,Food and beverages,73.25,7,25.64,538.39,2024-03-27,Credit card,4.3
+INV-11370,A,Colombo,Member,Male,Health and beauty,36.43,1,1.82,38.25,2024-04-27,Cash,6.6
+INV-11371,C,Galle,Normal,Female,Food and beverages,63.16,2,6.32,132.64,2024-04-25,Cash,4.6
+INV-11372,C,Galle,Normal,Female,Sports and travel,82.36,6,24.71,518.87,2024-04-04,Ewallet,6.3
+INV-11373,C,Galle,Normal,Male,Food and beverages,73.04,6,21.91,460.15,2024-03-05,Credit card,6.1
+INV-11374,A,Colombo,Normal,Male,Home and lifestyle,51.84,7,18.14,381.02,2024-04-21,Cash,8.2
+INV-11375,C,Galle,Member,Female,Electronic accessories,50.19,3,7.53,158.1,2024-04-22,Ewallet,7.9
+INV-11376,A,Colombo,Normal,Female,Home and lifestyle,96.29,6,28.89,606.63,2024-03-30,Ewallet,9.8
+INV-11377,A,Colombo,Normal,Female,Electronic accessories,28.24,5,7.06,148.26,2024-06-22,Cash,8.1
+INV-11378,C,Galle,Member,Female,Sports and travel,67.79,2,6.78,142.36,2024-04-15,Cash,8.8
+INV-11379,B,Kandy,Normal,Male,Fashion accessories,53.59,8,21.44,450.16,2024-04-14,Cash,7.8
+INV-11380,A,Colombo,Normal,Female,Electronic accessories,84.24,7,29.48,619.16,2024-01-20,Cash,7.3
+INV-11381,A,Colombo,Normal,Male,Electronic accessories,34.49,5,8.62,181.07,2024-05-25,Credit card,5.9
+INV-11382,C,Galle,Member,Female,Health and beauty,36.68,1,1.83,38.51,2024-05-02,Ewallet,9.8
+INV-11383,A,Colombo,Member,Female,Sports and travel,17.55,4,3.51,73.71,2024-03-02,Ewallet,5.6
+INV-11384,A,Colombo,Member,Male,Food and beverages,31.02,3,4.65,97.71,2024-06-24,Ewallet,7.3
+INV-11385,A,Colombo,Member,Female,Electronic accessories,23.19,9,10.44,219.15,2024-05-16,Credit card,4.7
+INV-11386,C,Galle,Member,Female,Sports and travel,26.55,9,11.95,250.9,2024-06-28,Credit card,9.7
+INV-11387,A,Colombo,Normal,Female,Home and lifestyle,84.54,8,33.82,710.14,2024-06-22,Cash,8.4
+INV-11388,B,Kandy,Normal,Female,Fashion accessories,94.83,7,33.19,697.0,2024-05-10,Cash,4.8
+INV-11389,A,Colombo,Member,Male,Sports and travel,20.39,3,3.06,64.23,2024-03-09,Credit card,8.1
+INV-11390,A,Colombo,Member,Female,Fashion accessories,80.64,3,12.1,254.02,2024-01-24,Ewallet,7.8
+INV-11391,C,Galle,Normal,Female,Home and lifestyle,28.46,6,8.54,179.3,2024-02-02,Cash,4.8
+INV-11392,B,Kandy,Member,Male,Health and beauty,47.88,6,14.36,301.64,2024-04-15,Ewallet,6.7
+INV-11393,C,Galle,Normal,Female,Home and lifestyle,76.96,7,26.94,565.66,2024-06-16,Credit card,6.7
+INV-11394,C,Galle,Normal,Male,Fashion accessories,37.17,5,9.29,195.14,2024-02-04,Ewallet,6.5
+INV-11395,B,Kandy,Member,Female,Food and beverages,18.22,2,1.82,38.26,2024-01-21,Credit card,6.7
+INV-11396,A,Colombo,Normal,Male,Fashion accessories,84.1,7,29.43,618.13,2024-04-24,Credit card,5.5
+INV-11397,B,Kandy,Normal,Male,Food and beverages,21.06,9,9.48,199.02,2024-01-15,Ewallet,5.6
+INV-11398,C,Galle,Normal,Male,Home and lifestyle,36.43,8,14.57,306.01,2024-06-24,Cash,8.9
+INV-11399,A,Colombo,Member,Male,Fashion accessories,18.87,2,1.89,39.63,2024-04-10,Cash,5.9
+INV-11400,A,Colombo,Normal,Female,Food and beverages,7.25,6,2.18,45.68,2024-03-02,Cash,9.4
+INV-11401,B,Kandy,Normal,Male,Sports and travel,84.89,4,16.98,356.54,2024-04-23,Cash,8.9
+INV-11402,A,Colombo,Normal,Male,Fashion accessories,57.14,2,5.71,119.99,2024-03-09,Cash,7.4
+INV-11403,B,Kandy,Member,Male,Food and beverages,81.13,4,16.23,340.75,2024-01-27,Ewallet,4.2
+INV-11404,A,Colombo,Member,Male,Home and lifestyle,22.05,2,2.21,46.31,2024-03-08,Cash,8.4
+INV-11405,B,Kandy,Normal,Female,Food and beverages,72.71,1,3.64,76.35,2024-03-03,Cash,6.2
+INV-11406,C,Galle,Normal,Female,Electronic accessories,38.81,4,7.76,163.0,2024-01-05,Credit card,5.3
+INV-11407,C,Galle,Member,Male,Electronic accessories,22.32,1,1.12,23.44,2024-05-21,Credit card,9.9
+INV-11408,C,Galle,Member,Female,Health and beauty,71.09,1,3.55,74.64,2024-05-12,Cash,6.6
+INV-11409,A,Colombo,Normal,Female,Food and beverages,61.07,6,18.32,384.74,2024-03-29,Cash,6.8
+INV-11410,C,Galle,Member,Male,Fashion accessories,10.54,4,2.11,44.27,2024-05-23,Ewallet,9.3
+INV-11411,C,Galle,Normal,Male,Electronic accessories,38.04,7,13.31,279.59,2024-03-13,Ewallet,5.2
+INV-11412,B,Kandy,Member,Male,Health and beauty,86.16,1,4.31,90.47,2024-02-07,Cash,5.1
+INV-11413,C,Galle,Normal,Female,Sports and travel,81.25,2,8.12,170.62,2024-06-24,Ewallet,8.8
+INV-11414,B,Kandy,Normal,Male,Home and lifestyle,9.76,8,3.9,81.98,2024-04-19,Ewallet,7.0
+INV-11415,B,Kandy,Member,Male,Health and beauty,10.39,1,0.52,10.91,2024-03-11,Ewallet,5.1
+INV-11416,C,Galle,Member,Female,Food and beverages,68.16,2,6.82,143.14,2024-04-04,Ewallet,7.3
+INV-11417,A,Colombo,Normal,Male,Fashion accessories,74.06,6,22.22,466.58,2024-04-22,Ewallet,5.7
+INV-11418,C,Galle,Member,Male,Electronic accessories,70.26,3,10.54,221.32,2024-06-25,Credit card,7.4
+INV-11419,B,Kandy,Member,Female,Sports and travel,27.07,5,6.77,142.12,2024-03-29,Credit card,4.3
+INV-11420,A,Colombo,Member,Female,Food and beverages,10.0,1,0.5,10.5,2024-01-13,Ewallet,4.7
+INV-11421,B,Kandy,Member,Male,Electronic accessories,30.12,6,9.04,189.76,2024-05-06,Cash,9.0
+INV-11422,A,Colombo,Member,Female,Electronic accessories,95.16,5,23.79,499.59,2024-01-20,Credit card,10.0
+INV-11423,A,Colombo,Member,Male,Fashion accessories,83.17,7,29.11,611.3,2024-04-21,Cash,6.1
+INV-11424,B,Kandy,Normal,Female,Fashion accessories,73.93,6,22.18,465.76,2024-06-10,Ewallet,4.9
+INV-11425,B,Kandy,Normal,Male,Electronic accessories,11.6,4,2.32,48.72,2024-01-14,Cash,4.1
+INV-11426,B,Kandy,Normal,Female,Health and beauty,18.91,8,7.56,158.84,2024-01-31,Cash,9.2
+INV-11427,C,Galle,Member,Female,Health and beauty,68.0,2,6.8,142.8,2024-05-11,Credit card,8.1
+INV-11428,A,Colombo,Member,Male,Food and beverages,95.69,3,14.35,301.42,2024-01-23,Credit card,8.3
+INV-11429,A,Colombo,Normal,Male,Food and beverages,70.54,1,3.53,74.07,2024-01-07,Ewallet,5.2
+INV-11430,A,Colombo,Normal,Male,Food and beverages,31.59,3,4.74,99.51,2024-02-17,Ewallet,5.7
+INV-11431,B,Kandy,Normal,Female,Food and beverages,64.26,1,3.21,67.47,2024-02-09,Ewallet,4.0
+INV-11432,C,Galle,Normal,Male,Health and beauty,38.11,6,11.43,240.09,2024-02-08,Credit card,9.0
+INV-11433,B,Kandy,Member,Male,Electronic accessories,12.04,6,3.61,75.85,2024-02-23,Credit card,5.3
+INV-11434,A,Colombo,Normal,Female,Health and beauty,40.91,6,12.27,257.73,2024-04-11,Ewallet,5.1
+INV-11435,A,Colombo,Member,Male,Home and lifestyle,10.86,2,1.09,22.81,2024-03-24,Credit card,8.2
+INV-11436,A,Colombo,Normal,Female,Food and beverages,73.43,1,3.67,77.1,2024-06-20,Ewallet,5.3
+INV-11437,C,Galle,Normal,Male,Sports and travel,84.06,6,25.22,529.58,2024-02-13,Credit card,4.4
+INV-11438,A,Colombo,Normal,Female,Food and beverages,38.96,2,3.9,81.82,2024-06-05,Ewallet,4.5
+INV-11439,C,Galle,Normal,Male,Health and beauty,44.75,3,6.71,140.96,2024-02-17,Ewallet,7.6
+INV-11440,A,Colombo,Normal,Female,Electronic accessories,22.74,7,7.96,167.14,2024-05-12,Ewallet,6.1
+INV-11441,C,Galle,Member,Male,Home and lifestyle,8.18,8,3.27,68.71,2024-05-25,Credit card,4.6
+INV-11442,B,Kandy,Normal,Female,Fashion accessories,93.59,5,23.4,491.35,2024-04-15,Cash,9.0
+INV-11443,B,Kandy,Member,Female,Food and beverages,60.75,4,12.15,255.15,2024-04-03,Credit card,4.4
+INV-11444,C,Galle,Normal,Female,Health and beauty,37.33,1,1.87,39.2,2024-01-15,Credit card,6.6
+INV-11445,A,Colombo,Normal,Female,Fashion accessories,14.73,2,1.47,30.93,2024-05-29,Credit card,5.2
+INV-11446,B,Kandy,Member,Female,Fashion accessories,19.98,3,3.0,62.94,2024-03-07,Cash,5.3
+INV-11447,C,Galle,Normal,Female,Home and lifestyle,17.72,2,1.77,37.21,2024-03-08,Credit card,6.5
+INV-11448,A,Colombo,Normal,Male,Fashion accessories,53.47,8,21.39,449.15,2024-04-19,Credit card,5.3
+INV-11449,B,Kandy,Normal,Male,Sports and travel,11.12,8,4.45,93.41,2024-02-08,Cash,5.1
+INV-11450,B,Kandy,Normal,Female,Home and lifestyle,9.17,9,4.13,86.66,2024-02-21,Credit card,8.6
+INV-11451,C,Galle,Member,Female,Home and lifestyle,75.04,1,3.75,78.79,2024-01-27,Cash,6.8
+INV-11452,B,Kandy,Normal,Male,Sports and travel,86.72,6,26.02,546.34,2024-01-21,Credit card,5.0
+INV-11453,C,Galle,Member,Female,Home and lifestyle,49.74,9,22.38,470.04,2024-01-19,Credit card,8.4
+INV-11454,B,Kandy,Member,Female,Food and beverages,27.19,4,5.44,114.2,2024-03-06,Ewallet,6.3
+INV-11455,B,Kandy,Member,Male,Fashion accessories,68.16,7,23.86,500.98,2024-06-18,Ewallet,5.7
+INV-11456,B,Kandy,Normal,Female,Sports and travel,80.21,8,32.08,673.76,2024-05-30,Credit card,7.0
+INV-11457,B,Kandy,Member,Male,Food and beverages,68.86,8,27.54,578.42,2024-02-22,Cash,9.0
+INV-11458,C,Galle,Member,Female,Food and beverages,53.57,5,13.39,281.24,2024-02-08,Credit card,9.5
+INV-11459,C,Galle,Normal,Male,Home and lifestyle,82.64,5,20.66,433.86,2024-06-18,Cash,6.4
+INV-11460,C,Galle,Member,Female,Food and beverages,60.0,6,18.0,378.0,2024-03-23,Cash,8.7
+INV-11461,C,Galle,Normal,Male,Sports and travel,20.19,5,5.05,106.0,2024-06-06,Ewallet,6.5
+INV-11462,C,Galle,Normal,Male,Fashion accessories,50.27,7,17.59,369.48,2024-01-20,Cash,8.3
+INV-11463,C,Galle,Member,Male,Health and beauty,47.81,2,4.78,100.4,2024-03-30,Cash,6.5
+INV-11464,C,Galle,Normal,Male,Home and lifestyle,46.67,2,4.67,98.01,2024-02-09,Ewallet,8.6
+INV-11465,C,Galle,Normal,Female,Home and lifestyle,43.08,1,2.15,45.23,2024-06-03,Cash,5.2
+INV-11466,B,Kandy,Normal,Male,Fashion accessories,21.4,1,1.07,22.47,2024-01-18,Credit card,9.2
+INV-11467,A,Colombo,Normal,Male,Fashion accessories,66.53,8,26.61,558.85,2024-03-25,Ewallet,4.9
+INV-11468,C,Galle,Normal,Female,Food and beverages,21.12,2,2.11,44.35,2024-05-01,Cash,8.7
+INV-11469,B,Kandy,Member,Male,Sports and travel,22.69,4,4.54,95.3,2024-05-13,Ewallet,4.8
+INV-11470,B,Kandy,Member,Female,Fashion accessories,74.03,5,18.51,388.66,2024-03-08,Ewallet,7.7
+INV-11471,A,Colombo,Member,Male,Health and beauty,84.02,6,25.21,529.33,2024-03-16,Cash,8.0
+INV-11472,B,Kandy,Member,Female,Fashion accessories,15.12,3,2.27,47.63,2024-03-02,Cash,8.7
+INV-11473,A,Colombo,Member,Male,Health and beauty,23.75,9,10.69,224.44,2024-05-19,Ewallet,9.6
+INV-11474,A,Colombo,Normal,Male,Sports and travel,74.57,8,29.83,626.39,2024-06-15,Ewallet,7.8
+INV-11475,B,Kandy,Member,Female,Home and lifestyle,83.15,2,8.32,174.62,2024-03-11,Ewallet,5.1
+INV-11476,B,Kandy,Normal,Male,Sports and travel,56.06,7,19.62,412.04,2024-06-13,Cash,4.2
+INV-11477,B,Kandy,Normal,Male,Sports and travel,46.01,9,20.7,434.79,2024-04-26,Ewallet,7.3
+INV-11478,A,Colombo,Normal,Female,Food and beverages,6.9,9,3.11,65.21,2024-01-09,Credit card,8.6
+INV-11479,B,Kandy,Member,Female,Health and beauty,87.55,9,39.4,827.35,2024-03-18,Cash,6.0
+INV-11480,B,Kandy,Normal,Male,Electronic accessories,97.29,2,9.73,204.31,2024-05-14,Credit card,8.1
+INV-11481,A,Colombo,Normal,Female,Home and lifestyle,98.71,9,44.42,932.81,2024-05-07,Credit card,4.7
+INV-11482,A,Colombo,Normal,Female,Sports and travel,71.2,9,32.04,672.84,2024-03-19,Cash,6.8
+INV-11483,B,Kandy,Member,Male,Sports and travel,86.97,6,26.09,547.91,2024-06-27,Credit card,5.2
+INV-11484,B,Kandy,Normal,Male,Sports and travel,55.98,1,2.8,58.78,2024-01-05,Credit card,8.0
+INV-11485,B,Kandy,Member,Female,Home and lifestyle,16.29,1,0.81,17.1,2024-03-19,Credit card,8.7
+INV-11486,B,Kandy,Normal,Male,Food and beverages,32.93,5,8.23,172.88,2024-03-21,Cash,8.1
+INV-11487,C,Galle,Member,Female,Electronic accessories,61.15,2,6.12,128.42,2024-05-19,Ewallet,4.3
+INV-11488,B,Kandy,Normal,Female,Food and beverages,86.99,6,26.1,548.04,2024-04-28,Credit card,9.2
+INV-11489,A,Colombo,Normal,Female,Electronic accessories,85.66,1,4.28,89.94,2024-05-05,Ewallet,7.4
+INV-11490,A,Colombo,Member,Male,Home and lifestyle,66.16,5,16.54,347.34,2024-04-01,Credit card,5.2
+INV-11491,B,Kandy,Normal,Female,Food and beverages,72.66,6,21.8,457.76,2024-01-25,Credit card,5.3
+INV-11492,C,Galle,Normal,Female,Fashion accessories,73.46,2,7.35,154.27,2024-05-06,Credit card,7.4
+INV-11493,A,Colombo,Normal,Male,Sports and travel,25.64,3,3.85,80.77,2024-06-15,Ewallet,8.0
+INV-11494,C,Galle,Normal,Female,Sports and travel,25.47,8,10.19,213.95,2024-01-16,Cash,8.9
+INV-11495,B,Kandy,Normal,Male,Fashion accessories,59.46,9,26.76,561.9,2024-02-20,Cash,4.2
+INV-11496,B,Kandy,Member,Female,Sports and travel,92.15,6,27.65,580.55,2024-05-23,Credit card,9.8
+INV-11497,C,Galle,Normal,Male,Electronic accessories,91.28,6,27.38,575.06,2024-03-18,Credit card,8.5
+INV-11498,A,Colombo,Member,Male,Health and beauty,39.88,2,3.99,83.75,2024-06-16,Cash,5.8
+INV-11499,A,Colombo,Normal,Male,Health and beauty,65.51,3,9.83,206.36,2024-02-10,Ewallet,7.5
